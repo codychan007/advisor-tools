@@ -2,7 +2,7 @@
  "plan": "「卓達智悅 2」",
  "planCode": "TMP2",
  "source": "AIA 香港官網（投資選擇價格、派息紀錄）",
- "built": "2026-11-29 04:50",
+ "built": "2026-11-29 09:12",
  "problems": [],
  "funds": [
   {
@@ -120,7 +120,7 @@
    ],
    "rank3y": [
     5,
-    11
+    12
    ]
   },
   {
@@ -776,12 +776,24 @@
      "ours": -1.09,
      "aia": -1.08,
      "ok": true
+    },
+    {
+     "year": "2024",
+     "ours": 3.13,
+     "aia": 3.14,
+     "ok": true
+    },
+    {
+     "year": "2025",
+     "ours": 6.12,
+     "aia": 6.13,
+     "ok": true
     }
    ],
    "checkOk": true,
    "checkLevel": "aia",
-   "divFrom": "2025-05-12",
-   "divCount": 19,
+   "divFrom": "2023-07-03",
+   "divCount": 41,
    "latestDividend": [
     "2026-11-09",
     0.0426,
@@ -790,27 +802,34 @@
    ],
    "capitalPct12m": null,
    "step": 31,
-   "dataFrom": "2025-04-24",
+   "dataFrom": "2023-06-05",
    "yieldNow": 4.93,
    "r1y": -0.82,
-   "r2y": null,
-   "r3y": null,
+   "r2y": 4.39,
+   "r3y": 14.29,
    "r5y": null,
-   "a3y": null,
+   "a3y": 4.55,
    "a5y": null,
    "c1y": -0.79,
-   "c2y": null,
-   "c3y": null,
+   "c2y": 4.3,
+   "c3y": 13.8,
    "c5y": null,
-   "ca3y": null,
+   "ca3y": 4.4,
    "ca5y": null,
    "pr1y": -5.47,
-   "vol": 3.53,
+   "vol": 4.56,
    "mdd": -4.4,
-   "statsYears": 1.6,
+   "statsYears": 3.0,
    "remarks": [],
    "aiaFrom": "2025-04-24",
-   "backfill": null,
+   "backfill": {
+    "source": "manual (Capital Group fund centre dividend history)",
+    "url": "https://capgroup-website.publifund.com/fundcentre/history/LU2621530885/hk/en?audience=IND",
+    "priceSource": "ft:802937474",
+    "fetched": "2026-11-29",
+    "lag": 0,
+    "overlapDiff": 0.0
+   },
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=Z29&cat=TMP2&lang=zh",
    "pdfUrl": "https://www.aia.com.hk/content/dam/hk/en/pdf/dividend-composition-and-distribution-record/Z29.pdf",
    "siblings": [
@@ -819,6 +838,10 @@
    "rank1y": [
     11,
     13
+   ],
+   "rank3y": [
+    9,
+    12
    ]
   },
   {
@@ -1773,7 +1796,7 @@
     22
    ],
    "rank3y": [
-    10,
+    9,
     22
    ]
   },
@@ -1984,7 +2007,7 @@
    ],
    "rank3y": [
     7,
-    11
+    12
    ]
   },
   {
@@ -3701,8 +3724,8 @@
     13
    ],
    "rank3y": [
-    9,
-    11
+    10,
+    12
    ]
   },
   {
@@ -3806,7 +3829,7 @@
    ],
    "rank3y": [
     1,
-    11
+    12
    ]
   },
   {
@@ -3909,8 +3932,8 @@
     13
    ],
    "rank3y": [
-    10,
-    11
+    11,
+    12
    ]
   },
   {
@@ -4023,7 +4046,7 @@
    ],
    "rank3y": [
     4,
-    11
+    12
    ]
   },
   {
@@ -4338,8 +4361,8 @@
     13
    ],
    "rank3y": [
-    11,
-    11
+    12,
+    12
    ]
   },
   {
@@ -5426,7 +5449,7 @@
    ],
    "rank3y": [
     8,
-    11
+    12
    ]
   },
   {
@@ -11288,7 +11311,7 @@
     22
    ],
    "rank3y": [
-    9,
+    10,
     22
    ]
   },
@@ -11709,7 +11732,7 @@
    ],
    "rank3y": [
     6,
-    11
+    12
    ]
   },
   {
@@ -13491,7 +13514,7 @@
    ],
    "rank3y": [
     3,
-    11
+    12
    ]
   },
   {
@@ -13818,7 +13841,7 @@
    ],
    "rank3y": [
     2,
-    11
+    12
    ]
   },
   {
