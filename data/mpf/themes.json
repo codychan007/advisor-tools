@@ -1,6 +1,6 @@
 {
   "_note": "時事主題庫（MPF-SPEC.md §5）。工具只會用呢度寫好嘅字，唔會即時作內容。tilt = 喺股票／債券部分入面郁幾多個百分點（唔會改變股票總比例）。active = 本月主題（每月由 Claude 雲端任務建議、Cody 撳 Merge）。主題超過 2 個月冇再揀會自動當過期。",
-  "active": { "month": "2026-11", "picked": "2026-11-21", "by": "Claude 初稿（等 Cody 確認）", "ids": ["ai-tech", "rates-high", "hk-value"] },
+  "active": { "month": "2026-12", "picked": "2026-12-01", "by": "Claude 雲端任務建議（等 Cody 確認）", "ids": ["rates-high", "usd-strong", "inflation", "ai-tech"] },
   "themes": [
     { "id": "ai-tech", "name": "AI 算力／科技", "tilt": { "us": 5, "asia": 5, "chhk": -5, "global": -5 },
       "fact": "AI 相關科技股（晶片、雲端）佔美國同台灣、韓國股市比重高，近年係大市升跌嘅主要來源，波動亦較大。",
