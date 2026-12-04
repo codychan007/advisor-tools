@@ -2,7 +2,7 @@
  "plan": "「卓達智悅 2」",
  "planCode": "TMP2",
  "source": "AIA 香港官網（投資選擇價格、派息紀錄）",
- "built": "2026-12-04 23:57",
+ "built": "2026-12-05 00:08",
  "problems": [],
  "funds": [
   {
@@ -1170,31 +1170,69 @@
    ],
    "capitalPct12m": 22.4,
    "step": 30,
-   "dataFrom": "2026-01-22",
+   "dataFrom": "2020-10-21",
    "yieldNow": 7.07,
-   "r1y": null,
-   "r2y": null,
-   "r3y": null,
-   "r5y": null,
-   "a3y": null,
-   "a5y": null,
-   "c1y": null,
-   "c2y": null,
-   "c3y": null,
-   "c5y": null,
-   "ca3y": null,
-   "ca5y": null,
+   "r1y": -0.64,
+   "r2y": 9.98,
+   "r3y": 32.9,
+   "r5y": 23.33,
+   "a3y": 9.94,
+   "a5y": 4.28,
+   "c1y": -0.55,
+   "c2y": 10.08,
+   "c3y": 33.01,
+   "c5y": 23.43,
+   "ca3y": 9.98,
+   "ca5y": 4.3,
    "pr1y": null,
-   "vol": null,
-   "mdd": null,
-   "statsYears": null,
+   "vol": 9.9,
+   "mdd": -11.99,
+   "statsYears": 3.0,
    "remarks": [],
    "aiaFrom": "2026-01-22",
    "backfill": null,
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=Z33&cat=TMP2&lang=zh",
    "pdfUrl": "https://www.aia.com.hk/content/dam/hk/en/pdf/dividend-composition-and-distribution-record/Z33.pdf",
    "backfillRejected": true,
-   "siblings": []
+   "siblings": [
+    "R03"
+   ],
+   "proxy": {
+    "code": "R03",
+    "name": "駿利亨德森資產管理基金 - 駿利亨德森平衡基金-A2美元類 ~",
+    "nameEn": "Janus Henderson Capital Funds plc - Janus Henderson Balanced Fund - Class A2 USD ~",
+    "from": "2020-10-21",
+    "to": "2026-01-22",
+    "checks": [
+     {
+      "year": "YTD",
+      "ours": 2.23,
+      "aia": 2.85,
+      "ok": true
+     },
+     {
+      "year": "2024",
+      "ours": 13.66,
+      "aia": 13.61,
+      "ok": true
+     },
+     {
+      "year": "2025",
+      "ours": 13.41,
+      "aia": 13.45,
+      "ok": true
+     }
+    ],
+    "source": null
+   },
+   "rank1y": [
+    6,
+    6
+   ],
+   "rank3y": [
+    2,
+    6
+   ]
   },
   {
    "code": "Z51",
@@ -1593,11 +1631,11 @@
    ],
    "rank1y": [
     5,
-    5
+    6
    ],
    "rank3y": [
-    4,
-    5
+    5,
+    6
    ]
   },
   {
@@ -1823,11 +1861,11 @@
    ],
    "rank1y": [
     2,
-    5
+    6
    ],
    "rank3y": [
-    5,
-    5
+    6,
+    6
    ]
   },
   {
@@ -2836,7 +2874,8 @@
       "aia": 6.18,
       "ok": true
      }
-    ]
+    ],
+    "source": null
    },
    "rank1y": [
     9,
@@ -6011,8 +6050,8 @@
    "currency": "USD",
    "isin": "IE0004445015",
    "launch": "2020-10-21",
-   "price": 51.71,
-   "priceDate": "2026-12-02",
+   "price": 52.88,
+   "priceDate": "2026-11-11",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": 2.82,
@@ -6070,20 +6109,20 @@
    "step": null,
    "dataFrom": "2020-10-21",
    "yieldNow": null,
-   "r1y": 0.76,
-   "r2y": 11.54,
-   "r3y": 34.07,
-   "r5y": 24.96,
-   "a3y": 10.27,
-   "a5y": 4.56,
-   "c1y": 0.76,
-   "c2y": 11.54,
-   "c3y": 34.07,
-   "c5y": 24.96,
-   "ca3y": 10.27,
-   "ca5y": 4.56,
-   "pr1y": 0.76,
-   "vol": 9.47,
+   "r1y": 2.6,
+   "r2y": 14.76,
+   "r3y": 41.47,
+   "r5y": 25.52,
+   "a3y": 12.26,
+   "a5y": 4.65,
+   "c1y": 2.6,
+   "c2y": 14.76,
+   "c3y": 41.47,
+   "c5y": 25.52,
+   "ca3y": 12.26,
+   "ca5y": 4.65,
+   "pr1y": 2.6,
+   "vol": 8.92,
    "mdd": -11.99,
    "statsYears": 3.0,
    "remarks": [
@@ -6093,14 +6132,16 @@
    "backfill": null,
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=R03&cat=TMP2&lang=zh",
    "pdfUrl": null,
-   "siblings": [],
+   "siblings": [
+    "Z33"
+   ],
    "rank1y": [
-    4,
-    5
+    3,
+    6
    ],
    "rank3y": [
     1,
-    5
+    6
    ]
   },
   {
@@ -10192,12 +10233,12 @@
     "Z07"
    ],
    "rank1y": [
-    3,
-    5
+    4,
+    6
    ],
    "rank3y": [
-    3,
-    5
+    4,
+    6
    ]
   },
   {
@@ -10724,11 +10765,11 @@
    ],
    "rank1y": [
     1,
-    5
+    6
    ],
    "rank3y": [
-    2,
-    5
+    3,
+    6
    ]
   },
   {

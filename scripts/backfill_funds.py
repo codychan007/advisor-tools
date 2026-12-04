@@ -13,6 +13,9 @@ Sources (Cody 2026-11-13: fund house first, FT only for prices when the fund hou
   ft        : markets.ft.com historical prices (NAV only, 2 decimals)
   manual    : dividends typed from the fund house's own page / PDF (see MANUAL below, source noted per fund)
 Only public pages are used.
+
+data/backfill/proxy/<code>.json (2026-12-05): prices of an older ACCUMULATION class of the same fund that AIA does not
+offer (FT), used by build_funds.splice_proxy to reach 5 years (only if no class AIA offers works). Z33: Janus Henderson Balanced A2 USD (IE0004445015, FT 28285102).
 """
 import datetime as dt
 import html

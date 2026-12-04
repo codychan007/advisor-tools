@@ -862,7 +862,8 @@ def splice_proxy(f, data, s, sdata):
         print(f"    {f['code']}: splice with {s['code']} not used " + ", ".join(f"{c['year']}:{c['ours']}/{c['aia']}" for c in checks))
         return None
     f = {**f, **summary(prices, divs + adj, f["dist"], prices.d[0], join)}
-    f["proxy"] = {"code": s["code"], "name": s["name"], "nameEn": s["nameEn"], "from": rows[0][0], "to": jiso, "checks": checks}
+    f["proxy"] = {"code": s["code"], "name": s["name"], "nameEn": s["nameEn"], "from": rows[0][0], "to": jiso, "checks": checks,
+                  "source": s.get("source")}
     print(f"    {f['code']}: {rows[0][0]} -> {jiso} from {s['code']} " + ", ".join(f"{c['year']}:{c['ours']}/{c['aia']}" for c in checks))
     return f, {**data, "prices": rows, "reinvest": adj}
 
@@ -918,10 +919,11 @@ def main():
         funds += [f for c, f in old_index.items() if c not in done]
     # pairs (same underlying fund: dividend vs accumulation, same currency) and ranks within the same type + currency
     by_under = {}
+    under = lambda f: (re.sub(r"\s*-\s*", " - ", f.get("underlying") or f["code"]).strip(), f["currency"])  # AIA spells "plc -Janus" / "plc - Janus"
     for f in funds:
-        by_under.setdefault((f.get("underlying") or f["code"], f["currency"]), []).append(f)
+        by_under.setdefault(under(f), []).append(f)
     for f in funds:
-        f["siblings"] = [g["code"] for g in by_under[(f.get("underlying") or f["code"], f["currency"])] if g["code"] != f["code"]]
+        f["siblings"] = [g["code"] for g in by_under[under(f)] if g["code"] != f["code"]]
     # under 5 years of full data: join an older class of the same fund (see splice_proxy)
     by_code = {f["code"]: f for f in funds}
     for i, f in enumerate(funds):
@@ -930,13 +932,20 @@ def main():
         last = dt.date.fromisoformat(f["priceDate"])
         if dt.date.fromisoformat(f["dataFrom"]) <= last - dt.timedelta(days=365 * 5):
             continue
-        cands = sorted((by_code[c] for c in f["siblings"] if by_code[c].get("dataFrom") and not by_code[c].get("proxy")),
-                       key=lambda g: g["dataFrom"])
-        for s in cands:
-            sfile = OUT / f"{s['code']}.json"
-            if not sfile.exists():
-                continue
-            res = splice_proxy(f, fresh[f["code"]], s, json.loads(sfile.read_text(encoding="utf-8")))
+        sibs = sorted((by_code[c] for c in f["siblings"] if by_code[c].get("dataFrom") and not by_code[c].get("proxy")),
+                      key=lambda g: g["dataFrom"])
+        cands = [(s, OUT / f"{s['code']}.json") for s in sibs]
+        ext = BACKFILL / "proxy" / f"{f['code']}.json"   # class AIA does not offer (data/backfill/proxy, prices of an
+        if ext.exists():                                  # accumulation class from FT / the fund house)
+            e = json.loads(ext.read_text(encoding="utf-8"))
+            cands.append(({"code": e["isin"], "name": e["name"], "nameEn": e["nameEn"], "dataFrom": e["prices"][0][0],
+                           "checkOk": True, "source": e["url"]}, {"prices": e["prices"], "dividends": [], "reinvest": []}))
+        for s, sfile in cands:
+            if isinstance(sfile, Path):
+                if not sfile.exists():
+                    continue
+                sfile = json.loads(sfile.read_text(encoding="utf-8"))
+            res = splice_proxy(f, fresh[f["code"]], s, sfile)
             if res:
                 funds[i], fresh[f["code"]] = res
                 (OUT / f"{f['code']}.json").write_text(dump_fund(res[1]), encoding="utf-8")
