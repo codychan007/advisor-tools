@@ -2,7 +2,7 @@
  "plan": "「卓達智悅 2」",
  "planCode": "TMP2",
  "source": "AIA 香港官網（投資選擇價格、派息紀錄）",
- "built": "2026-12-03 23:46",
+ "built": "2026-12-04 23:57",
  "problems": [],
  "funds": [
   {
@@ -96,12 +96,12 @@
     "A32"
    ],
    "rank1y": [
-    5,
-    6
+    6,
+    7
    ],
    "rank3y": [
-    4,
-    4
+    5,
+    5
    ]
   },
   {
@@ -214,12 +214,12 @@
     "PC4"
    ],
    "rank1y": [
-    9,
+    10,
     13
    ],
    "rank3y": [
-    5,
-    12
+    6,
+    13
    ]
   },
   {
@@ -236,8 +236,8 @@
    "currency": "USD",
    "isin": "LU3146952240",
    "launch": "2026-01-22",
-   "price": 9.3189,
-   "priceDate": "2026-12-02",
+   "price": 9.3198,
+   "priceDate": "2026-12-03",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": 0.27,
@@ -250,48 +250,79 @@
    "msRating": null,
    "checks": [
     {
-     "year": "派息率核對",
-     "rows": 10,
+     "year": "YTD",
+     "ours": 0.3,
+     "aia": 0.27,
      "ok": true
     }
    ],
    "checkOk": true,
-   "checkLevel": "yield",
-   "divFrom": "2026-01-31",
-   "divCount": 10,
+   "checkLevel": "aia",
+   "divFrom": "2025-09-30",
+   "divCount": 14,
    "latestDividend": [
     "2026-10-31",
     0.05546,
     7.04,
     5.0
    ],
-   "capitalPct12m": 31.0,
+   "capitalPct12m": 29.8,
    "step": 31,
-   "dataFrom": "2026-01-22",
+   "dataFrom": "2013-08-06",
    "yieldNow": 7.04,
-   "r1y": null,
-   "r2y": null,
-   "r3y": null,
-   "r5y": null,
-   "a3y": null,
-   "a5y": null,
-   "c1y": null,
-   "c2y": null,
-   "c3y": null,
-   "c5y": null,
-   "ca3y": null,
-   "ca5y": null,
-   "pr1y": null,
-   "vol": null,
-   "mdd": null,
-   "statsYears": null,
+   "r1y": -0.51,
+   "r2y": 6.99,
+   "r3y": 20.16,
+   "r5y": 8.53,
+   "a3y": 6.31,
+   "a5y": 1.65,
+   "c1y": -0.38,
+   "c2y": 7.13,
+   "c3y": 20.32,
+   "c5y": 8.67,
+   "ca3y": 6.36,
+   "ca5y": 1.68,
+   "pr1y": -6.71,
+   "vol": 3.26,
+   "mdd": -3.46,
+   "statsYears": 3.0,
    "remarks": [],
    "aiaFrom": "2026-01-22",
-   "backfill": null,
+   "backfill": {
+    "source": "ft",
+    "url": "https://markets.ft.com/data/funds/tearsheet/historical?s=1011066666",
+    "priceSource": "ft",
+    "fetched": "2026-12-04",
+    "lag": 0,
+    "overlapDiff": 0.026
+   },
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=Z69&cat=TMP2&lang=zh",
    "pdfUrl": "https://www.aia.com.hk/content/dam/hk/en/pdf/dividend-composition-and-distribution-record/Z69.pdf",
    "siblings": [
     "C09"
+   ],
+   "proxy": {
+    "code": "C09",
+    "name": "安本基金 - 新興市場公司債券基金 \"A2\"股",
+    "nameEn": "abrdn SICAV I - Emerging Markets Corporate Bond Fund \"A2\"",
+    "from": "2013-08-06",
+    "to": "2025-09-03",
+    "checks": [
+     {
+      "year": "重疊期",
+      "ours": 2.83,
+      "aia": 2.82,
+      "ok": true
+     }
+    ]
+   },
+   "rank1y": [
+    4,
+    6
+   ],
+   "rank3y": [
+    5,
+    6
    ]
   },
   {
@@ -308,8 +339,8 @@
    "currency": "USD",
    "isin": "IE00B4XJJ152",
    "launch": "2026-01-22",
-   "price": 60.24,
-   "priceDate": "2026-12-02",
+   "price": 60.21,
+   "priceDate": "2026-12-03",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": -1.37,
@@ -322,15 +353,16 @@
    "msRating": 4,
    "checks": [
     {
-     "year": "派息率核對",
-     "rows": 0,
-     "ok": false
+     "year": "2025",
+     "ours": 6.39,
+     "aia": 6.38,
+     "ok": true
     }
    ],
-   "checkOk": false,
-   "checkLevel": null,
-   "divFrom": "2026-01-30",
-   "divCount": 9,
+   "checkOk": true,
+   "checkLevel": "aia",
+   "divFrom": "2024-09-30",
+   "divCount": 25,
    "latestDividend": [
     "2026-09-30",
     0.247077,
@@ -339,31 +371,85 @@
    ],
    "capitalPct12m": null,
    "step": 31,
-   "dataFrom": "2026-01-22",
+   "dataFrom": "2012-05-30",
    "yieldNow": 4.93,
-   "r1y": null,
-   "r2y": null,
-   "r3y": null,
-   "r5y": null,
-   "a3y": null,
-   "a5y": null,
-   "c1y": null,
-   "c2y": null,
-   "c3y": null,
-   "c5y": null,
-   "ca3y": null,
-   "ca5y": null,
-   "pr1y": null,
-   "vol": null,
-   "mdd": null,
-   "statsYears": null,
+   "r1y": -1.17,
+   "r2y": 2.74,
+   "r3y": 7.8,
+   "r5y": -0.28,
+   "a3y": 2.54,
+   "a5y": -0.06,
+   "c1y": -1.16,
+   "c2y": 2.75,
+   "c3y": 7.8,
+   "c5y": -0.28,
+   "ca3y": 2.54,
+   "ca5y": -0.06,
+   "pr1y": -5.2,
+   "vol": 5.31,
+   "mdd": -5.88,
+   "statsYears": 3.0,
    "remarks": [],
    "aiaFrom": "2026-01-22",
-   "backfill": null,
+   "backfill": {
+    "source": "ft",
+    "url": "https://markets.ft.com/data/funds/tearsheet/historical?s=54930230",
+    "priceSource": "ft",
+    "fetched": "2026-12-04",
+    "lag": 0,
+    "overlapDiff": 0.0
+   },
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=ZL1&cat=TMP2&lang=zh",
    "pdfUrl": "https://www.aia.com.hk/content/dam/hk/en/pdf/dividend-composition-and-distribution-record/ZL1.pdf",
    "siblings": [
     "L51"
+   ],
+   "proxy": {
+    "code": "L51",
+    "name": "富蘭克林鄧普頓環球基金系列 - FTGF西方資產亞洲機會基金 - A類累積",
+    "nameEn": "Franklin Templeton Global Funds plc - FTGF Western Asset Asian Opportunities Fund - Class A ACC",
+    "from": "2012-05-30",
+    "to": "2024-09-02",
+    "checks": [
+     {
+      "year": "2021",
+      "ours": -3.72,
+      "aia": -3.73,
+      "ok": true
+     },
+     {
+      "year": "2022",
+      "ours": -9.7,
+      "aia": -9.69,
+      "ok": true
+     },
+     {
+      "year": "2023",
+      "ours": 4.37,
+      "aia": 4.37,
+      "ok": true
+     },
+     {
+      "year": "2024",
+      "ours": 1.51,
+      "aia": 1.56,
+      "ok": true
+     },
+     {
+      "year": "重疊期",
+      "ours": 0.9,
+      "aia": 1.37,
+      "ok": true
+     }
+    ]
+   },
+   "rank1y": [
+    6,
+    8
+   ],
+   "rank3y": [
+    8,
+    8
    ]
   },
   {
@@ -492,7 +578,7 @@
    "isin": "LU2585852598",
    "launch": "2025-10-23",
    "price": 48.31,
-   "priceDate": "2026-12-02",
+   "priceDate": "2026-12-03",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": 2.89,
@@ -523,35 +609,73 @@
    ],
    "capitalPct12m": null,
    "step": 30,
-   "dataFrom": "2025-10-23",
+   "dataFrom": "2016-01-04",
    "yieldNow": 5.06,
-   "r1y": 3.12,
-   "r2y": null,
-   "r3y": null,
-   "r5y": null,
-   "a3y": null,
-   "a5y": null,
-   "c1y": 3.06,
-   "c2y": null,
-   "c3y": null,
-   "c5y": null,
-   "ca3y": null,
-   "ca5y": null,
-   "pr1y": -1.87,
-   "vol": 0.42,
+   "r1y": 3.1,
+   "r2y": 7.76,
+   "r3y": 14.63,
+   "r5y": 21.73,
+   "a3y": 4.66,
+   "a5y": 4.01,
+   "c1y": 3.04,
+   "c2y": 7.66,
+   "c3y": 14.53,
+   "c5y": 21.62,
+   "ca3y": 4.63,
+   "ca5y": 3.99,
+   "pr1y": -1.89,
+   "vol": 0.48,
    "mdd": -0.43,
-   "statsYears": 1.1,
+   "statsYears": 3.0,
    "remarks": [],
    "aiaFrom": "2025-10-23",
-   "backfill": null,
+   "backfill": {
+    "source": "ft",
+    "url": "https://markets.ft.com/data/funds/tearsheet/historical?s=793949621",
+    "priceSource": "ft",
+    "fetched": "2026-12-04",
+    "lag": 0,
+    "overlapDiff": 0.0
+   },
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=Z36&cat=TMP2&lang=zh",
    "pdfUrl": "https://www.aia.com.hk/content/dam/hk/en/pdf/dividend-composition-and-distribution-record/Z36.pdf",
    "siblings": [
     "W06"
    ],
+   "proxy": {
+    "code": "W06",
+    "name": "東方匯理系列基金－美元短期債券基金 A2 美元(C)",
+    "nameEn": "Amundi Funds - US Short Term Bond A2 USD (C)",
+    "from": "2016-01-04",
+    "to": "2025-10-04",
+    "checks": [
+     {
+      "year": "2024",
+      "ours": 5.93,
+      "aia": 6.0,
+      "ok": true
+     },
+     {
+      "year": "2025",
+      "ours": 5.19,
+      "aia": 4.61,
+      "ok": true
+     },
+     {
+      "year": "重疊期",
+      "ours": 4.0,
+      "aia": 4.05,
+      "ok": true
+     }
+    ]
+   },
    "rank1y": [
     2,
     6
+   ],
+   "rank3y": [
+    4,
+    4
    ]
   },
   {
@@ -568,8 +692,8 @@
    "currency": "USD",
    "isin": "LU2585852911",
    "launch": "2026-07-23",
-   "price": 54.34,
-   "priceDate": "2026-12-02",
+   "price": 54.25,
+   "priceDate": "2026-12-03",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": 6.65,
@@ -582,15 +706,16 @@
    "msRating": null,
    "checks": [
     {
-     "year": "派息率核對",
-     "rows": 4,
+     "year": "YTD",
+     "ours": 6.67,
+     "aia": 6.65,
      "ok": true
     }
    ],
    "checkOk": true,
-   "checkLevel": "yield",
-   "divFrom": "2026-07-31",
-   "divCount": 4,
+   "checkLevel": "aia",
+   "divFrom": "2025-11-28",
+   "divCount": 12,
    "latestDividend": [
     "2026-10-30",
     0.3709,
@@ -599,31 +724,73 @@
    ],
    "capitalPct12m": null,
    "step": 30,
-   "dataFrom": "2026-07-23",
+   "dataFrom": "2018-05-31",
    "yieldNow": 7.99,
-   "r1y": null,
-   "r2y": null,
-   "r3y": null,
-   "r5y": null,
-   "a3y": null,
-   "a5y": null,
-   "c1y": null,
-   "c2y": null,
-   "c3y": null,
-   "c5y": null,
-   "ca3y": null,
-   "ca5y": null,
-   "pr1y": null,
-   "vol": null,
-   "mdd": null,
-   "statsYears": null,
+   "r1y": 5.45,
+   "r2y": 22.85,
+   "r3y": 34.1,
+   "r5y": 42.78,
+   "a3y": 10.27,
+   "a5y": 7.38,
+   "c1y": 5.46,
+   "c2y": 22.81,
+   "c3y": 34.06,
+   "c5y": 42.74,
+   "ca3y": 10.26,
+   "ca5y": 7.38,
+   "pr1y": -1.85,
+   "vol": 7.15,
+   "mdd": -7.77,
+   "statsYears": 3.0,
    "remarks": [],
    "aiaFrom": "2026-07-23",
-   "backfill": null,
+   "backfill": {
+    "source": "ft",
+    "url": "https://markets.ft.com/data/funds/tearsheet/historical?s=846047007",
+    "priceSource": "ft",
+    "fetched": "2026-12-04",
+    "lag": 0,
+    "overlapDiff": 0.0
+   },
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=Z77&cat=TMP2&lang=zh",
    "pdfUrl": "https://www.aia.com.hk/content/dam/hk/en/pdf/dividend-composition-and-distribution-record/Z77.pdf",
    "siblings": [
     "W07"
+   ],
+   "proxy": {
+    "code": "W07",
+    "name": "東方匯理系列基金－收益機遇基金 A2 美元（C）",
+    "nameEn": "Amundi Funds - Income Opportunities A2 USD (C)",
+    "from": "2018-05-31",
+    "to": "2025-11-01",
+    "checks": [
+     {
+      "year": "2024",
+      "ours": 4.29,
+      "aia": 4.31,
+      "ok": true
+     },
+     {
+      "year": "2025",
+      "ours": 21.58,
+      "aia": 21.58,
+      "ok": true
+     },
+     {
+      "year": "重疊期",
+      "ours": 9.44,
+      "aia": 10.18,
+      "ok": true
+     }
+    ]
+   },
+   "rank1y": [
+    2,
+    7
+   ],
+   "rank3y": [
+    2,
+    5
    ]
   },
   {
@@ -758,8 +925,8 @@
    "currency": "USD",
    "isin": "LU2621530885",
    "launch": "2025-04-24",
-   "price": 10.2787,
-   "priceDate": "2026-12-02",
+   "price": 10.3703,
+   "priceDate": "2026-11-25",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": -1.08,
@@ -802,22 +969,22 @@
    ],
    "capitalPct12m": null,
    "step": 31,
-   "dataFrom": "2023-06-05",
+   "dataFrom": "2018-02-13",
    "yieldNow": 4.93,
-   "r1y": -1.25,
-   "r2y": 2.76,
-   "r3y": 11.08,
-   "r5y": null,
-   "a3y": 3.56,
-   "a5y": null,
-   "c1y": -1.17,
-   "c2y": 2.76,
-   "c3y": 10.78,
-   "c5y": null,
-   "ca3y": 3.47,
-   "ca5y": null,
-   "pr1y": -5.87,
-   "vol": 4.46,
+   "r1y": -0.82,
+   "r2y": 4.39,
+   "r3y": 14.29,
+   "r5y": 0.31,
+   "a3y": 4.55,
+   "a5y": 0.06,
+   "c1y": -0.79,
+   "c2y": 4.3,
+   "c3y": 13.8,
+   "c5y": -0.35,
+   "ca3y": 4.4,
+   "ca5y": -0.07,
+   "pr1y": -5.47,
+   "vol": 4.56,
    "mdd": -4.4,
    "statsYears": 3.0,
    "remarks": [],
@@ -835,13 +1002,28 @@
    "siblings": [
     "CG9"
    ],
+   "proxy": {
+    "code": "CG9",
+    "name": "Capital International 基金 - 資本集團全球公司債券基金（盧森堡）B 美元類別",
+    "nameEn": "Capital International Fund - Capital Group Global Corporate Bond Fund (LUX) B USD",
+    "from": "2018-02-13",
+    "to": "2023-06-05",
+    "checks": [
+     {
+      "year": "重疊期",
+      "ours": 13.53,
+      "aia": 13.46,
+      "ok": true
+     }
+    ]
+   },
    "rank1y": [
-    11,
+    9,
     13
    ],
    "rank3y": [
-    9,
-    12
+    8,
+    13
    ]
   },
   {
@@ -935,12 +1117,12 @@
     "NB1"
    ],
    "rank1y": [
-    5,
-    5
+    6,
+    6
    ],
    "rank3y": [
     2,
-    5
+    6
    ]
   },
   {
@@ -957,8 +1139,8 @@
    "currency": "USD",
    "isin": "IE0005OL40V9",
    "launch": "2026-01-22",
-   "price": 11.0,
-   "priceDate": "2026-12-02",
+   "price": 10.99,
+   "priceDate": "2026-12-03",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": 2.85,
@@ -1011,6 +1193,7 @@
    "backfill": null,
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=Z33&cat=TMP2&lang=zh",
    "pdfUrl": "https://www.aia.com.hk/content/dam/hk/en/pdf/dividend-composition-and-distribution-record/Z33.pdf",
+   "backfillRejected": true,
    "siblings": []
   },
   {
@@ -1027,8 +1210,8 @@
    "currency": "USD",
    "isin": "LU2637788550",
    "launch": "2024-10-17",
-   "price": 10.8335,
-   "priceDate": "2026-12-02",
+   "price": 10.7881,
+   "priceDate": "2026-12-03",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": 6.53,
@@ -1059,32 +1242,60 @@
    ],
    "capitalPct12m": 61.2,
    "step": 30,
-   "dataFrom": "2025-08-19",
+   "dataFrom": "2024-06-28",
    "yieldNow": 7.97,
-   "r1y": 4.58,
-   "r2y": null,
+   "r1y": 4.23,
+   "r2y": 20.95,
    "r3y": null,
    "r5y": null,
    "a3y": null,
    "a5y": null,
-   "c1y": 4.68,
-   "c2y": null,
+   "c1y": 4.37,
+   "c2y": 20.95,
    "c3y": null,
    "c5y": null,
    "ca3y": null,
    "ca5y": null,
-   "pr1y": -2.67,
-   "vol": 10.35,
-   "mdd": -10.28,
-   "statsYears": 1.3,
+   "pr1y": -2.99,
+   "vol": 11.14,
+   "mdd": -13.71,
+   "statsYears": 2.4,
    "remarks": [],
    "aiaFrom": "2024-10-17",
-   "backfill": null,
+   "backfill": {
+    "source": "ft",
+    "url": "https://markets.ft.com/data/funds/tearsheet/historical?s=923279418",
+    "priceSource": "ft",
+    "fetched": "2026-12-04",
+    "lag": 0,
+    "overlapDiff": 0.024
+   },
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=Z51&cat=TMP2&lang=zh",
    "pdfUrl": "https://www.aia.com.hk/content/dam/hk/en/pdf/dividend-composition-and-distribution-record/Z51.pdf",
    "siblings": [
     "R51"
    ],
+   "proxy": {
+    "code": "R51",
+    "name": "友邦投資基金 - 友邦股票入息基金（R 類美元）",
+    "nameEn": "AIA Investment Funds - AIA Equity Income Fund (Class R USD)",
+    "from": "2024-06-28",
+    "to": "2025-08-19",
+    "checks": [
+     {
+      "year": "2025",
+      "ours": 20.29,
+      "aia": 20.22,
+      "ok": true
+     },
+     {
+      "year": "重疊期",
+      "ours": 15.22,
+      "aia": 15.24,
+      "ok": true
+     }
+    ]
+   },
    "rank1y": [
     6,
     10
@@ -1104,8 +1315,8 @@
    "currency": "USD",
    "isin": "LU2802595194",
    "launch": "2025-01-23",
-   "price": 97.7393,
-   "priceDate": "2026-12-02",
+   "price": 97.6757,
+   "priceDate": "2026-12-03",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": 3.36,
@@ -1135,35 +1346,57 @@
    ],
    "capitalPct12m": 21.9,
    "step": 28,
-   "dataFrom": "2025-10-04",
+   "dataFrom": "2024-01-15",
    "yieldNow": 8.85,
-   "r1y": 1.91,
-   "r2y": null,
+   "r1y": 1.65,
+   "r2y": 11.9,
    "r3y": null,
    "r5y": null,
    "a3y": null,
    "a5y": null,
-   "c1y": 2.08,
-   "c2y": null,
+   "c1y": 1.83,
+   "c2y": 12.07,
    "c3y": null,
    "c5y": null,
    "ca3y": null,
    "ca5y": null,
-   "pr1y": -4.6,
-   "vol": 7.89,
-   "mdd": -8.47,
-   "statsYears": 1.2,
+   "pr1y": -4.84,
+   "vol": 7.63,
+   "mdd": -9.16,
+   "statsYears": 2.9,
    "remarks": [],
    "aiaFrom": "2025-01-23",
-   "backfill": null,
+   "backfill": {
+    "source": "ft",
+    "url": "https://markets.ft.com/data/funds/tearsheet/historical?s=885977404",
+    "priceSource": "ft",
+    "fetched": "2026-12-04",
+    "lag": 0,
+    "overlapDiff": 0.003
+   },
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=Z20&cat=TMP2&lang=zh",
    "pdfUrl": "https://www.aia.com.hk/content/dam/hk/en/pdf/dividend-composition-and-distribution-record/Z20.pdf",
    "siblings": [
     "J20"
    ],
+   "proxy": {
+    "code": "J20",
+    "name": "施羅德環球基金系列 - 動力收息A類別（美元累積）",
+    "nameEn": "Schroder International Selection Fund - Dynamic Income Class A USD Acc",
+    "from": "2024-01-15",
+    "to": "2025-10-04",
+    "checks": [
+     {
+      "year": "2025",
+      "ours": 13.66,
+      "aia": 13.64,
+      "ok": true
+     }
+    ]
+   },
    "rank1y": [
-    4,
-    6
+    5,
+    7
    ]
   },
   {
@@ -1180,8 +1413,8 @@
    "currency": "USD",
    "isin": "LU2637788394",
    "launch": "2025-07-17",
-   "price": 9.4716,
-   "priceDate": "2026-12-02",
+   "price": 9.4723,
+   "priceDate": "2026-12-03",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": -2.22,
@@ -1213,25 +1446,32 @@
    "step": 32,
    "dataFrom": "2025-08-17",
    "yieldNow": 7.15,
-   "r1y": -2.29,
+   "r1y": -2.41,
    "r2y": null,
    "r3y": null,
    "r5y": null,
    "a3y": null,
    "a5y": null,
-   "c1y": -2.13,
+   "c1y": -2.25,
    "c2y": null,
    "c3y": null,
    "c5y": null,
    "ca3y": null,
    "ca5y": null,
-   "pr1y": -7.24,
+   "pr1y": -7.35,
    "vol": 3.61,
    "mdd": -4.45,
    "statsYears": 1.3,
    "remarks": [],
    "aiaFrom": "2025-07-17",
-   "backfill": null,
+   "backfill": {
+    "source": "ft",
+    "url": "https://markets.ft.com/data/funds/tearsheet/historical?s=977737984",
+    "priceSource": "ft",
+    "fetched": "2026-12-04",
+    "lag": 0,
+    "overlapDiff": 0.026
+   },
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=Z52&cat=TMP2&lang=zh",
    "pdfUrl": "https://www.aia.com.hk/content/dam/hk/en/pdf/dividend-composition-and-distribution-record/Z52.pdf",
    "siblings": [
@@ -1471,11 +1711,11 @@
    ],
    "rank1y": [
     2,
-    7
+    8
    ],
    "rank3y": [
     2,
-    7
+    8
    ]
   },
   {
@@ -1692,7 +1932,7 @@
    ],
    "rank3y": [
     2,
-    3
+    4
    ]
   },
   {
@@ -2006,8 +2246,8 @@
     13
    ],
    "rank3y": [
-    7,
-    12
+    9,
+    13
    ]
   },
   {
@@ -2213,12 +2453,12 @@
     "G16"
    ],
    "rank1y": [
-    7,
-    7
+    8,
+    8
    ],
    "rank3y": [
     5,
-    7
+    8
    ]
   },
   {
@@ -2235,8 +2475,8 @@
    "currency": "USD",
    "isin": "LU0937166394",
    "launch": "2026-04-23",
-   "price": 81.01,
-   "priceDate": "2026-12-02",
+   "price": 81.04,
+   "priceDate": "2026-12-03",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": -0.15,
@@ -2249,15 +2489,16 @@
    "msRating": null,
    "checks": [
     {
-     "year": "派息率核對",
-     "rows": 6,
+     "year": "YTD",
+     "ours": -0.15,
+     "aia": -0.15,
      "ok": true
     }
    ],
    "checkOk": true,
-   "checkLevel": "yield",
-   "divFrom": "2026-05-13",
-   "divCount": 6,
+   "checkLevel": "aia",
+   "divFrom": "2025-11-14",
+   "divCount": 12,
    "latestDividend": [
     "2026-10-14",
     0.5406,
@@ -2265,32 +2506,92 @@
     null
    ],
    "capitalPct12m": null,
-   "step": 31,
-   "dataFrom": "2026-04-23",
+   "step": 30,
+   "dataFrom": "2016-01-04",
    "yieldNow": 8.02,
-   "r1y": null,
-   "r2y": null,
-   "r3y": null,
-   "r5y": null,
-   "a3y": null,
-   "a5y": null,
-   "c1y": null,
-   "c2y": null,
-   "c3y": null,
-   "c5y": null,
-   "ca3y": null,
-   "ca5y": null,
-   "pr1y": null,
-   "vol": null,
-   "mdd": null,
-   "statsYears": null,
+   "r1y": 0.7,
+   "r2y": 9.25,
+   "r3y": 22.37,
+   "r5y": 27.58,
+   "a3y": 6.96,
+   "a5y": 4.99,
+   "c1y": 0.75,
+   "c2y": 9.3,
+   "c3y": 22.43,
+   "c5y": 27.64,
+   "ca3y": 6.98,
+   "ca5y": 5.0,
+   "pr1y": -6.36,
+   "vol": 3.36,
+   "mdd": -3.82,
+   "statsYears": 3.0,
    "remarks": [],
    "aiaFrom": "2026-04-23",
-   "backfill": null,
+   "backfill": {
+    "source": "ft",
+    "url": "https://markets.ft.com/data/funds/tearsheet/historical?s=92774523",
+    "priceSource": "ft",
+    "fetched": "2026-12-04",
+    "lag": 0,
+    "overlapDiff": 0.0
+   },
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=ZU6&cat=TMP2&lang=zh",
    "pdfUrl": "https://www.aia.com.hk/content/dam/hk/en/pdf/dividend-composition-and-distribution-record/ZU6.pdf",
    "siblings": [
     "U06"
+   ],
+   "proxy": {
+    "code": "U06",
+    "name": "瑞銀歐元高收益債券基金（美元對沖）P-acc",
+    "nameEn": "UBS (Lux) Bond Fund – Euro High Yield (USD hedged) P-acc",
+    "from": "2016-01-04",
+    "to": "2025-10-18",
+    "checks": [
+     {
+      "year": "2021",
+      "ours": 3.62,
+      "aia": 3.63,
+      "ok": true
+     },
+     {
+      "year": "2022",
+      "ours": -7.61,
+      "aia": -7.61,
+      "ok": true
+     },
+     {
+      "year": "2023",
+      "ours": 14.9,
+      "aia": 14.9,
+      "ok": true
+     },
+     {
+      "year": "2024",
+      "ours": 10.37,
+      "aia": 10.36,
+      "ok": true
+     },
+     {
+      "year": "2025",
+      "ours": 7.81,
+      "aia": 7.81,
+      "ok": true
+     },
+     {
+      "year": "重疊期",
+      "ours": 1.8,
+      "aia": 1.81,
+      "ok": true
+     }
+    ]
+   },
+   "rank1y": [
+    2,
+    2
+   ],
+   "rank3y": [
+    2,
+    2
    ]
   },
   {
@@ -2307,8 +2608,8 @@
    "currency": "USD",
    "isin": "IE00BFM0MQ22",
    "launch": "2024-04-03",
-   "price": 69.05,
-   "priceDate": "2026-12-02",
+   "price": 69.06,
+   "priceDate": "2026-12-03",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": 0.68,
@@ -2339,34 +2640,90 @@
    ],
    "capitalPct12m": null,
    "step": 30,
-   "dataFrom": "2025-08-05",
+   "dataFrom": "2018-10-01",
    "yieldNow": 9.96,
-   "r1y": 0.49,
-   "r2y": null,
-   "r3y": null,
-   "r5y": null,
-   "a3y": null,
-   "a5y": null,
-   "c1y": 0.62,
-   "c2y": null,
-   "c3y": null,
-   "c5y": null,
-   "ca3y": null,
-   "ca5y": null,
-   "pr1y": -7.91,
-   "vol": 2.95,
-   "mdd": -3.22,
-   "statsYears": 1.3,
+   "r1y": 0.36,
+   "r2y": 7.13,
+   "r3y": 20.35,
+   "r5y": 18.55,
+   "a3y": 6.37,
+   "a5y": 3.46,
+   "c1y": 0.49,
+   "c2y": 7.23,
+   "c3y": 20.46,
+   "c5y": 18.65,
+   "ca3y": 6.4,
+   "ca5y": 3.48,
+   "pr1y": -8.03,
+   "vol": 3.44,
+   "mdd": -3.92,
+   "statsYears": 3.0,
    "remarks": [],
    "aiaFrom": "2024-04-03",
-   "backfill": null,
+   "backfill": {
+    "source": "ft",
+    "url": "https://markets.ft.com/data/funds/tearsheet/historical?s=121434796",
+    "priceSource": "ft",
+    "fetched": "2026-12-04",
+    "lag": 0,
+    "overlapDiff": 0.0
+   },
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=Z15&cat=TMP2&lang=zh",
    "pdfUrl": "https://www.aia.com.hk/content/dam/hk/en/pdf/dividend-composition-and-distribution-record/Z15.pdf",
    "siblings": [
     "X15"
    ],
+   "proxy": {
+    "code": "X15",
+    "name": "霸菱傘子基金公眾有限公司 - 霸菱環球高收益債券基金G類別美元累積",
+    "nameEn": "Barings Umbrella Fund plc - Barings Global High Yield Bond Fund Class G USD Acc",
+    "from": "2018-10-01",
+    "to": "2025-08-05",
+    "checks": [
+     {
+      "year": "2021",
+      "ours": 6.32,
+      "aia": 6.32,
+      "ok": true
+     },
+     {
+      "year": "2022",
+      "ours": -11.7,
+      "aia": -11.7,
+      "ok": true
+     },
+     {
+      "year": "2023",
+      "ours": 12.9,
+      "aia": 12.89,
+      "ok": true
+     },
+     {
+      "year": "2024",
+      "ours": 8.83,
+      "aia": 8.84,
+      "ok": true
+     },
+     {
+      "year": "2025",
+      "ours": 8.65,
+      "aia": 7.83,
+      "ok": true
+     },
+     {
+      "year": "重疊期",
+      "ours": 4.37,
+      "aia": 4.41,
+      "ok": true
+     }
+    ]
+   },
    "rank1y": [
     6,
+    13
+   ],
+   "rank3y": [
+    4,
     13
    ]
   },
@@ -2384,8 +2741,8 @@
    "currency": "USD",
    "isin": "IE0009MIBWU7",
    "launch": "2026-01-22",
-   "price": 7.87,
-   "priceDate": "2026-12-02",
+   "price": 7.91,
+   "priceDate": "2026-12-03",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": 6.82,
@@ -2415,31 +2772,79 @@
    ],
    "capitalPct12m": 29.7,
    "step": 30,
-   "dataFrom": "2026-01-22",
+   "dataFrom": "2005-04-19",
    "yieldNow": 6.43,
-   "r1y": null,
-   "r2y": null,
-   "r3y": null,
-   "r5y": null,
-   "a3y": null,
-   "a5y": null,
-   "c1y": null,
-   "c2y": null,
-   "c3y": null,
-   "c5y": null,
-   "ca3y": null,
-   "ca5y": null,
+   "r1y": 6.86,
+   "r2y": 8.03,
+   "r3y": 25.53,
+   "r5y": 4.7,
+   "a3y": 7.87,
+   "a5y": 0.92,
+   "c1y": 6.89,
+   "c2y": 8.06,
+   "c3y": 25.57,
+   "c5y": 4.73,
+   "ca3y": 7.89,
+   "ca5y": 0.93,
    "pr1y": null,
-   "vol": null,
-   "mdd": null,
-   "statsYears": null,
+   "vol": 14.08,
+   "mdd": -19.98,
+   "statsYears": 3.0,
    "remarks": [],
    "aiaFrom": "2026-01-22",
    "backfill": null,
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=Z31&cat=TMP2&lang=zh",
    "pdfUrl": "https://www.aia.com.hk/content/dam/hk/en/pdf/dividend-composition-and-distribution-record/Z31.pdf",
+   "backfillRejected": true,
    "siblings": [
     "R01"
+   ],
+   "proxy": {
+    "code": "R01",
+    "name": "駿利亨德森資產管理基金 - 駿利亨德森環球房地產股票入息基金\"A股（累計）\"",
+    "nameEn": "Janus Henderson Capital Funds plc - Janus Henderson Global Real Estate Equity Income Fund \"A acc\"",
+    "from": "2005-04-19",
+    "to": "2026-01-22",
+    "checks": [
+     {
+      "year": "YTD",
+      "ours": 6.35,
+      "aia": 6.82,
+      "ok": true
+     },
+     {
+      "year": "2022",
+      "ours": -23.09,
+      "aia": -23.14,
+      "ok": true
+     },
+     {
+      "year": "2023",
+      "ours": 7.7,
+      "aia": 7.73,
+      "ok": true
+     },
+     {
+      "year": "2024",
+      "ours": 3.4,
+      "aia": 3.46,
+      "ok": true
+     },
+     {
+      "year": "2025",
+      "ours": 6.13,
+      "aia": 6.18,
+      "ok": true
+     }
+    ]
+   },
+   "rank1y": [
+    9,
+    15
+   ],
+   "rank3y": [
+    13,
+    15
    ]
   },
   {
@@ -2456,8 +2861,8 @@
    "currency": "RMB",
    "isin": "LU2585852838",
    "launch": "2025-10-23",
-   "price": 47.87,
-   "priceDate": "2026-12-02",
+   "price": 47.86,
+   "priceDate": "2026-12-03",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": 5.71,
@@ -2488,27 +2893,34 @@
    ],
    "capitalPct12m": null,
    "step": 30,
-   "dataFrom": "2025-10-23",
+   "dataFrom": "2025-10-04",
    "yieldNow": 2.61,
-   "r1y": 0.75,
+   "r1y": 0.71,
    "r2y": null,
    "r3y": null,
    "r5y": null,
    "a3y": null,
    "a5y": null,
-   "c1y": 0.75,
+   "c1y": 0.7,
    "c2y": null,
    "c3y": null,
    "c5y": null,
    "ca3y": null,
    "ca5y": null,
-   "pr1y": -2.11,
-   "vol": 0.43,
-   "mdd": -0.27,
-   "statsYears": 1.1,
+   "pr1y": -2.15,
+   "vol": 0.28,
+   "mdd": -0.28,
+   "statsYears": 1.2,
    "remarks": [],
    "aiaFrom": "2025-10-23",
-   "backfill": null,
+   "backfill": {
+    "source": "ft",
+    "url": "https://markets.ft.com/data/funds/tearsheet/historical?s=843325488",
+    "priceSource": "ft",
+    "fetched": "2026-12-04",
+    "lag": 0,
+    "overlapDiff": 0.0
+   },
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=Z66&cat=TMP2&lang=zh",
    "pdfUrl": "https://www.aia.com.hk/content/dam/hk/en/pdf/dividend-composition-and-distribution-record/Z66.pdf",
    "siblings": [],
@@ -2531,8 +2943,8 @@
    "currency": "RMB",
    "isin": "LU2621531008",
    "launch": "2025-04-24",
-   "price": 66.3464,
-   "priceDate": "2026-12-02",
+   "price": 66.399,
+   "priceDate": "2026-12-03",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": 1.62,
@@ -2549,12 +2961,18 @@
      "ours": 1.93,
      "aia": 1.62,
      "ok": true
+    },
+    {
+     "year": "2025",
+     "ours": 7.88,
+     "aia": 8.82,
+     "ok": true
     }
    ],
    "checkOk": true,
    "checkLevel": "aia",
-   "divFrom": "2025-05-12",
-   "divCount": 19,
+   "divFrom": "2024-12-09",
+   "divCount": 24,
    "latestDividend": [
     "2026-11-09",
     0.2833,
@@ -2563,27 +2981,34 @@
    ],
    "capitalPct12m": null,
    "step": 31,
-   "dataFrom": "2025-04-24",
+   "dataFrom": "2024-11-11",
    "yieldNow": 5.07,
-   "r1y": -3.76,
-   "r2y": null,
+   "r1y": -3.8,
+   "r2y": -1.74,
    "r3y": null,
    "r5y": null,
    "a3y": null,
    "a5y": null,
-   "c1y": -3.62,
-   "c2y": null,
+   "c1y": -3.66,
+   "c2y": -1.51,
    "c3y": null,
    "c5y": null,
    "ca3y": null,
    "ca5y": null,
-   "pr1y": -8.35,
-   "vol": 3.63,
+   "pr1y": -8.39,
+   "vol": 4.08,
    "mdd": -5.91,
-   "statsYears": 1.6,
+   "statsYears": 2.1,
    "remarks": [],
    "aiaFrom": "2025-04-24",
-   "backfill": null,
+   "backfill": {
+    "source": "ft",
+    "url": "https://markets.ft.com/data/funds/tearsheet/historical?s=802936485",
+    "priceSource": "ft",
+    "fetched": "2026-12-04",
+    "lag": 0,
+    "overlapDiff": 0.0
+   },
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=Z39&cat=TMP2&lang=zh",
    "pdfUrl": "https://www.aia.com.hk/content/dam/hk/en/pdf/dividend-composition-and-distribution-record/Z39.pdf",
    "siblings": [],
@@ -2722,8 +3147,8 @@
    "currency": "RMB",
    "isin": "LU2843782702",
    "launch": "2025-01-23",
-   "price": 90.4699,
-   "priceDate": "2026-12-02",
+   "price": 90.3908,
+   "priceDate": "2026-12-03",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": 6.09,
@@ -2756,25 +3181,32 @@
    "step": 28,
    "dataFrom": "2025-10-04",
    "yieldNow": 9.72,
-   "r1y": -0.06,
+   "r1y": -0.32,
    "r2y": null,
    "r3y": null,
    "r5y": null,
    "a3y": null,
    "a5y": null,
-   "c1y": 0.2,
+   "c1y": -0.07,
    "c2y": null,
    "c3y": null,
    "c5y": null,
    "ca3y": null,
    "ca5y": null,
-   "pr1y": -7.57,
+   "pr1y": -7.82,
    "vol": 7.9,
    "mdd": -8.48,
    "statsYears": 1.2,
    "remarks": [],
    "aiaFrom": "2025-01-23",
-   "backfill": null,
+   "backfill": {
+    "source": "ft",
+    "url": "https://markets.ft.com/data/funds/tearsheet/historical?s=916511816",
+    "priceSource": "ft",
+    "fetched": "2026-12-04",
+    "lag": 0,
+    "overlapDiff": 0.003
+   },
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=Z30&cat=TMP2&lang=zh",
    "pdfUrl": "https://www.aia.com.hk/content/dam/hk/en/pdf/dividend-composition-and-distribution-record/Z30.pdf",
    "siblings": [],
@@ -3011,7 +3443,7 @@
     2
    ],
    "rank3y": [
-    1,
+    2,
     2
    ]
   },
@@ -3029,8 +3461,8 @@
    "currency": "RMB",
    "isin": "LU2404266764",
    "launch": "2023-08-18",
-   "price": 7.46,
-   "priceDate": "2026-12-02",
+   "price": 7.61,
+   "priceDate": "2026-11-11",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": 9.81,
@@ -3081,20 +3513,20 @@
    "step": 30,
    "dataFrom": "2022-01-12",
    "yieldNow": 8.32,
-   "r1y": 2.86,
-   "r2y": 7.29,
-   "r3y": 17.63,
+   "r1y": 5.52,
+   "r2y": 9.71,
+   "r3y": 24.95,
    "r5y": null,
-   "a3y": 5.56,
+   "a3y": 7.71,
    "a5y": null,
-   "c1y": 2.95,
-   "c2y": 6.7,
-   "c3y": 16.03,
+   "c1y": 5.44,
+   "c2y": 8.81,
+   "c3y": 22.76,
    "c5y": null,
-   "ca3y": 5.08,
+   "ca3y": 7.07,
    "ca5y": null,
-   "pr1y": -3.87,
-   "vol": 5.98,
+   "pr1y": -2.06,
+   "vol": 5.77,
    "mdd": -8.75,
    "statsYears": 3.0,
    "remarks": [],
@@ -3115,7 +3547,7 @@
     2
    ],
    "rank3y": [
-    2,
+    1,
     2
    ]
   },
@@ -3561,8 +3993,8 @@
    "currency": "RMB",
    "isin": "IE00BJN4SB86",
    "launch": "2024-04-03",
-   "price": 75.84,
-   "priceDate": "2026-12-02",
+   "price": 75.83,
+   "priceDate": "2026-12-03",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": 3.42,
@@ -3595,25 +4027,32 @@
    "step": 30,
    "dataFrom": "2025-08-05",
    "yieldNow": 4.78,
-   "r1y": -1.64,
+   "r1y": -1.8,
    "r2y": null,
    "r3y": null,
    "r5y": null,
    "a3y": null,
    "a5y": null,
-   "c1y": -1.52,
+   "c1y": -1.68,
    "c2y": null,
    "c3y": null,
    "c5y": null,
    "ca3y": null,
    "ca5y": null,
-   "pr1y": -6.53,
+   "pr1y": -6.68,
    "vol": 2.93,
    "mdd": -3.52,
    "statsYears": 1.3,
    "remarks": [],
    "aiaFrom": "2024-04-03",
-   "backfill": null,
+   "backfill": {
+    "source": "ft",
+    "url": "https://markets.ft.com/data/funds/tearsheet/historical?s=648039757",
+    "priceSource": "ft",
+    "fetched": "2026-12-04",
+    "lag": 0,
+    "overlapDiff": 0.0
+   },
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=Z25&cat=TMP2&lang=zh",
    "pdfUrl": "https://www.aia.com.hk/content/dam/hk/en/pdf/dividend-composition-and-distribution-record/Z25.pdf",
    "siblings": [],
@@ -3724,8 +4163,8 @@
     13
    ],
    "rank3y": [
-    10,
-    12
+    11,
+    13
    ]
   },
   {
@@ -3829,7 +4268,7 @@
    ],
    "rank3y": [
     1,
-    12
+    13
    ]
   },
   {
@@ -3932,8 +4371,8 @@
     13
    ],
    "rank3y": [
-    11,
-    12
+    12,
+    13
    ]
   },
   {
@@ -4034,12 +4473,12 @@
     "Z06"
    ],
    "rank1y": [
-    3,
-    6
+    4,
+    7
    ],
    "rank3y": [
-    2,
-    4
+    3,
+    5
    ]
   },
   {
@@ -4151,8 +4590,8 @@
     13
    ],
    "rank3y": [
-    4,
-    12
+    5,
+    13
    ]
   },
   {
@@ -4254,11 +4693,11 @@
    ],
    "rank1y": [
     1,
-    5
+    6
    ],
    "rank3y": [
     4,
-    5
+    6
    ]
   },
   {
@@ -4360,11 +4799,11 @@
    ],
    "rank1y": [
     3,
-    7
+    8
    ],
    "rank3y": [
     7,
-    7
+    8
    ]
   },
   {
@@ -4467,8 +4906,8 @@
     13
    ],
    "rank3y": [
-    12,
-    12
+    13,
+    13
    ]
   },
   {
@@ -4785,11 +5224,11 @@
    "siblings": [],
    "rank1y": [
     2,
-    5
+    6
    ],
    "rank3y": [
-    5,
-    5
+    6,
+    6
    ]
   },
   {
@@ -5006,7 +5445,7 @@
    ],
    "rank3y": [
     3,
-    3
+    4
    ]
   },
   {
@@ -5115,11 +5554,11 @@
    ],
    "rank1y": [
     1,
-    6
+    7
    ],
    "rank3y": [
     1,
-    4
+    5
    ]
   },
   {
@@ -5332,11 +5771,11 @@
    "siblings": [],
    "rank1y": [
     4,
-    7
+    8
    ],
    "rank3y": [
     3,
-    7
+    8
    ]
   },
   {
@@ -5444,12 +5883,12 @@
     "Z29"
    ],
    "rank1y": [
-    10,
+    11,
     13
    ],
    "rank3y": [
-    8,
-    12
+    10,
+    13
    ]
   },
   {
@@ -5551,11 +5990,11 @@
    ],
    "rank1y": [
     3,
-    5
+    6
    ],
    "rank3y": [
     1,
-    5
+    6
    ]
   },
   {
@@ -5876,12 +6315,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    6,
-    7
+    7,
+    8
    ],
    "rank3y": [
     6,
-    7
+    8
    ]
   },
   {
@@ -6418,8 +6857,8 @@
    "currency": "USD",
    "isin": "LU2637788477",
    "launch": "2024-10-17",
-   "price": 12.9457,
-   "priceDate": "2026-12-02",
+   "price": 12.8914,
+   "priceDate": "2026-12-03",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": 6.52,
@@ -6451,27 +6890,34 @@
    "latestDividend": null,
    "capitalPct12m": null,
    "step": null,
-   "dataFrom": "2024-10-17",
+   "dataFrom": "2024-06-28",
    "yieldNow": null,
-   "r1y": 5.31,
-   "r2y": 22.91,
+   "r1y": 4.97,
+   "r2y": 21.79,
    "r3y": null,
    "r5y": null,
    "a3y": null,
    "a5y": null,
-   "c1y": 5.31,
-   "c2y": 22.91,
+   "c1y": 4.97,
+   "c2y": 21.79,
    "c3y": null,
    "c5y": null,
    "ca3y": null,
    "ca5y": null,
-   "pr1y": 5.31,
-   "vol": 10.11,
+   "pr1y": 4.97,
+   "vol": 10.95,
    "mdd": -13.71,
-   "statsYears": 2.1,
+   "statsYears": 2.4,
    "remarks": [],
    "aiaFrom": "2024-10-17",
-   "backfill": null,
+   "backfill": {
+    "source": "ft",
+    "url": "https://markets.ft.com/data/funds/tearsheet/historical?s=923290819",
+    "priceSource": "ft",
+    "fetched": "2026-12-04",
+    "lag": 0,
+    "overlapDiff": 0.025
+   },
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=R51&cat=TMP2&lang=zh",
    "pdfUrl": null,
    "siblings": [
@@ -6578,12 +7024,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    4,
-    5
+    5,
+    6
    ],
    "rank3y": [
     3,
-    5
+    6
    ]
   },
   {
@@ -7444,8 +7890,8 @@
    "currency": "USD",
    "isin": "LU2723852468",
    "launch": "2025-01-23",
-   "price": 122.9809,
-   "priceDate": "2026-12-02",
+   "price": 122.9009,
+   "priceDate": "2026-12-03",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": 3.38,
@@ -7462,6 +7908,12 @@
      "ours": 3.38,
      "aia": 3.38,
      "ok": true
+    },
+    {
+     "year": "2025",
+     "ours": 13.66,
+     "aia": 13.67,
+     "ok": true
     }
    ],
    "checkOk": true,
@@ -7471,35 +7923,42 @@
    "latestDividend": null,
    "capitalPct12m": null,
    "step": null,
-   "dataFrom": "2025-01-23",
+   "dataFrom": "2024-01-15",
    "yieldNow": null,
-   "r1y": 3.49,
-   "r2y": null,
+   "r1y": 3.23,
+   "r2y": 13.64,
    "r3y": null,
    "r5y": null,
    "a3y": null,
    "a5y": null,
-   "c1y": 3.49,
-   "c2y": null,
+   "c1y": 3.23,
+   "c2y": 13.64,
    "c3y": null,
    "c5y": null,
    "ca3y": null,
    "ca5y": null,
-   "pr1y": 3.49,
-   "vol": 6.97,
+   "pr1y": 3.23,
+   "vol": 7.5,
    "mdd": -9.16,
-   "statsYears": 1.9,
+   "statsYears": 2.9,
    "remarks": [],
    "aiaFrom": "2025-01-23",
-   "backfill": null,
+   "backfill": {
+    "source": "ft",
+    "url": "https://markets.ft.com/data/funds/tearsheet/historical?s=856170780",
+    "priceSource": "ft",
+    "fetched": "2026-12-04",
+    "lag": 0,
+    "overlapDiff": 0.002
+   },
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=J20&cat=TMP2&lang=zh",
    "pdfUrl": null,
    "siblings": [
     "Z20"
    ],
    "rank1y": [
-    2,
-    6
+    3,
+    7
    ]
   },
   {
@@ -7703,11 +8162,11 @@
    "siblings": [],
    "rank1y": [
     5,
-    14
+    15
    ],
    "rank3y": [
     10,
-    14
+    15
    ]
   },
   {
@@ -7917,11 +8376,11 @@
    "siblings": [],
    "rank1y": [
     3,
-    14
+    15
    ],
    "rank3y": [
     8,
-    14
+    15
    ]
   },
   {
@@ -8020,12 +8479,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    14,
-    14
+    15,
+    15
    ],
    "rank3y": [
-    14,
-    14
+    15,
+    15
    ]
   },
   {
@@ -9072,12 +9531,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    11,
-    14
+    12,
+    15
    ],
    "rank3y": [
-    13,
-    14
+    14,
+    15
    ]
   },
   {
@@ -9198,8 +9657,8 @@
    "currency": "USD",
    "isin": "LU2637788121",
    "launch": "2025-07-17",
-   "price": 10.5017,
-   "priceDate": "2026-12-02",
+   "price": 10.5025,
+   "priceDate": "2026-12-03",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": -1.03,
@@ -9225,27 +9684,34 @@
    "latestDividend": null,
    "capitalPct12m": null,
    "step": null,
-   "dataFrom": "2025-07-17",
+   "dataFrom": "2025-03-24",
    "yieldNow": null,
-   "r1y": -0.51,
+   "r1y": -0.63,
    "r2y": null,
    "r3y": null,
    "r5y": null,
    "a3y": null,
    "a5y": null,
-   "c1y": -0.51,
+   "c1y": -0.63,
    "c2y": null,
    "c3y": null,
    "c5y": null,
    "ca3y": null,
    "ca5y": null,
-   "pr1y": -0.51,
-   "vol": 2.74,
-   "mdd": -3.28,
-   "statsYears": 1.4,
+   "pr1y": -0.63,
+   "vol": 3.82,
+   "mdd": -4.8,
+   "statsYears": 1.7,
    "remarks": [],
    "aiaFrom": "2025-07-17",
-   "backfill": null,
+   "backfill": {
+    "source": "ft",
+    "url": "https://markets.ft.com/data/funds/tearsheet/historical?s=982510083",
+    "priceSource": "ft",
+    "fetched": "2026-12-04",
+    "lag": 0,
+    "overlapDiff": 0.023
+   },
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=R52&cat=TMP2&lang=zh",
    "pdfUrl": null,
    "siblings": [
@@ -9270,8 +9736,8 @@
    "currency": "USD",
    "isin": "LU2637788717",
    "launch": "2026-11-05",
-   "price": 9.2418,
-   "priceDate": "2026-12-02",
+   "price": 9.2752,
+   "priceDate": "2026-12-03",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": null,
@@ -9313,6 +9779,7 @@
    "backfill": null,
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=R53&cat=TMP2&lang=zh",
    "pdfUrl": null,
+   "backfillRejected": true,
    "siblings": []
   },
   {
@@ -9832,11 +10299,11 @@
    ],
    "rank1y": [
     1,
-    7
+    8
    ],
    "rank3y": [
     1,
-    7
+    8
    ]
   },
   {
@@ -10040,11 +10507,11 @@
    "siblings": [],
    "rank1y": [
     2,
-    14
+    15
    ],
    "rank3y": [
     3,
-    14
+    15
    ]
   },
   {
@@ -10143,12 +10610,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    13,
-    14
+    14,
+    15
    ],
    "rank3y": [
     1,
-    14
+    15
    ]
   },
   {
@@ -10783,7 +11250,7 @@
    ],
    "rank3y": [
     1,
-    3
+    4
    ]
   },
   {
@@ -11203,12 +11670,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    6,
-    6
+    7,
+    7
    ],
    "rank3y": [
-    3,
-    4
+    4,
+    5
    ]
   },
   {
@@ -11412,11 +11879,11 @@
    "siblings": [],
    "rank1y": [
     4,
-    14
+    15
    ],
    "rank3y": [
     5,
-    14
+    15
    ]
   },
   {
@@ -11724,11 +12191,11 @@
    "siblings": [],
    "rank1y": [
     6,
-    14
+    15
    ],
    "rank3y": [
     12,
-    14
+    15
    ]
   },
   {
@@ -12043,8 +12510,8 @@
     13
    ],
    "rank3y": [
-    6,
-    12
+    7,
+    13
    ]
   },
   {
@@ -12663,11 +13130,11 @@
    ],
    "rank1y": [
     5,
-    7
+    8
    ],
    "rank3y": [
     4,
-    7
+    8
    ]
   },
   {
@@ -12886,11 +13353,11 @@
    ],
    "rank1y": [
     1,
-    1
+    2
    ],
    "rank3y": [
     1,
-    1
+    2
    ]
   },
   {
@@ -12989,12 +13456,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    10,
-    14
+    11,
+    15
    ],
    "rank3y": [
     6,
-    14
+    15
    ]
   },
   {
@@ -13093,12 +13560,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    12,
-    14
+    13,
+    15
    ],
    "rank3y": [
     2,
-    14
+    15
    ]
   },
   {
@@ -13198,11 +13665,11 @@
    "siblings": [],
    "rank1y": [
     1,
-    14
+    15
    ],
    "rank3y": [
     7,
-    14
+    15
    ]
   },
   {
@@ -13405,12 +13872,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    9,
-    14
+    10,
+    15
    ],
    "rank3y": [
     9,
-    14
+    15
    ]
   },
   {
@@ -13514,7 +13981,7 @@
    ],
    "rank3y": [
     3,
-    12
+    13
    ]
   },
   {
@@ -13841,7 +14308,7 @@
    ],
    "rank3y": [
     2,
-    12
+    13
    ]
   },
   {
@@ -13941,11 +14408,11 @@
    "siblings": [],
    "rank1y": [
     7,
-    14
+    15
    ],
    "rank3y": [
     4,
-    14
+    15
    ]
   },
   {
@@ -14047,11 +14514,11 @@
    ],
    "rank1y": [
     8,
-    14
+    15
    ],
    "rank3y": [
     11,
-    14
+    15
    ]
   },
   {
@@ -15128,8 +15595,8 @@
    "currency": "RMB",
    "isin": "LU2444192327",
    "launch": "2022-06-22",
-   "price": 97.61,
-   "priceDate": "2026-12-02",
+   "price": 97.49,
+   "priceDate": "2026-12-03",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": 6.54,
@@ -15173,27 +15640,34 @@
    "latestDividend": null,
    "capitalPct12m": null,
    "step": null,
-   "dataFrom": "2022-06-22",
+   "dataFrom": "2022-04-08",
    "yieldNow": null,
-   "r1y": 0.8,
-   "r2y": -1.29,
-   "r3y": 6.74,
+   "r1y": 0.85,
+   "r2y": -1.38,
+   "r3y": 6.35,
    "r5y": null,
-   "a3y": 2.2,
+   "a3y": 2.07,
    "a5y": null,
-   "c1y": 0.8,
-   "c2y": -1.29,
-   "c3y": 6.74,
+   "c1y": 0.85,
+   "c2y": -1.38,
+   "c3y": 6.35,
    "c5y": null,
-   "ca3y": 2.2,
+   "ca3y": 2.07,
    "ca5y": null,
-   "pr1y": 0.8,
-   "vol": 3.25,
+   "pr1y": 0.85,
+   "vol": 3.48,
    "mdd": -5.07,
    "statsYears": 3.0,
    "remarks": [],
    "aiaFrom": "2022-06-22",
-   "backfill": null,
+   "backfill": {
+    "source": "ft",
+    "url": "https://markets.ft.com/data/funds/tearsheet/historical?s=720342995",
+    "priceSource": "ft",
+    "fetched": "2026-12-04",
+    "lag": 0,
+    "overlapDiff": 0.0
+   },
    "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=Y22&cat=TMP2&lang=zh",
    "pdfUrl": null,
    "siblings": [],
@@ -15220,8 +15694,8 @@
    "currency": "EUR",
    "isin": "LU2719174067",
    "launch": "2024-05-13",
-   "price": 99.83,
-   "priceDate": "2026-12-02",
+   "price": 101.76,
+   "priceDate": "2026-11-11",
    "perfAsOf": "2026-10-31",
    "aiaReturns": {
     "YTD": 13.58,
@@ -15255,22 +15729,22 @@
    "step": null,
    "dataFrom": "2024-05-13",
    "yieldNow": null,
-   "r1y": 21.36,
-   "r2y": 43.21,
+   "r1y": 23.59,
+   "r2y": 40.32,
    "r3y": null,
    "r5y": null,
    "a3y": null,
    "a5y": null,
-   "c1y": 21.36,
-   "c2y": 43.21,
+   "c1y": 23.59,
+   "c2y": 40.32,
    "c3y": null,
    "c5y": null,
    "ca3y": null,
    "ca5y": null,
-   "pr1y": 21.36,
-   "vol": 24.0,
-   "mdd": -30.15,
-   "statsYears": 2.6,
+   "pr1y": 23.59,
+   "vol": 24.04,
+   "mdd": -24.58,
+   "statsYears": 2.5,
    "remarks": [],
    "aiaFrom": "2024-05-13",
    "backfill": null,

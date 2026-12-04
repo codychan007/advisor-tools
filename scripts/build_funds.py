@@ -486,7 +486,7 @@ def choose_dividends(runs, stored, prices, aia_years, perf_as_of, fx):
     return None, base, res, ok
 
 
-def summary(prices, divs, dist):
+def summary(prices, divs, dist, data_from_override=None, price_from=None):
     """Numbers for the fund list. Same method as assets/js/fundcalc.js (tests/fund.test.js checks they agree).
     step      = usual days between dividends; dataFrom = earliest start date with full data
     yieldNow  = latest dividend / ex-date price x payments per year (simple, %)
@@ -508,6 +508,9 @@ def summary(prices, divs, dist):
         per_year = 12 if step < 45 else (4 if step < 120 else (2 if step < 250 else 1))
         out.update(step=step, dataFrom=data_from.isoformat(),
                    yieldNow=round(divs[-1][1] / nav * per_year * 100, 2) if nav else None)
+    if data_from_override:                       # older part from another class of the same fund (splice_proxy)
+        data_from = data_from_override
+        out["dataFrom"] = data_from.isoformat()
     end = prices.d[-1]
     for key, years in (("r1y", 1), ("r2y", 2), ("r3y", 3), ("r5y", 5)):
         start = end - dt.timedelta(days=365 * years)
@@ -522,7 +525,7 @@ def summary(prices, divs, dist):
     for key, src, years in (("ca3y", "c3y", 3), ("ca5y", "c5y", 5)):
         out[key] = round(((1 + out[src] / 100) ** (1 / years) - 1) * 100, 2) if out[src] is not None else None
     s1 = end - dt.timedelta(days=365)
-    out["pr1y"] = round((prices.on_or_before(end) / prices.on_or_before(s1) - 1) * 100, 2) if s1 >= prices.d[0] else None
+    out["pr1y"] = round((prices.on_or_before(end) / prices.on_or_before(s1) - 1) * 100, 2) if s1 >= (price_from or prices.d[0]) else None
     # risk numbers on the total-return index
     start = max(end - dt.timedelta(days=365 * 3), data_from)
     years = (end - start).days / 365
@@ -802,6 +805,68 @@ def process_once(code, en, zh, fx, dist, pf, aia_rows, bf):
     return fund, {"code": code, "prices": price_rows, "dividends": divs, "reinvest": adjust}, problem
 
 
+SPLICE_TOL = 1.0   # % points: spliced yearly return vs AIA's, and per-year gap between the two classes where both exist
+
+
+def splice_proxy(f, data, s, sdata):
+    """Cody 2026-12-04: a class that is new (or whose dividend history starts late) gets the years before its own full
+    data from another class of the SAME fund in the same currency (usually the accumulation class AIA also offers,
+    already checked against AIA). Before the join date the price line is that class's total-return index (dividends
+    reinvested), scaled to this class's price on the join date. Used only if AIA's yearly returns for this class in the
+    spliced years, and the overlap where both classes exist, agree within SPLICE_TOL. Returns (fund, data) or None."""
+    if not f.get("dataFrom") or not s.get("dataFrom") or not s.get("checkOk") or s.get("stale"):
+        return None
+    join, sfrom = dt.date.fromisoformat(f["dataFrom"]), dt.date.fromisoformat(s["dataFrom"])
+    if (join - sfrom).days < 180:
+        return None
+    own, sp = Prices(data["prices"]), Prices(sdata["prices"])
+    sflows = sorted(sdata["dividends"] + sdata.get("reinvest", []))
+    p_join = own.on_or_before(join)
+    idx = tr_index(sp, sflows, sfrom, join)
+    v_join = idx_on_or_before(idx, join)
+    if not p_join or not v_join:
+        return None
+    jiso = join.isoformat()
+    front = [[d.isoformat(), round(p_join * v / v_join, 6)] for d, v in idx if d < join and v]
+    if not front:
+        return None
+    rows = front + [r for r in data["prices"] if r[0] >= jiso]
+    divs = data["dividends"]
+    adj = [a for a in data.get("reinvest", []) if a[0] >= jiso]
+    prices = Prices(rows)
+    perf_as_of = dt.date.fromisoformat(f["perfAsOf"])
+    checks = []
+    for year, aia in (f.get("aiaReturns") or {}).items():
+        if aia is None:
+            continue
+        if year == "YTD":
+            start, end = dt.date(perf_as_of.year - 1, 12, 31), perf_as_of
+        else:
+            start, end = dt.date(int(year) - 1, 12, 31), dt.date(int(year), 12, 31)
+        if start >= join or start < prices.d[0] or end > prices.d[-1]:
+            continue          # already checked on this class's own data, or not covered
+        ours = total_return(prices, divs + adj, start, end)
+        if ours is not None:
+            checks.append({"year": year, "ours": round(ours, 2), "aia": aia, "ok": abs(ours - aia) <= SPLICE_TOL})
+    end = own.d[-1]
+    if divs:                  # AIA's PDF can lag a month: stop the overlap just after the last dividend it shows
+        end = min(end, dt.date.fromisoformat(divs[-1][0]) + dt.timedelta(days=5))
+    yrs = (end - join).days / 365
+    if yrs >= 1:
+        a = total_return(own, divs + adj, join, end)
+        b = total_return(sp, sflows, join, end)
+        if a is not None and b is not None:
+            gap = ((1 + a / 100) ** (1 / yrs) - (1 + b / 100) ** (1 / yrs)) * 100
+            checks.append({"year": "重疊期", "ours": round(a, 2), "aia": round(b, 2), "ok": abs(gap) <= SPLICE_TOL})
+    if not checks or not all(c["ok"] for c in checks):
+        print(f"    {f['code']}: splice with {s['code']} not used " + ", ".join(f"{c['year']}:{c['ours']}/{c['aia']}" for c in checks))
+        return None
+    f = {**f, **summary(prices, divs + adj, f["dist"], prices.d[0], join)}
+    f["proxy"] = {"code": s["code"], "name": s["name"], "nameEn": s["nameEn"], "from": rows[0][0], "to": jiso, "checks": checks}
+    print(f"    {f['code']}: {rows[0][0]} -> {jiso} from {s['code']} " + ", ".join(f"{c['year']}:{c['ours']}/{c['aia']}" for c in checks))
+    return f, {**data, "prices": rows, "reinvest": adj}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--offline", action="store_true")
@@ -827,7 +892,7 @@ def main():
     old_index = {}
     if (OUT / "index.json").exists():
         old_index = {f["code"]: f for f in json.loads((OUT / "index.json").read_text(encoding="utf-8"))["funds"]}
-    funds, problems = [], []
+    funds, problems, fresh = [], [], {}
     for code in codes:
         en, zh = lists["en"][code], lists["zh"].get(code, lists["en"][code])
         try:
@@ -846,6 +911,7 @@ def main():
                 continue
         (OUT / f"{code}.json").write_text(dump_fund(data), encoding="utf-8")
         funds.append(fund)
+        fresh[code] = data
 
     if args.only:                                    # debug run on a few funds: keep every other fund as it was
         done = {f["code"] for f in funds}
@@ -856,6 +922,25 @@ def main():
         by_under.setdefault((f.get("underlying") or f["code"], f["currency"]), []).append(f)
     for f in funds:
         f["siblings"] = [g["code"] for g in by_under[(f.get("underlying") or f["code"], f["currency"])] if g["code"] != f["code"]]
+    # under 5 years of full data: join an older class of the same fund (see splice_proxy)
+    by_code = {f["code"]: f for f in funds}
+    for i, f in enumerate(funds):
+        if f["code"] not in fresh or not f.get("dataFrom"):
+            continue
+        last = dt.date.fromisoformat(f["priceDate"])
+        if dt.date.fromisoformat(f["dataFrom"]) <= last - dt.timedelta(days=365 * 5):
+            continue
+        cands = sorted((by_code[c] for c in f["siblings"] if by_code[c].get("dataFrom") and not by_code[c].get("proxy")),
+                       key=lambda g: g["dataFrom"])
+        for s in cands:
+            sfile = OUT / f"{s['code']}.json"
+            if not sfile.exists():
+                continue
+            res = splice_proxy(f, fresh[f["code"]], s, json.loads(sfile.read_text(encoding="utf-8")))
+            if res:
+                funds[i], fresh[f["code"]] = res
+                (OUT / f"{f['code']}.json").write_text(dump_fund(res[1]), encoding="utf-8")
+                break
     for key in ("r1y", "r3y"):
         groups = {}
         for f in funds:

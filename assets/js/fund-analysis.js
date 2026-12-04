@@ -50,6 +50,19 @@
     return "「" + shortName(m) + "」" + (s.prices ? m.aiaFrom + " 上架 AIA 之前嘅" : "") + s.text + "，已同 AIA 公佈嘅每年回報核對。";
   }
 
+  /* 新類別：之前嗰段用同一基金其他類別（通常係 AIA 都有嘅累積類別）嘅數據接駁（build_funds.py splice_proxy） */
+  function proxyNote(m) {
+    var p = m.proxy;
+    if (!p) return "";
+    return "「" + shortName(m) + "」" + p.to + " 之前用同一基金嘅「" + p.code + " " + (p.name || p.nameEn || "") + "」類別數據接駁（派息當再投資），已同 AIA 公佈嘅每年回報核對。";
+  }
+  /* 走勢圖直線：AIA 上架日，同（有接駁嘅話）本類別數據開始日 */
+  function chartMarks(m) {
+    var out = [{ date: m.aiaFrom || m.launch, label: "AIA 上架", color: "#A3301C" }];
+    if (m.proxy) out.push({ date: m.proxy.to, label: "本類別數據開始", color: "#4B5563" });
+    return out;
+  }
+
   /* 未夠 5 年數據：完整數據（價格 + 派息）由邊日開始 */
   function sinceDate(m) {
     if (!m.dataFrom || !INDEX || !INDEX.latest) return null;
@@ -61,6 +74,7 @@
     if (withKind) b.push('<span class="fa-kindtag ' + (m.dist ? "d" : "a") + '">' + (m.dist ? "派息" : "累積") + "</span>");
     if (m.currency !== "USD") b.push(CUR_NAME[m.currency] || m.currency);
     if (!m.checkOk) b.push('<span class="fa-warn" title="太新或者暫停交易，AIA 未有全年回報可以核對">⚠ 未能核對</span>');
+    if (m.proxy) b.push('<span class="fa-adj" title="' + esc(proxyNote(m)) + '">' + m.proxy.to + " 前用其他類別數據</span>");
     if (m.checkLevel === "adjusted") b.push('<span class="fa-adj" title="基金內部派息由 AIA 自動再投資，價格反映唔到，已按 AIA 公佈每年回報補返">已按 AIA 調整</span>');
     if (m.stale) b.push('<span class="fa-warn" title="今日嘅數據核對唔過，暫時顯示上次嘅數據">⚠ 數據未更新</span>');
     (m.remarks || []).forEach(function (r) { if (/暫停/.test(r)) b.push('<span class="fa-warn" title="' + esc(r) + '">⚠ 暫停交易</span>'); else if (/不接受|不可/.test(r)) b.push('<span class="fa-warn" title="' + esc(r) + '">⚠ 唔接受新投資／轉入</span>'); });
@@ -107,11 +121,20 @@
       g.push(text(L - 6, y(v) + fs / 3, shortNum(v), "end", fs));
     });
     if (opt.baseline != null) g.push('<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y(opt.baseline) + '" y2="' + y(opt.baseline) + '" stroke="' + INK.base + '" stroke-width="1" stroke-dasharray="4 4"/>');
-    if (opt.marker && Date.parse(opt.marker.date) > t0 && Date.parse(opt.marker.date) < t1) {
-      var mx = x(opt.marker.date);
-      g.push('<line x1="' + mx + '" x2="' + mx + '" y1="' + T + '" y2="' + (H - B) + '" stroke="#A3301C" stroke-width="1.2" stroke-dasharray="3 3"/>');
-      g.push(text(mx + 4, T + fs, esc(opt.marker.label), "start", fs));
+    if (opt.shadeTo && Date.parse(opt.shadeTo) > t0) {         // 之前嗰段用同一基金其他類別嘅數據：淺色底
+      var sx = x(Date.parse(opt.shadeTo) < t1 ? opt.shadeTo : new Date(t1).toISOString().slice(0, 10));
+      g.push('<rect x="' + L + '" y="' + T + '" width="' + Math.max(0, sx - L).toFixed(1) + '" height="' + (H - T - B) + '" fill="#EEF0F4"/>');
     }
+    var markers = (opt.markers || (opt.marker ? [opt.marker] : [])).filter(function (mk) { return mk && Date.parse(mk.date) > t0 && Date.parse(mk.date) < t1; });
+    markers.sort(function (a, b) { return Date.parse(a.date) - Date.parse(b.date); });
+    var lastX = -1e9, row = 0;
+    markers.forEach(function (mk) {
+      var mx = x(mk.date), col = mk.color || "#A3301C";
+      row = mx - lastX < 90 ? row + 1 : 0; lastX = mx;
+      g.push('<line x1="' + mx + '" x2="' + mx + '" y1="' + T + '" y2="' + (H - B) + '" stroke="' + col + '" stroke-width="1.2" stroke-dasharray="3 3"/>');
+      var right = mx > W - R - 90;
+      g.push(text(right ? mx - 4 : mx + 4, T + fs * (row + 1) + row * 3, esc(mk.label), right ? "end" : "start", fs).replace('fill="' + INK.text + '"', 'fill="' + col + '"'));
+    });
     var spanDays = (t1 - t0) / 864e5, months = spanDays > 1500 ? null : spanDays > 900 ? [1] : spanDays > 300 ? [1, 4, 7, 10] : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
     if (dayTicks) {
       var dates = series[0].points.map(function (p) { return p[0]; });
@@ -391,7 +414,8 @@
             "<td>" + posTag(ps.pos) + "</td><td>" + (y1ok && y1 ? posTag(y1.pos) : "<small>未夠 1 年</small>") + "</td></tr>";
         }).join("") + "</tbody></table></div>" +
         '<p class="hint">位置 0% = 期內最低、100% = 期內最高（已計派息，除息日價格下跌唔會當成低位）。只係反映過往價格喺區間嘅位置，唔代表之後會升定跌。</p>';
-      var srcs = CMP.filter(function (c) { return preSource(META[c]) && (META[c].aiaFrom > start); }).map(function (c) { return preNote(META[c]); });
+      var srcs = CMP.filter(function (c) { return preSource(META[c]) && (META[c].aiaFrom > start); }).map(function (c) { return preNote(META[c]); })
+      srcs = srcs.concat(CMP.filter(function (c) { return META[c].proxy && META[c].proxy.to > start; }).map(function (c) { return proxyNote(META[c]); }));
       if (srcs.length) h += '<p class="hint">' + srcs.map(esc).join("<br>") + "</p>";
       h += '<div class="table-wrap"><table class="fa-res"><thead><tr><th>基金</th><th>總回報</th><th>每年平均</th><th>波幅</th><th>最大跌幅</th><th>風險</th></tr></thead><tbody>' +
         series.map(function (s, i) {
@@ -511,6 +535,7 @@
       if (!m.checkOk) out.push("「" + shortName(m) + "」係新基金，數據未能同 AIA 公佈嘅回報核對，請以 AIA 官網為準。");
       if (m.checkLevel === "adjusted") out.push("「" + shortName(m) + "」有基金內部派息（AIA 自動再投資），回報已按 AIA 公佈嘅每年回報調整。");
       if (preSource(m) && (preSource(m).prices ? f.buyDate < m.aiaFrom : true)) out.push(preNote(m));
+      if (m.proxy && f.buyDate < m.proxy.to) out.push(proxyNote(m));
     });
     return out;
   }
@@ -582,6 +607,7 @@
         '<p class="muted">' + m.code + " · " + (m.dist ? "派息基金" : "累積基金") + " · " + esc(m.house) + " · " + esc(typeName(m)) + " · " + m.risk + "風險 · " + (CUR_NAME[cur] || cur) +
         " · ISIN " + esc(m.isin) + " · AIA 上架 " + (m.aiaFrom || m.launch) + (badges(m, false, true) ? " · " + badges(m, false, true) : "") +
         (preSource(m) ? "<br>" + esc(preSource(m).prices ? "上架 AIA 之前：" + preSource(m).text : preSource(m).text) + "（已同 AIA 公佈每年回報核對）" : "") +
+        (m.proxy ? '<br><span class="fa-adj">' + esc(proxyNote(m)) + '</span>' : "") +
         (sinceDate(m) ? '<br><span class="fa-since">完整數據（價格同派息）只追溯到 ' + sinceDate(m) + "，之前嘅紀錄基金公司冇提供，或者呢個類別成立未夠 5 年。</span>" : "") +
         '<br><a href="' + esc(m.detailUrl) + '" target="_blank" rel="noopener">AIA 官網基金頁</a>' + (m.pdfUrl ? ' · <a href="' + esc(m.pdfUrl) + '" target="_blank" rel="noopener">派息紀錄 PDF</a>' : "") + "</p>" +
         (m.remarks && m.remarks.length ? '<p class="note">' + m.remarks.map(esc).join("<br>") + "</p>" : "");
@@ -647,10 +673,11 @@
     var h = "";
     if (short) {
       // 好似 AIA 官網：直接睇價格（買入價 = 賣出價）
-      var pts = d.prices.filter(function (p) { return p[0] >= start && p[0] <= latest; }).map(function (p) { return [p[0], p[1]]; });
+      // 接駁段嘅「價格」其實係另一類別嘅總回報，唔係呢個類別嘅真實價格：價格圖唔畫
+      var pts = d.prices.filter(function (p) { return p[0] >= start && p[0] <= latest && (!m.proxy || p[0] >= m.proxy.to); }).map(function (p) { return [p[0], p[1]]; });
       var ps = position(pts);
       var exd = d.dividends.filter(function (x) { return x[0] >= start && x[0] <= latest; });
-      h += lineChart([{ name: "價格（" + (CUR_NAME[m.currency] || m.currency) + "）", points: pts, tip: priceTip }], { label: "價格走勢", height: 240 }) +
+      h += lineChart([{ name: "價格（" + (CUR_NAME[m.currency] || m.currency) + "）", points: pts, tip: priceTip }], { label: "價格走勢", height: 240, markers: chartMarks(m) }) +
         '<div class="kpis">' +
         '<div class="kpi"><span>最新價格</span><b>' + F.fmt(ps.last, 4) + "</b><small>" + latest + "</small></div>" +
         '<div class="kpi"><span>期內升跌</span><b class="' + cls(ps.last - ps.first) + '">' + F.pct((ps.last / ps.first - 1) * 100, 2, true) + "</b><small>" + start + " 起</small></div>" +
@@ -665,10 +692,13 @@
       var lines = [{ name: m.dist ? "總回報（基金價值 + 已收派息，起點 = 100）" : "總回報（起點 = 100）", points: tr, tip: idxTip }];
       if (m.dist || m.checkLevel === "adjusted") lines.push({ name: "只計價格", tip: function (p) { var pr = F.onOrBefore(d.prices, p[0]); return "價格 " + (pr ? F.fmt(pr[1], 4) : "—"); },
         points: priceLine.filter(function (_, i) { return i % step === 0 || i === priceLine.length - 1; }).map(function (p) { return [p[0], p[1] / p0[1] * 100]; }) });
-      var mk = preSource(m) && preSource(m).prices ? { date: m.aiaFrom, label: "AIA 上架" } : null;
+      if (m.proxy && lines[1]) lines[1].points = lines[1].points.filter(function (p) { return p[0] >= m.proxy.to; });
+      var marks = chartMarks(m), aiaD = marks[0].date;
+      var pre = aiaD > start ? (preSource(m) && preSource(m).prices ? "之前嘅數據來自基金公司／FT" : "") : "";
       h += '<p class="muted">' + start + " 至 " + latest + "</p>" + (note ? '<p class="note">' + esc(note) + "</p>" : "") +
-        lineChart(lines, { baseline: 100, label: "表現走勢", legend: 1, marker: mk }) +
-        (mk ? '<p class="hint">紅色虛線 = AIA 上架日；之前嘅數據來自基金公司／FT。</p>' : "") +
+        lineChart(lines, { baseline: 100, label: "表現走勢", legend: 1, markers: marks, shadeTo: m.proxy && m.proxy.to > start ? m.proxy.to : null }) +
+        '<p class="hint">紅色虛線 = AIA 上架日（' + aiaD + "）" + (pre ? "；" + pre : "") + "。" +
+        (m.proxy && m.proxy.to > start ? "灰色虛線 = 本類別數據開始（" + m.proxy.to + "）；灰色底嗰段用同一基金「" + esc(m.proxy.code + " " + (m.proxy.name || "")) + "」類別嘅數據（派息當再投資）。" : "") + "</p>" +
         (m.dist ? '<p class="hint">派息以現金派發：派息之後價格會跌返派出嘅金額，所以要將已收嘅現金息加返先知真實表現。</p>' : "");
     }
     h += '<p class="hint">滑鼠移到圖上（手機用手指撳住拉）會顯示嗰日嘅價格。短時段 = 最近 N 個交易日（AIA 每個工作天更新價格）。</p>';
