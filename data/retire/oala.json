@@ -1,0 +1,21 @@
+{
+  "_note": "長者生活津貼（社署 SWD675A 申請指引 8/2026；社署津貼金額表；政府新聞網 2026-03-18）。每年 2 月 1 日可能調整。",
+  "effective": "2026-02-01",
+  "monthly": 4345,
+  "minAge": 65,
+  "limits": {
+    "single": { "income": 10900, "assets": 415000 },
+    "couple": { "income": 16680, "assets": 630000 }
+  },
+  "singleStatuses": ["single", "separated", "divorced", "widowed"],
+  "rules": [
+    "保險計劃嘅現金價值唔計入資產（社署：「自住物業、將來自用的骨灰龕及保險計劃的現金價值則不包括在內」）。",
+    "年金每月派發嘅固定年金計入每月入息；年金保費唔計資產，但退保發還要計。",
+    "GF 提取出嚟、未用嘅錢屬現金，會計入資產。",
+    "分居、未婚、離婚、喪偶用單身限額；已婚／同居用夫婦限額（入息、資產兩人合計）。"
+  ],
+  "sources": [
+    "https://www.swd.gov.hk/oala/doc/2026/SWD675A_SSA%20Guidance%20Notes_Chi_(8_2026).pdf",
+    "https://www.swd.gov.hk/tc/pubsvc/socsecu/ssallowance/ssa_amt/ssa_amt_all/index.html"
+  ]
+}

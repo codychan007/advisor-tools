@@ -1,0 +1,37 @@
+/* 退休收入規劃（/retire/）— 用 style.css 嘅顏色同字體，呢度只加呢頁專用樣式 */
+.rt-main { max-width: 1040px; }
+.rt-main .card + .card { margin-top: 16px; }
+.rt-h2 { font-size: 18px; margin: 0 0 10px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.rt-toggle { font-size: 14px; font-weight: 400; display: inline-flex; align-items: center; gap: 4px; margin-left: auto; }
+.rt-disc { font-size: 13px; color: #8A5F14; background: var(--ochre-50); border-left: 3px solid var(--ochre); padding: 6px 10px; border-radius: 4px; }
+.rt-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px 16px; }
+.rt-form label { font-size: 14px; font-weight: 700; display: flex; flex-direction: column; gap: 4px; }
+.rt-check { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; }
+.rt-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin: 10px 0; }
+.rt-kpi { border: 1.5px solid var(--line); border-radius: 8px; padding: 8px 10px; background: #fff; }
+.rt-kpi small { display: block; font-size: 12px; color: var(--ink-3); }
+.rt-kpi b { font-size: 18px; font-variant-numeric: tabular-nums; }
+.rt-kpi em { display: block; font-style: normal; font-size: 13px; color: var(--ink-2); }
+.rt-table-wrap { max-height: 60vh; }
+.rt-table td, .rt-table th { font-variant-numeric: tabular-nums; }
+.rt-table tr.mark td { background: var(--shu-50); }
+.rt-ok { color: var(--matcha); font-weight: 700; } .rt-bad { color: var(--danger); font-weight: 700; } .rt-warn { color: #8A5F14; font-weight: 700; }
+.rt-note { font-size: 13px; color: var(--ink-2); }
+.rt-sum td:first-child { text-align: left; }
+.rt-sum tfoot td { font-weight: 700; border-top: 2px solid var(--ink); }
+.rt-pdf { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 14px; }
+.rt-pdf input[type=text], .rt-pdf input[type=tel] { max-width: 170px; }
+.rt-bars { display: grid; gap: 6px; margin: 10px 0; }
+.rt-bar { display: grid; grid-template-columns: 120px 1fr 110px; gap: 8px; align-items: center; font-size: 13px; }
+.rt-bar i { display: block; height: 14px; border-radius: 3px; }
+/* 客人 PDF（畫面外 A4 闊度） */
+.rt-report-host { position: fixed; left: -12000px; top: 0; width: 794px; pointer-events: none; }
+.rt-report { width: 794px; padding: 40px 44px 36px; background: #fff; color: #1a1a1a; font-size: 12px; line-height: 1.55; }
+.rt-report h1 { font-size: 22px; margin: 0; }
+.rt-report h3 { font-size: 13px; margin: 12px 0 4px; }
+.rt-report table { width: 100%; border-collapse: collapse; font-size: 11px; }
+.rt-report th, .rt-report td { border-bottom: 1px solid #ddd; padding: 3px 6px; text-align: right; }
+.rt-report th:first-child, .rt-report td:first-child { text-align: left; }
+.rt-rep-head { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid var(--ink); padding-bottom: 8px; margin-bottom: 10px; }
+.rt-rep-disc { font-size: 10px; color: var(--ink-2); margin-top: 12px; }
+.rt-rep-disc p { margin: 2px 0; }

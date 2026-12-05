@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>退休收入規劃 – TC Team專屬AI工具箱</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/style.css?v=3">
+<link rel="stylesheet" href="/assets/css/retire.css?v=1">
+</head>
+<body>
+<header class="site-header"><div class="wrap bar">
+  <a class="brand" href="/"><span class="seal">工</span><span>TC Team專屬AI工具箱<small>同事內部使用</small></span></a>
+  <a class="head-link" href="/">← 全部工具</a>
+</div></header>
+
+<main class="wrap rt-main">
+  <h1><span class="brush">退休收入規劃</span></h1>
+  <p class="muted">GF 環宇盈活定期提取 ＋ 優悅年金 ＋ 長生津，計出每年、每月退休收入，同「錢放銀行自己用」比較。GF 數字按 iPGS 計法逐元計算，唔使開 PGS；正式建議書仍以 iPGS 為準。</p>
+  <p class="rt-disc" id="dataInfo">載入緊數據…</p>
+
+  <section class="card">
+    <h2 class="rt-h2">1. 客人資料</h2>
+    <div class="rt-form">
+      <label>年齡（上次生日）<input type="number" id="age" min="18" max="80" value="64" inputmode="numeric"></label>
+      <label>性別<select id="sex"><option value="M">男</option><option value="F">女</option></select></label>
+      <label>婚姻狀況
+        <select id="marital">
+          <option value="single">未婚</option><option value="separated">分居</option><option value="divorced">離婚</option><option value="widowed">喪偶</option><option value="married">已婚／同居</option>
+        </select>
+      </label>
+      <label>每月入息（港元，不計長生津）<input type="number" id="income" min="0" step="100" value="0" inputmode="numeric"></label>
+      <label>現金、存款、股票等資產（港元）<input type="number" id="assets" min="0" step="1000" value="900000" inputmode="numeric"></label>
+      <label>每月生活開支（港元）<input type="number" id="spend" min="0" step="100" value="9000" inputmode="numeric"></label>
+      <label>美元兌港元<input type="number" id="fx" min="7" max="8.5" step="0.01" value="7.8" inputmode="decimal"></label>
+    </div>
+    <p class="hint">已婚／同居用夫婦限額，入息同資產要填兩人合計。自住物業、保險現金價值唔使計入資產。</p>
+  </section>
+
+  <section class="card">
+    <h2 class="rt-h2">2. GF 環宇盈活（定期提取）<label class="rt-toggle"><input type="checkbox" id="gfOn" checked> 加入</label></h2>
+    <div class="rt-form" id="gfForm">
+      <label>繳費<select id="gfPay"><option value="single">一次過</option><option value="p5">5 年（每年）</option></select></label>
+      <label><span id="gfPremLbl">保費（美元）</span><input type="number" id="gfPrem" min="2000" step="1000" value="38500" inputmode="numeric"></label>
+      <label>由第幾個保單年度開始提取<input type="number" id="gfStart" min="3" max="40" value="5" inputmode="numeric"></label>
+      <label>每年提取（已繳保費 %，最高 6%）<input type="number" id="gfPct" min="0" max="6" step="0.5" value="6" inputmode="decimal"></label>
+    </div>
+    <p class="hint" id="gfHint"></p>
+    <div id="gfResult"></div>
+  </section>
+
+  <section class="card">
+    <h2 class="rt-h2">3. 優悅年金<label class="rt-toggle"><input type="checkbox" id="anOn"> 加入</label></h2>
+    <div id="anForm"></div>
+  </section>
+
+  <section class="card">
+    <h2 class="rt-h2">4. 長生津</h2>
+    <div id="oala"></div>
+  </section>
+
+  <section class="card">
+    <h2 class="rt-h2">5. 每年／每月退休收入</h2>
+    <div id="summary"></div>
+    <div class="rt-pdf"><label class="rt-check"><input type="checkbox" id="pdfContact"> PDF 顯示我嘅聯絡資料</label>
+      <input type="text" id="pdfName" placeholder="姓名"><input type="tel" id="pdfTel" placeholder="電話">
+      <button type="button" class="btn primary" id="pdfBtn">下載 PDF</button><span class="hint" id="pdfMsg"></span></div>
+    <p class="hint">PDF 唔會有客人姓名；聯絡資料只記喺你部機。</p>
+  </section>
+</main>
+<div class="rt-report-host" id="reportHost" aria-hidden="true"></div>
+<footer class="site-footer"><div class="wrap">只供同事內部參考；GF、年金數字以 iPGS 正式建議書為準，長生津以社署審批為準。</div></footer>
+<script src="/assets/vendor/html2canvas.min.js"></script>
+<script src="/assets/js/fund-pdf.js?v=1"></script>
+<script src="/assets/js/retire-calc.js?v=1"></script>
+<script src="/assets/js/retire.js?v=1"></script>
+</body>
+</html>
