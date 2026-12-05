@@ -17,7 +17,7 @@
   /* ---------- GF ---------- */
   function calcGF() {
     if (!$("gfOn").checked) return null;
-    var age = val("age"), pay = $("gfPay").value, prem = val("gfPrem"), start = Math.max(1, Math.round(val("gfStart"))), pct = Math.min(6, Math.max(0, val("gfPct")));
+    var age = val("age"), pay = $("gfPay").value, prem = val("gfPrem"), start = Math.max(1, Math.round(val("gfStart"))), pct = Math.min(10, Math.max(0, val("gfPct")));
     var b = RetireCalc.gfBasic(D.gf, pay, prem);
     var amount = Math.round(b.total * pct / 100);
     var maxY = Math.min(60, 100 - age);

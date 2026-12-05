@@ -44,7 +44,7 @@
       <label>繳費<select id="gfPay"><option value="single">一次過</option><option value="p5">5 年（每年）</option></select></label>
       <label><span id="gfPremLbl">保費（美元）</span><input type="number" id="gfPrem" min="2000" step="1000" value="38500" inputmode="numeric"></label>
       <label>由第幾個保單年度開始提取<input type="number" id="gfStart" min="3" max="40" value="5" inputmode="numeric"></label>
-      <label>每年提取（已繳保費 %，最高 6%）<input type="number" id="gfPct" min="0" max="6" step="0.5" value="6" inputmode="decimal"></label>
+      <label>每年提取（已繳保費 %，最高 10%）<input type="number" id="gfPct" min="0" max="10" step="0.5" value="6" inputmode="decimal"></label>
     </div>
     <p class="hint" id="gfHint"></p>
     <div id="gfResult"></div>
@@ -74,6 +74,6 @@
 <script src="/assets/vendor/html2canvas.min.js"></script>
 <script src="/assets/js/fund-pdf.js?v=1"></script>
 <script src="/assets/js/retire-calc.js?v=1"></script>
-<script src="/assets/js/retire.js?v=1"></script>
+<script src="/assets/js/retire.js?v=2"></script>
 </body>
 </html>
