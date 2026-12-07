@@ -10,6 +10,7 @@ MPFA Chinese fund names are kept (never guessed).
 東亞、交通銀行、中國人壽、海通、AMTD、新地（未搵到價格頁）。呢啲計劃用積金局月底價。
 """
 import re
+import time
 import unicodedata
 
 SITES = [
@@ -81,24 +82,31 @@ def page_date(text, inputs, site):
     return None
 
 
-def fetch_all(sites=SITES, timeout_ms=45000):
+def fetch_all(sites=SITES, timeout_ms=60000):
     """{site key: (date, [(name, price)], error)}"""
     from playwright.sync_api import sync_playwright
     res = {}
     with sync_playwright() as p:
         b = p.chromium.launch()
         for s in sites:
-            try:
-                pg = b.new_page(locale="zh-HK", user_agent=UA)
-                pg.goto(s["url"], wait_until="domcontentloaded", timeout=60000)
-                pg.wait_for_function("t => new RegExp(t).test(document.body.innerText)", arg=s["wait"], timeout=timeout_ms)
-                text = pg.inner_text("body")
-                inputs = pg.evaluate("() => [...document.querySelectorAll('input')].map(i => [i.name || i.id || '', i.value || ''])")
-                d = page_date(text, inputs, s)
-                res[s["key"]] = (d, parse_rows(text), None if d else "搵唔到價格日期")
-                pg.close()
-            except Exception as e:
-                res[s["key"]] = (None, [], str(e).splitlines()[0][:200])
+            for attempt in range(3):          # 網頁間中慢（例如恒生 2026-12-05 等咗 45 秒都未出價）：最多試 3 次
+                pg = None
+                try:
+                    pg = b.new_page(locale="zh-HK", user_agent=UA)
+                    pg.goto(s["url"], wait_until="domcontentloaded", timeout=60000)
+                    pg.wait_for_function("t => new RegExp(t).test(document.body.innerText)", arg=s["wait"], timeout=timeout_ms)
+                    text = pg.inner_text("body")
+                    inputs = pg.evaluate("() => [...document.querySelectorAll('input')].map(i => [i.name || i.id || '', i.value || ''])")
+                    d = page_date(text, inputs, s)
+                    res[s["key"]] = (d, parse_rows(text), None if d else "搵唔到價格日期")
+                except Exception as e:
+                    res[s["key"]] = (None, [], f"試咗 {attempt + 1} 次：" + str(e).splitlines()[0][:200])
+                finally:
+                    if pg:
+                        pg.close()
+                if res[s["key"]][2] is None:
+                    break
+                time.sleep(10 * (attempt + 1))
         b.close()
     return res
 

@@ -319,6 +319,31 @@ def summary(mk, problems, unmatched):
     return out
 
 
+STALE_DAYS = 4   # 有每日價嘅計劃／基金落後最新一日超過 4 日（包括週末同一日假期）就當停咗更新
+
+
+def stale_check(mk, out):
+    """每個有每日價嘅計劃：成個計劃停咗，或者入面個別基金冇跟住更新 → 列入問題（workflow 會標示失敗、email 通知）"""
+    funds = out["funds"]
+    daily = {cf: v for cf, v in funds.items() if v.get("daily")}
+    if not daily:
+        return []
+    newest = max(dt.date.fromisoformat(v["date"]) for v in daily.values())
+    by_scheme = {}
+    for cf, v in daily.items():
+        by_scheme.setdefault(mk.funds[cf].get("scheme") or mk.funds[cf].get("schemeEn"), []).append((cf, dt.date.fromisoformat(v["date"])))
+    msgs = []
+    for sch, lst in sorted(by_scheme.items()):
+        top = max(d for _, d in lst)
+        if (newest - top).days > STALE_DAYS:
+            msgs.append(f"{sch}：每日價停咗喺 {top}（其他計劃已經到 {newest}）")
+            continue
+        late = [f"{mk.funds[cf]['fund']}（{d}）" for cf, d in lst if (top - d).days > STALE_DAYS]
+        if late:
+            msgs.append(f"{sch}：{len(late)} 隻基金冇跟住更新：" + "、".join(late[:5]))
+    return msgs
+
+
 def check_and_merge(mk, srcname, pts_by_cf, problems):
     n = 0
     for cf, pts in pts_by_cf.items():
@@ -397,6 +422,10 @@ def main():
         except Exception as e:
             broken.append(f"{name}：{e}")
     out = summary(mk, problems + broken, unmatched)
+    stale = stale_check(mk, out)
+    if stale:
+        broken += stale
+        out = summary(mk, problems + broken, unmatched)
     print(f"每日價 {out['dailyCount']} 隻；問題 {len(problems + broken)}；配對唔到 {len(unmatched)}")
     for p in problems + broken + unmatched[:30]:
         print(" -", p)
