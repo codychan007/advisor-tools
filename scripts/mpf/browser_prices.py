@@ -6,7 +6,7 @@ Each SITE: url, MPFA English scheme name, a regex that appears only once the pri
 and where the price date is (page text or a date input).  Only names that match one of that scheme's
 MPFA Chinese fund names are kept (never guessed).
 
-未做到（2026-11-21）：宏利、富達（網站拒絕自動瀏覽器，唔可以繞過）；永明（要先撳「接受」重要事項）；
+未做到（2026-11-21）：宏利、富達（網站拒絕自動瀏覽器，唔可以繞過；Cody 2026-12-07：保持月底價）；永明已加（2026-12-07）；
 東亞、交通銀行、中國人壽、海通、AMTD、新地（未搵到價格頁）。呢啲計劃用積金局月底價。
 """
 import re
@@ -29,6 +29,12 @@ SITES = [
     {"key": "yf", "name": "萬通", "scheme": "MASS Mandatory Provident Fund Scheme",
      "url": "https://www.yflife.com/tc/product/mpf-hongkong/fund-price-history/",
      "wait": r"基金\s+HK\s+\d+\.\d{4}", "date": r"(\d{1,2})/(\d{1,2})/(\d{4})", "mdy": True},
+    # 永明：價格頁一開會彈「重要事項」，要撳「接受」先顯示價格（Cody 2026-12-07 批准程式每日自動撳）。
+    # 表格每行 = 基金名一行，下一行「類別<TAB>基金類型<TAB>資產淨值」；價格會省略尾數 0（例如 2.3）。
+    {"key": "sunlife", "name": "永明", "scheme": "Sun Life Rainbow MPF Scheme",
+     "url": "https://www.sunlife.com.hk/zh-hant/investments/mpf-orso-fund-prices-performance/mpf-fund-prices-performance.type-MPF/",
+     "click": "#modalMPF #modalContinueBtn", "wait": r"65歲後基金\s+--\s[^\n]*\s\d+\.\d+",
+     "date": r"截至\s*(\d{1,2})/(\d{1,2})/(\d{4})", "dmy": True, "rows": "class"},
 ]
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
@@ -66,9 +72,26 @@ def parse_rows(text):
     return out
 
 
+def parse_class_rows(text):
+    """永明式表格：基金名自己一行，下一行「A／B／--<TAB>基金類型<TAB>價格」→ [("基金名 - A類", 價格)]"""
+    out, name = [], None
+    for raw in text.splitlines():
+        cells = [c.strip() for c in raw.split("\t") if c.strip()]
+        if not cells:
+            continue
+        if len(cells) >= 3 and name and re.fullmatch(r"\d+(?:\.\d+)?", cells[-1]):
+            cls = cells[0]
+            out.append((f"{name} - {cls}類" if re.fullmatch(r"[A-Z]", cls) else name, float(cells[-1])))
+        elif len(cells) == 1 and "基金" in cells[0] and len(cells[0]) <= 40:
+            name = cells[0]
+    return out
+
+
 def page_date(text, inputs, site):
     if site.get("date"):
         m = re.search(site["date"], text)
+        if m and site.get("dmy"):
+            return f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}"
         if m and site.get("mdy"):
             return f"{m.group(3)}-{int(m.group(1)):02d}-{int(m.group(2)):02d}"
         if m:
@@ -94,11 +117,14 @@ def fetch_all(sites=SITES, timeout_ms=60000):
                 try:
                     pg = b.new_page(locale="zh-HK", user_agent=UA)
                     pg.goto(s["url"], wait_until="domcontentloaded", timeout=60000)
+                    if s.get("click"):
+                        pg.click(s["click"], timeout=30000)
                     pg.wait_for_function("t => new RegExp(t).test(document.body.innerText)", arg=s["wait"], timeout=timeout_ms)
                     text = pg.inner_text("body")
                     inputs = pg.evaluate("() => [...document.querySelectorAll('input')].map(i => [i.name || i.id || '', i.value || ''])")
                     d = page_date(text, inputs, s)
-                    res[s["key"]] = (d, parse_rows(text), None if d else "搵唔到價格日期")
+                    rows = parse_class_rows(text) if s.get("rows") == "class" else parse_rows(text)
+                    res[s["key"]] = (d, rows, None if d else "搵唔到價格日期")
                 except Exception as e:
                     res[s["key"]] = (None, [], f"試咗 {attempt + 1} 次：" + str(e).splitlines()[0][:200])
                 finally:
