@@ -120,6 +120,17 @@ ok(core.annualFields({ premium: "HK$9,000", premiumModal: "HK$800", payMode: "�
 ok(core.annualFields({ premiumModal: "HK$800" }, "月").premium.startsWith("HK$9,600.00"), "繳費形式由同事填都計到");
 ok(core.AI_KEYS.includes("premiumModal") && core.buildPastePrompt("policy", "", [], 0).includes("premiumModal：每期保費"), "複製指令有每期保費欄");
 ok(buildRequest({ kind: "policy", texts: [] }).output_config.format.schema.properties.fields.required.includes("premiumModal"), "API 請求都有每期保費欄");
+// 附加契約：每個一欄
+{
+  const sp = buildRequest({ kind: "policy", texts: [] }).output_config.format.schema;
+  ok(sp.required.includes("riders") && sp.properties.riders.items.required.includes("plan") && !sp.properties.riders.items.required.includes("policyNo"), "保單 API 要 AI 逐個列附加契約（保單編號跟主計劃）");
+  ok(!buildRequest({ kind: "brochure", texts: [] }).output_config.format.schema.properties.riders, "產品小冊子唔使附加契約");
+  ok(core.buildPastePrompt("policy", "", [], 0).includes('"riders":[') && !core.buildPastePrompt("brochure", "", [], 0).includes('"riders":['), "複製指令有 riders 格式（小冊子冇）");
+  const rr = core.parseAIReply('{"fields":{"plan":"愛伴航2"},"riders":[{"plan":"附加意外","premium":"HK$100","policyNo":"X"},{"plan":""},"壞"]}');
+  ok(rr.riders.length === 1 && rr.riders[0].plan === "附加意外" && !("policyNo" in rr.riders[0]), "讀到附加契約，冇名嘅唔要");
+  ok(core.parseAIReply('{"fields":{"plan":"A"}}').riders.length === 0, "冇 riders 都唔會出錯");
+  ok(parseResponse({ stop_reason: "end_turn", content: [{ type: "text", text: '{"fields":{"plan":"A"},"riders":[{"plan":"R"}],"warnings":[]}' }] }).riders[0].plan === "R", "API 回覆讀到附加契約");
+}
 // ---------- 認產品（產品比較資料 data/compare/ps-index.json） ----------
 {
   const { readFileSync } = await import("node:fs");

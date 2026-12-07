@@ -49,5 +49,5 @@ export async function handleExtract({ request, env }, makeClient) {
       saved = true;
     }
   }
-  return json({ fields: out.fields, warnings: out.warnings, savedToLibrary: saved, ...meta });
+  return json({ fields: out.fields, riders: kind === "brochure" ? [] : out.riders || [], warnings: out.warnings, savedToLibrary: saved, ...meta });
 }

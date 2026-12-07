@@ -11,18 +11,15 @@ const LABEL = Object.fromEntries(FIELDS.concat(core.EXTRA).map((f) => [f.key, f.
 
 const RULES = core.RULES; // 同「複製去我嘅 AI」共用同一套規則
 
-function schemaFor(keys) {
+function objOf(keys) {
   const props = {};
   for (const k of keys) props[k] = { type: "string", description: LABEL[k] };
-  return {
-    type: "object",
-    additionalProperties: false,
-    required: ["fields", "warnings"],
-    properties: {
-      fields: { type: "object", additionalProperties: false, required: keys, properties: props },
-      warnings: { type: "array", items: { type: "string" } },
-    },
-  };
+  return { type: "object", additionalProperties: false, required: keys, properties: props };
+}
+function schemaFor(keys, kind) {
+  const properties = { fields: objOf(keys), warnings: { type: "array", items: { type: "string" } } };
+  if (kind !== "brochure") properties.riders = { type: "array", items: objOf(core.RIDER_KEYS) }; // 每個附加契約一項
+  return { type: "object", additionalProperties: false, required: Object.keys(properties), properties };
 }
 
 // kind: "policy"（客人保單／週年報表）或 "brochure"（產品小冊子 → 入產品庫）
@@ -43,7 +40,7 @@ export function buildRequest({ kind, texts, images, hint, facts }) {
     max_tokens: 4000,
     system: RULES,
     messages: [{ role: "user", content }],
-    output_config: { effort: "low", format: { type: "json_schema", schema: schemaFor(keys) } },
+    output_config: { effort: "low", format: { type: "json_schema", schema: schemaFor(keys, kind) } },
     // 安全分類器拒答時，由伺服器自動轉去 Anthropic 建議嘅後備型號（Cody 2026-11-08 接受）
     betas: ["server-side-fallback-2026-07-01"],
     fallbacks: "default",
@@ -62,7 +59,7 @@ export function parseResponse(msg) {
   const text = msg.content.filter((b) => b.type === "text").map((b) => b.text).join("");
   try {
     const j = JSON.parse(text);
-    return { fields: j.fields || {}, warnings: j.warnings || [] };
+    return { fields: j.fields || {}, riders: core.cleanRiders(j.riders), warnings: j.warnings || [] };
   } catch (e) {
     return { error: "AI 回覆格式唔啱，請再試一次或者人手輸入。" };
   }

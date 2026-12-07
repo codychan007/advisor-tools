@@ -36,6 +36,9 @@
   var EXTRA = [{ key: "premiumModal", short: "每期保費（文件寫嘅金額連貨幣，例如月繳嗰期；文件已寫年繳就同 premium 一樣）" }];
   var AI_KEYS = FIELDS.filter(function (f) { return f.scope !== "manual"; }).map(function (f) { return f.key; }).concat(EXTRA.map(function (e) { return e.key; }));
   var PRODUCT_KEYS = FIELDS.filter(function (f) { return f.scope === "product"; }).map(function (f) { return f.key; });
+  // 附加契約（Cody 2026-12-07：每個附加契約一欄）：AI 喺 riders 逐個列出；公司、保單編號、日期、繳費形式、貨幣跟返基本計劃
+  var RIDER_SHARED = ["company", "policyNo", "effectiveDate", "payMode", "currency"];
+  var RIDER_KEYS = AI_KEYS.filter(function (k) { return RIDER_SHARED.indexOf(k) < 0; });
 
   // Sonnet 5.5（2026-11）：輸入 US$2、輸出 US$10／每百萬 token
   var PRICE = { inUSD: 2 / 1e6, outUSD: 10 / 1e6, hkd: 7.8 };
@@ -171,7 +174,7 @@
     + "- 長保障（醫療保障、意外醫療保障、永久傷殘保障）只寫一句重點，最多 40 個字，例如「實報實銷，終身限額 6,000 萬港元」。\n"
     + "- 文件入面 [客人姓名]、[身份證]、[電話]、[地址] 等係已經遮咗嘅個人資料，唔使理。\n"
     + "- premium 係每年保費總額：文件有寫年繳保費先填；如果只寫月繳／季繳／半年繳嘅金額，premium 填 \"\"，將嗰期金額（連貨幣）填 premiumModal，payMode 寫清楚月／季／半年／年，系統會自動換算年繳。唔好自己乘。\n"
-    + "- 一份文件可能有基本計劃同附加契約；只填 hint 指明嗰個計劃，冇 hint 就填基本計劃，喺 warnings 講有幾多個附加契約。\n"
+    + "- 一份文件可能有基本計劃同附加契約：fields 只填基本計劃（有 hint 就填 hint 指明嗰個）。冇 hint 嘅話，每個附加契約（Rider／Supplementary Benefit／附加保障）喺 riders 另外列一項，只填嗰個附加契約自己嘅計劃名、保障、保額同保費（文件冇寫就留空）；冇附加契約或者有 hint 就 riders 填 []。基本計劃嘅 premium 只計基本計劃，唔好加埋附加契約。\n"
     + "- warnings：列出有疑問、互相矛盾、或者睇唔清楚嘅地方（最多 5 條，每條一句）。";
   function keysFor(kind) { return kind === "brochure" ? ["company", "plan"].concat(PRODUCT_KEYS) : AI_KEYS; }
   function shortOf(k) { return FIELDS.concat(EXTRA).filter(function (f) { return f.key === k; })[0].short; }
@@ -187,8 +190,18 @@
     return RULES + "\n\n" + intro(kind, hint) + (facts || "")
       + (imageCount ? "（另外我會上載 " + imageCount + " 張已經遮咗個人資料嘅相，一齊睇。）\n" : "")
       + "\n要填嘅欄（左邊英文 key 唔好改）：\n" + keys.map(function (k) { return "- " + k + "：" + shortOf(k); }).join("\n")
-      + "\n\n只回覆一段 JSON，唔好其他字，格式：\n" + JSON.stringify({ fields: example, warnings: [] })
+      + (kind === "brochure" ? "" : "\n\nriders 每項嘅欄：" + RIDER_KEYS.join("、"))
+      + "\n\n只回覆一段 JSON，唔好其他字，格式：\n" + JSON.stringify(kind === "brochure" ? { fields: example, warnings: [] } : { fields: example, riders: [riderExample()], warnings: [] })
       + "\n\n" + (texts || []).map(function (t) { return "--- " + (t.name || "文件") + " 第 " + t.page + " 頁 ---\n" + t.text; }).join("\n\n");
+  }
+  function riderExample() { var e = {}; RIDER_KEYS.forEach(function (k) { e[k] = ""; }); return e; }
+  /* AI 回覆嘅 riders → [{plan, premium, …}]，冇計劃名嘅唔要 */
+  function cleanRiders(list) {
+    return (Array.isArray(list) ? list : []).map(function (r) {
+      var o = {}; if (!r || typeof r !== "object") return null;
+      RIDER_KEYS.forEach(function (k) { if (typeof r[k] === "string" || typeof r[k] === "number") o[k] = String(r[k]); });
+      return blank(o.plan) ? null : o;
+    }).filter(Boolean).slice(0, 10);
   }
   /* 讀同事貼返嚟嘅 AI 回覆：容許 ```json 包住、前後有字、平鋪（冇 fields） */
   function parseAIReply(text) {
@@ -199,7 +212,7 @@
     var f = j.fields && typeof j.fields === "object" ? j.fields : j, out = {}, n = 0;
     AI_KEYS.forEach(function (k) { if (typeof f[k] === "string" || typeof f[k] === "number") { out[k] = String(f[k]); n++; } });
     if (!n) return { error: "代碼入面冇任何認得嘅欄（例如 policyNo、plan），請確認係用網站複製嘅指令問 AI。" };
-    return { fields: out, warnings: Array.isArray(j.warnings) ? j.warnings.map(String).slice(0, 5) : [] };
+    return { fields: out, riders: cleanRiders(j.riders), warnings: Array.isArray(j.warnings) ? j.warnings.map(String).slice(0, 5) : [] };
   }
 
   /* ---------- 認產品（2026-11-21）：同醫療及危疾比較嘅產品名索引（data/compare/ps-index.json）對 ----------
@@ -303,7 +316,7 @@
     return "\n參考（由產品比較資料自動認出，只係幫你對照產品名同保障類型；填欄仍然要以文件為準，文件冇寫就留空）：" + String(item.facts || "").slice(0, 400) + "\n";
   }
 
-  var api = { normName: normName, matchProduct: matchProduct, findInText: findInText, codesIn: codesIn, factsNote: factsNote, FIELDS: FIELDS, EXTRA: EXTRA, annualize: annualize, annualFields: annualFields, shortOf: shortOf, RULES: RULES, keysFor: keysFor, intro: intro, buildPastePrompt: buildPastePrompt, parseAIReply: parseAIReply, AI_KEYS: AI_KEYS, PRODUCT_KEYS: PRODUCT_KEYS, PRICE: PRICE, maskText: maskText, scorePage: scorePage, explainPage: explainPage, whyText: whyText,
+  var api = { normName: normName, matchProduct: matchProduct, findInText: findInText, codesIn: codesIn, factsNote: factsNote, FIELDS: FIELDS, EXTRA: EXTRA, annualize: annualize, annualFields: annualFields, shortOf: shortOf, RULES: RULES, keysFor: keysFor, intro: intro, buildPastePrompt: buildPastePrompt, parseAIReply: parseAIReply, AI_KEYS: AI_KEYS, RIDER_KEYS: RIDER_KEYS, RIDER_SHARED: RIDER_SHARED, cleanRiders: cleanRiders, PRODUCT_KEYS: PRODUCT_KEYS, PRICE: PRICE, maskText: maskText, scorePage: scorePage, explainPage: explainPage, whyText: whyText,
     pickPages: pickPages, estimateHKD: estimateHKD, estImageTokens: estImageTokens, merge: merge, missing: missing, blank: blank, productKey: productKey };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.PSCore = api;
 })(this);

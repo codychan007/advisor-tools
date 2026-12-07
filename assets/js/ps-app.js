@@ -265,7 +265,7 @@
       delete DOCS[p.id]; renderPages(p);
       var w = r.warnings.length ? "<ul>" + r.warnings.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" : "";
       msg(p, "✅ 由你個 AI 填咗 " + filled + " 格。<b>請逐格核對。</b>" + (doc.kind === "brochure" ? "核對完可以撳下面「將保障描述存入產品庫」，全組下次自動填。" : "") + (w ? "<br>AI 提你留意：" + w : ""), "good");
-      if (doc.kind === "policy") lookupLibrary(p, true);
+      if (doc.kind === "policy") { lookupLibrary(p, true); riderNote(p, addRiders(p, r.riders)); }
       afterChange(p);
     });
     var sendBtn = box.querySelector("[data-send]");
@@ -293,12 +293,45 @@
       var w = (d.warnings || []).length ? "<ul>" + d.warnings.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" : "";
       msg(p, "✅ AI 填咗 " + filled + " 格（今次 HK$" + (d.costHKD || 0) + "）。" + (doc.kind === "brochure" && d.savedToLibrary ? "保障描述已經存入產品庫，全組下次免費用。" : "")
         + "<b>請逐格核對。</b>" + (w ? "<br>AI 提你留意：" + w : ""), "good");
-      if (doc.kind === "policy") lookupLibrary(p, true);
+      if (doc.kind === "policy") { lookupLibrary(p, true); riderNote(p, addRiders(p, d.riders)); }
       afterChange(p);
     } catch (e) {
       msg(p, "連唔到 AI，請再試一次。", "bad"); btn.disabled = false; btn.textContent = "再試一次";
     }
   }
+
+  /* 附加契約（Cody 2026-12-07）：每個附加契約自己一欄，排喺基本計劃後面 */
+  function addRiders(base, riders) {
+    if (!riders || !riders.length) return 0;
+    var same = function (a, b) { return C.normName(a || "") === C.normName(b || ""); };
+    var at = S.policies.indexOf(base), n = 0;
+    while (at + 1 < S.policies.length && S.policies[at + 1].riderOf === base.id) at++;
+    riders.forEach(function (r) {
+      var p = S.policies.filter(function (q) {
+        return q !== base && same(q.values.plan, r.plan) && (q.riderOf === base.id || base.values.policyNo && q.values.policyNo === base.values.policyNo);
+      })[0];
+      if (!p) {
+        p = { id: ++seq + "-" + Date.now(), values: {}, from: {}, open: true, warnings: [], riderOf: base.id };
+        C.FIELDS.forEach(function (f) { p.values[f.key] = ""; });
+        S.policies.splice(++at, 0, p);
+      }
+      C.RIDER_SHARED.concat(["owner", "insured"]).forEach(function (k) {
+        if (!C.blank(base.values[k]) && (C.blank(p.values[k]) || p.from[k] !== "manual")) { p.values[k] = base.values[k]; p.from[k] = base.from[k] || "doc"; }
+      });
+      renderPolicy(p);
+      var prev = document.getElementById("p-" + S.policies[S.policies.indexOf(p) - 1].id), el = document.getElementById("p-" + p.id);
+      if (prev && prev.nextSibling !== el) prev.parentNode.insertBefore(el, prev.nextSibling);
+      applyAI(p, r, "doc");
+      if (C.blank(p.values.remark)) { p.values.remark = "附加契約（主計劃：" + (base.values.plan || "—") + "）"; p.from.remark = "doc"; var i = fieldInput(p.id, "remark"); if (i) i.value = p.values.remark; }
+      msg(p, "➕ 由「" + esc(base.values.plan || "基本計劃") + "」份文件分出嚟嘅附加契約。<b>請逐格核對。</b>", "good");
+      lookupLibrary(p, true);
+      n++;
+    });
+    save(); S.policies.forEach(refreshCard); checkAll();
+    return n;
+  }
+
+  function riderNote(p, n) { if (n) appendMsg(p, "➕ 搵到 " + n + " 個附加契約，已經喺後面每個開咗一欄。"); }
 
   function applyAI(p, fields, from) {
     var n = 0;
@@ -460,7 +493,8 @@
   /* ---------- 試用模式（?mock=1）：唔叫 AI，用假資料試流程 ---------- */
   function mockReply(kind) {
     if (kind === "brochure") return { fields: { company: "AIA", plan: "自願醫保睿選計劃", coverage: "自願醫保-醫療", medical: "實報實銷，終身限額 6,000 萬港元", accMedical: "意外急症門診全數賠償", tpd: "N", compassionate: "HK$10,000", hospCash: "N" }, warnings: [], savedToLibrary: true, costHKD: 0, monthHKD: 0, capHKD: 100 };
-    return { fields: { company: "AIA", policyNo: "U123456789", effectiveDate: "2026/9/1", plan: "自願醫保睿選計劃 AVSW", payTerm: "終身", coverTo: "終身", payMode: "年", currency: "USD", life: "N", adb: "N", accHospCash: "N", ci: "N", accountValue: "N", premium: "HK$3,900.00", coverage: "", medical: "" }, warnings: ["文件冇寫醫療保障限額，請補充"], costHKD: 0, monthHKD: 0, capHKD: 100 };
+    return { fields: { company: "AIA", policyNo: "U123456789", effectiveDate: "2026/9/1", plan: "自願醫保睿選計劃 AVSW", payTerm: "終身", coverTo: "終身", payMode: "年", currency: "USD", life: "N", adb: "N", accHospCash: "N", ci: "N", accountValue: "N", premium: "HK$3,900.00", coverage: "", medical: "" },
+      riders: [{ plan: "附加意外保障", coverage: "意外", adb: "HK$500,000", premiumModal: "HK$50", premium: "" }], warnings: ["文件冇寫醫療保障限額，請補充"], costHKD: 0, monthHKD: 0, capHKD: 100 };
   }
 
   /* ---------- 開始 ---------- */
