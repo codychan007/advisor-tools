@@ -3,9 +3,10 @@
 "sources": {
 "hkcec": {
 "status": {
-"ok": true,
+"ok": false,
 "count": 18,
-"fetched": "2026-12-07"
+"fetched": "2026-12-07",
+"error": "https://www.hkcec.com/zh/%E6%9C%80%E6%96%B0%E6%B4%BB%E5%8B%95: HTTP Error 403: Forbidden"
 },
 "events": [
 {
@@ -301,67 +302,10 @@
 "awe": {
 "status": {
 "ok": true,
-"count": 20,
-"fetched": "2026-12-07"
+"count": 18,
+"fetched": "2026-12-14"
 },
 "events": [
-{
-"src": "awe",
-"srcId": "24354",
-"name": "第28屆國家及地區奧委會協會全體代表大會 - 2026年中國香港",
-"nameEn": "XXVIII ANOC General Assembly Hong Kong, China, 2026",
-"start": "2026-12-08",
-"end": "2026-12-09",
-"venueText": "亞洲國際博覽館",
-"venueHint": "awe",
-"hall": "Hall 2 & 11",
-"access": "公眾",
-"organiser": "",
-"kinds": [
-"conference"
-],
-"url": "https://www.asiaworld-expo.com/en-us/whats-on/upcoming-events/events/anocexecutive-council-meeting-general-assembly/?event_type=Conference&ebmsid=24354",
-"srcUrl": "https://www.asiaworld-expo.com/en-us/whats-on/upcoming-events/",
-"image": "https://www.asiaworld-expo.com/AsiaWorldExpoLocal/media/AWE/assets/images/upcoming-events/item-17_AWE-wesiteItem-17_-Thumbnails-1100-x-704px_1.jpg?ext=.jpg"
-},
-{
-"src": "awe",
-"srcId": "22689",
-"name": "兒童書展暨超級親子用品展",
-"nameEn": "Children's Book Fair and Super Parents & Kids Expo",
-"start": "2026-12-11",
-"end": "2026-12-13",
-"venueText": "亞洲國際博覽館",
-"venueHint": "awe",
-"hall": "Hall 5",
-"access": "未確認",
-"organiser": "",
-"kinds": [
-"exhibition"
-],
-"url": "https://www.asiaworld-expo.com/en-us/whats-on/upcoming-events/events/children-s-book-fair-2026-dec/?event_type=Exhibition&ebmsid=22689",
-"srcUrl": "https://www.asiaworld-expo.com/en-us/whats-on/upcoming-events/",
-"image": "https://www.asiaworld-expo.com/AsiaWorldExpoLocal/media/AWE/assets/images/upcoming-events/2025/2026-DEC-CBF-AWE-web-banner_r1_1100-x-704-px_1.jpg?ext=.jpg"
-},
-{
-"src": "awe",
-"srcId": "24010",
-"name": "第四屆（大灣區）香港學校教育展",
-"nameEn": "Fourth (GBA) Hong Kong Schools Expo",
-"start": "2026-12-11",
-"end": "2026-12-12",
-"venueText": "亞洲國際博覽館",
-"venueHint": "awe",
-"hall": "Hall 3 & 6",
-"access": "未確認",
-"organiser": "",
-"kinds": [
-"exhibition"
-],
-"url": "https://www.asiaworld-expo.com/en-us/whats-on/upcoming-events/events/4th-gba-hong-kong-school-education/?event_type=Exhibition&ebmsid=24010",
-"srcUrl": "https://www.asiaworld-expo.com/en-us/whats-on/upcoming-events/",
-"image": "https://www.asiaworld-expo.com/AsiaWorldExpoLocal/media/AWE/assets/images/upcoming-events/2025/HKSE26_KV_AWE-Thumbnails-jpg_1.jpeg?ext=.jpeg"
-},
 {
 "src": "awe",
 "srcId": "25540",
@@ -456,6 +400,26 @@
 "url": "https://www.asiaworld-expo.com/en-us/whats-on/upcoming-events/events/hkicpa-module-examination-december-2026/?event_type=Examination&ebmsid=24489",
 "srcUrl": "https://www.asiaworld-expo.com/en-us/whats-on/upcoming-events/",
 "image": "https://www.asiaworld-expo.com/AsiaWorldExpoLocal/media/AWE/HKICPA-logo.jpg?ext=.jpg"
+},
+{
+"src": "awe",
+"srcId": "25095",
+"name": "PURDORI呈獻 2026年度叱咤樂壇流行榜頒獎典禮",
+"nameEn": "PURDORI presents Ultimate Song Chart Awards Presentation 2026",
+"start": "2027-01-01",
+"end": "2027-01-01",
+"venueText": "亞洲國際博覽館",
+"venueHint": "awe",
+"hall": "AsiaWorld-Arena (Hall 1)",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"concert",
+"special event"
+],
+"url": "https://www.asiaworld-expo.com/en-us/whats-on/upcoming-events/events/usca-2026/?event_type=Concert&ebmsid=25095",
+"srcUrl": "https://www.asiaworld-expo.com/en-us/whats-on/upcoming-events/",
+"image": "https://www.asiaworld-expo.com/getattachment/whats-on/upcoming-events/events/USCA-2026/USCA2026_keyartB_1100x704px.jpg.aspx?lang=en-us&width=1100&height=704&ext=.jpg"
 },
 {
 "src": "awe",
@@ -694,10 +658,258 @@
 "dhk": {
 "status": {
 "ok": true,
-"count": 122,
-"fetched": "2026-12-07"
+"count": 138,
+"fetched": "2026-12-14"
 },
 "events": [
+{
+"src": "dhk",
+"srcId": "91083",
+"name": "張杰 - 1982開往「未．LIVE」巡迴演唱會—中國香港站",
+"nameEn": "Jason Zhang - FUTURE．LIVE: Since 1982 Concert Tour in Hong Kong",
+"start": "2026-12-20",
+"end": "2026-12-20",
+"venueText": "啟德主場館",
+"venueTextEn": "Kai Tak Stadium",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"entertainment",
+"concerts",
+"kai tak sports park"
+],
+"url": "www.kaitaksportspark.com.hk/events-tickets/jason-zhang-futurelive-since-1982-concert-tour-hong-kong",
+"srcUrl": "https://www.kaitaksportspark.com.hk/events-tickets/jason-zhang-futurelive-since-1982-concert-tour-hong-kong",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/910/91083/dhk-concerts-p5_1024x768-1028152505.jpg"
+},
+{
+"src": "dhk",
+"srcId": "91743",
+"name": "大堂聖誕合唱團表演",
+"nameEn": "Christmas Choir Performances at The Lobby",
+"start": "2026-12-19",
+"end": "2026-12-26",
+"venueText": "香港半島酒店",
+"venueTextEn": "The Peninsula Hong Kong",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"christmas in tsim sha tsui",
+"christmas"
+],
+"url": "https://www.peninsula.com/en/hong-kong/special-offers/festive/festive-afternoon-tea",
+"srcUrl": "https://www.peninsula.com/en/hong-kong/special-offers/festive/festive-afternoon-tea",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/917/91743/christmas-choir-performances-at-the-lobby-for-hktb-winterfest-2026-resized-1112122245.jpg"
+},
+{
+"src": "dhk",
+"srcId": "92563",
+"name": "普世平安星光夜音樂會",
+"nameEn": "Starry Night Before Christmas",
+"start": "2026-12-19",
+"end": "2026-12-20",
+"venueText": "九龍博物館道18號西九文化區竹翠公園",
+"venueTextEn": "WONDERLAND, West Kowloon Cultural District, 18 Museum Drive, Kowloon\r\n",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"entertainment",
+"music performances",
+"west kowloon cultural district",
+"christmas"
+],
+"url": "https://hk.trip.com/travel-guide/trip-events/156661637?locale=en_hk&curr=HKD",
+"srcUrl": "https://hk.trip.com/travel-guide/trip-events/156661637?locale=en_hk&curr=HKD",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/925/92563/1024-768-1-1201104258.jpg"
+},
+{
+"src": "dhk",
+"srcId": "92682",
+"name": "職趣童萌派對",
+"nameEn": "Little Icons Christmas Quest",
+"start": "2026-12-19",
+"end": "2027-01-03",
+"venueText": "香港馬灣公園挪亞方舟",
+"venueTextEn": "Hong Kong Ma Wan Park Noah’s Ark",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"entertainment",
+"food & drink events",
+"family friendly",
+"edutainment",
+"christmas"
+],
+"url": "www.noahsark.com.hk/eng/2026christmasevent.jsp ",
+"srcUrl": "https://www.noahsark.com.hk/eng/2026christmasevent.jsp ",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/926/92682/noah-s-ark-hong-kong_2026-christmas-event_little-santa-trainee-v2-1203142925.jpg"
+},
+{
+"src": "dhk",
+"srcId": "92702",
+"name": "馭．鑒——中法馬主題文化展",
+"nameEn": "Riding into Reflection: A Sino-French Exhibition on Equine Culture",
+"start": "2026-12-19",
+"end": "2027-01-28",
+"venueText": "香港島中環荷李活道10號大館複式展室",
+"venueTextEn": "Duplex Studio, Tai Kwun, 10 Hollywood Road, Central, Hong Kong Island",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"museums / galleries / public spaces",
+"arts"
+],
+"url": "www.taikwun.hk/en/whats-on/detail/riding-into-reflection-a-sino-french-exhibition-on-equine-culture/1907",
+"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id92702.riding-into-reflection-a-sino-french-exhibition-on-equine-culture.html",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/927/92702/1024-1203174800.jpg"
+},
+{
+"src": "dhk",
+"srcId": "91522",
+"name": "「香港地」巨型充氣嘉年華",
+"nameEn": "Hong Kong Bounce Fest",
+"start": "2026-12-18",
+"end": "2027-01-03",
+"venueText": "九龍博物館道18號西九文化區藝術公園大草坪",
+"venueTextEn": "Great Lawn, Art Park, 18 Museum Drive, West Kowloon Cultural District, Kowloon",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"entertainment",
+"family friendly",
+"west kowloon cultural district",
+"christmas"
+],
+"url": "www.facebook.com/hongkongbouncefest",
+"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id91522.hong-kong-bounce-fest.html",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/915/91522/hong-kong-bounce-fest_1024x768_1-1109171252.jpg"
+},
+{
+"src": "dhk",
+"srcId": "91562",
+"name": "Merry Balloon Hong Kong 2026",
+"nameEn": "Merry Balloon Hong Kong 2026",
+"start": "2026-12-18",
+"end": "2026-12-27",
+"venueText": "Merry Balloon Park 大型IP氣球市集：<br>\r\n九龍啟德承啟道38號啟德體育園東營<br><br>\r\nMerry Balloon Parade 大型IP氣球巡遊：<br>\r\n九龍啟德承啟道38號啟德體育園美食海灣\r\n",
+"venueTextEn": "Merry Balloon Park:<br>\r\nEast Village, Kai Tak Sports Park, 38 Shing Kai Road, Kai Tak, Kowloon\r\n<br><br>\r\nMerry Balloon Parade: <br>\r\nDining Cove, Kai Tak Sports Park, 38 Shing Kai Road, Kai Tak, Kowloon\r\n",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"entertainment",
+"family friendly",
+"kai tak sports park",
+"christmas"
+],
+"url": "https://www.merryballoonhk.com/ ",
+"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id91562.merry-balloon-hong-kong-2026.html",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/915/91562/1024w-x-768px_-1-1113171927.jpg"
+},
+{
+"src": "dhk",
+"srcId": "90223",
+"name": "劉德華 - About Life巡迴演唱會－香港站",
+"nameEn": "Andy Lau - About Life The Tour in Hong Kong",
+"start": "2026-12-18",
+"end": "2027-01-10",
+"venueText": "香港體育館 (紅館)",
+"venueTextEn": "Hong Kong Coliseum",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"entertainment",
+"concerts",
+"new year countdown"
+],
+"url": "www.urbtix.hk/event-detail/15666",
+"srcUrl": "https://www.urbtix.hk/event-detail/15666",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/902/90223/dhk-concerts-p6_1024x768-1005111044.jpg"
+},
+{
+"src": "dhk",
+"srcId": "92842",
+"name": "赤柱廣場海濱節拍聖誕市集2026",
+"nameEn": "Stanley Plaza Christmas Market 2026: Upbeat by the Sea",
+"start": "2026-12-18",
+"end": "2026-12-27",
+"venueText": "",
+"venueTextEn": "",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"mall activities",
+"christmas"
+],
+"url": "https://www.linkhk.com/en/promotion/818?ppt=1",
+"srcUrl": "https://www.linkhk.com/en/promotion/818?ppt=1",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/928/92842/sp-xmas-market_bam_02835-1-024pxw-x-768pxh-1209124553.jpg"
+},
+{
+"src": "dhk",
+"srcId": "92764",
+"name": "山頂冬日聖誕村",
+"nameEn": "Christmas Village at The Peak",
+"start": "2026-12-18",
+"end": "2027-01-03",
+"venueText": "山頂纜車及凌霄閣",
+"venueTextEn": "The Peak Tram and The Peak Tower",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"entertainment",
+"food & drink events",
+"family friendly",
+"edutainment",
+"christmas",
+"christmas in central"
+],
+"url": "https://www.thepeak.com.hk/en",
+"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id92764.christmas-village-at-the-peak.html",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/927/92764/chrismtmas-market-1207155530.jpg"
+},
+{
+"src": "dhk",
+"srcId": "90302",
+"name": "Happy Wednesday「冬日仙境」",
+"nameEn": "Happy Wednesday – Winter Wonderland",
+"start": "2026-12-16",
+"end": "2027-01-13",
+"venueText": "香港島跑馬地黃泥涌道跑馬地馬場",
+"venueTextEn": "Happy Valley Racecourse, Wong Nai Chung Road, Happy Valley, Hong Kong Island",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"sports",
+"food & drink events",
+"horse racing",
+"christmas"
+],
+"url": "https://www.discoverhongkong.com/eng/events/event.id90302.happy-wednesday-winter-wonderland.html",
+"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id90302.happy-wednesday-winter-wonderland.html",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/903/90302/jc2627_winter-15_hktb_v1_1024x768.jpg-1125093553.jpeg"
+},
 {
 "src": "dhk",
 "srcId": "88983",
@@ -789,26 +1001,6 @@
 },
 {
 "src": "dhk",
-"srcId": "91582",
-"name": "2026 香港國際棍網球六人賽",
-"nameEn": "Hong Kong International Lacrosse Sixes 2026",
-"start": "2026-12-11",
-"end": "2026-12-13",
-"venueText": "黃竹坑遊樂場人造草球場\r\n香港仔運動場及人造草球場",
-"venueTextEn": "Wong Chuk Hang Recreation Ground Artificial Turf Pitch\r\nAberdeen Sports Ground & Artificial Turf Pitch",
-"venueHint": "",
-"hall": "",
-"access": "公眾",
-"organiser": "",
-"kinds": [
-"sports"
-],
-"url": "https://www.discoverhongkong.com/eng/events/event.id91582.hong-kong-international-lacrosse-sixes-2026.html",
-"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id91582.hong-kong-international-lacrosse-sixes-2026.html",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/915/91582/1-1110145130.jpg"
-},
-{
-"src": "dhk",
 "srcId": "91923",
 "name": "玩轉大館馬戲季2026",
 "nameEn": "Circus Plays 2026",
@@ -832,55 +1024,13 @@
 },
 {
 "src": "dhk",
-"srcId": "89983",
-"name": "Amazing Toy Show 2026 ",
-"nameEn": "Amazing Toy Show 2026 ",
-"start": "2026-12-11",
-"end": "2026-12-13",
-"venueText": "香港島灣仔博覽道1號香港會議展覽中心Hall 3 ",
-"venueTextEn": "Hall 3, Hong Kong Convention and Exhibition Centre, 1 Expo Drive, Wan Chai, Hong Kong Island ",
-"venueHint": "",
-"hall": "",
-"access": "公眾",
-"organiser": "",
-"kinds": [
-"hong kong convention and exhibition centre",
-"christmas"
-],
-"url": "https://www.instagram.com/amazingtoyshow/ ",
-"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id89983.amazing-toy-show-2026-.html",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/899/89983/image-2026-09-18t163421.085-1-0918163651.jpg"
-},
-{
-"src": "dhk",
-"srcId": "88604",
-"name": "WTT香港總決賽2026",
-"nameEn": "WTT Finals Hong Kong 2026",
-"start": "2026-12-09",
-"end": "2026-12-13",
-"venueText": "九龍啟德承啟道38號啟德體育園啟德體藝館",
-"venueTextEn": "Kai Tak Arena, Kai Tak Sports Park, 38 Shing Kai Road, Kai Tak, Kowloon",
-"venueHint": "",
-"hall": "",
-"access": "公眾",
-"organiser": "",
-"kinds": [
-"sports",
-"kai tak sports park"
-],
-"url": "www.worldtabletennis.com/hongkong",
-"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id88604.wtt-finals-hong-kong-2026.html",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/886/88604/1-dhk_wtt-finals-hk-2025-0803110139.jpg"
-},
-{
-"src": "dhk",
-"srcId": "87783",
-"name": "香港國際賽事週",
-"nameEn": "Hong Kong International Races Week",
-"start": "2026-12-09",
-"end": "2026-12-13",
-"venueText": "12月9日：香港島跑馬地黃泥涌道跑馬地馬場；<br>\r\n12月13日：新界火炭大埔公路沙田段6001號沙田馬場\r\n\r\n\r\n",
-"venueTextEn": "9 December, Happy Valley Racecourse, Wong Nai Chung Road, Happy Valley, Hong Kong Island;<br>\r\n13 December, Sha Tin Racecourse, 6001 Tai Po Road, Sha Tin, New Territories<br>\r\n\r\n",
+"srcId": "88124",
+"name": "農曆新年賽馬日",
+"nameEn": "Chinese New Year Raceday",
+"start": "2027-02-08",
+"end": "2027-02-08",
+"venueText": "新界火炭大埔公路沙田段6001號沙田馬場",
+"venueTextEn": "Sha Tin Racecourse, 6001 Tai Po Road, Sha Tin, New Territories",
 "venueHint": "",
 "hall": "",
 "access": "公眾",
@@ -889,163 +1039,53 @@
 "sports",
 "horse racing"
 ],
-"url": "https://www.discoverhongkong.com/eng/events/event.id87783.hong-kong-international-races-week.html",
-"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id87783.hong-kong-international-races-week.html",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/877/87783/hktb_1024x768_bi_03_compress-1116093556.jpg"
+"url": "https://www.discoverhongkong.com/eng/events/event.id88124.chinese-new-year-raceday.html",
+"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id88124.chinese-new-year-raceday.html",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/881/88124/1-0721171121.jpg"
 },
 {
 "src": "dhk",
-"srcId": "91842",
-"name": "與聖誕老人歡聚留影",
-"nameEn": "Santa Meet & Snap",
-"start": "2026-12-05",
-"end": "2026-12-20",
-"venueText": "香港港麗酒店",
-"venueTextEn": "Conrad Hong Kong",
+"srcId": "86583",
+"name": "新春國際匯演之夜",
+"nameEn": "International Chinese New Year Night Parade",
+"start": "2027-02-06",
+"end": "2027-02-06",
+"venueText": "",
+"venueTextEn": "",
 "venueHint": "",
 "hall": "",
 "access": "公眾",
 "organiser": "",
 "kinds": [
-"christmas"
-],
-"url": "https://eshop.conraddining.com/product/santa-meet-and-snap/",
-"srcUrl": "https://eshop.conraddining.com/product/santa-meet-and-snap/",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/918/91842/conrad-hong-kong_santa-meet-snap-resized-1116110611.jpg"
-},
-{
-"src": "dhk",
-"srcId": "91482",
-"name": "香港麗晶酒店節日燈飾 - 十二月，La Mer 從維港取來靈感，為酒店亮起第一盞節慶",
-"nameEn": "Regent Hong Hong Festive Lights - This December, La Mer lights the hotel entrance with a harbour glow",
-"start": "2026-12-04",
-"end": "2026-12-31",
-"venueText": "香港麗晶酒店",
-"venueTextEn": "Regent Hong Kong",
-"venueHint": "",
-"hall": "",
-"access": "公眾",
-"organiser": "",
-"kinds": [
-"christmas in tsim sha tsui",
-"christmas"
-],
-"url": "https://hongkong.regenthotels.com/dining-destination/festive-celebration/",
-"srcUrl": "https://hongkong.regenthotels.com/dining-destination/festive-celebration/",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/914/91482/hktb_christmas25_scene5_418-2-1-1109144450.jpg"
-},
-{
-"src": "dhk",
-"srcId": "92482",
-"name": "西九聖誕 2026",
-"nameEn": "WestK Christmas 2026",
-"start": "2026-12-04",
-"end": "2027-01-03",
-"venueText": "九龍博物館道18號西九文化區藝術公園",
-"venueTextEn": "Art Park, West Kowloon Cultural District, 18 Museum Drive, Kowloon",
-"venueHint": "",
-"hall": "",
-"access": "公眾",
-"organiser": "",
-"kinds": [
-"museums / galleries / public spaces",
 "festivals",
-"music performances",
-"food & drink events",
-"west kowloon cultural district",
-"christmas"
+"entertainment",
+"chinese new year"
 ],
-"url": "https://www.discoverhongkong.com/eng/events/event.id92482.westk-christmas-2026.html",
-"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id92482.westk-christmas-2026.html",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/924/92482/westk-xmas-kv-ol_1024-1127154640.jpg"
+"url": "https://www.discoverhongkong.com/eng/events/chinese-new-year.html",
+"srcUrl": "https://www.discoverhongkong.com/eng/events/chinese-new-year.html",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/865/86583/icnyp-2026-event-highlights-01-3-7-0505165007.jpg"
 },
 {
 "src": "dhk",
-"srcId": "92424",
-"name": "聖誕狂歡彈跳嘉年華",
-"nameEn": "Bounce into Christmas Joy",
-"start": "2026-12-02",
-"end": "2027-01-07",
-"venueText": "合和商場",
-"venueTextEn": "Hopewell Mall",
-"venueHint": "",
-"hall": "",
-"access": "公眾",
-"organiser": "",
-"kinds": [
-"mall activities",
-"christmas"
-],
-"url": "https://www.hopewellhill.com.hk/news-and-promotions/hopewell-mall-bounce-into-christmas-joy",
-"srcUrl": "https://www.hopewellhill.com.hk/news-and-promotions/hopewell-mall-bounce-into-christmas-joy",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/924/92424/hopewell-hotel-mall_1024x768-1125153742.jpg"
-},
-{
-"src": "dhk",
-"srcId": "92502",
-"name": "園來無限",
-"nameEn": "Garden of Possibilities",
-"start": "2026-12-02",
-"end": "2026-12-27",
-"venueText": "香港島北角油街12號油街實現",
-"venueTextEn": "Oi!, 12 Oil Street, North Point, Hong Kong Island",
+"srcId": "91662",
+"name": "張家輝 - 大娛樂騷",
+"nameEn": "Nick Cheung - The ChaChaFai Show",
+"start": "2027-02-06",
+"end": "2027-02-10",
+"venueText": "香港體育館 (紅館)",
+"venueTextEn": "Hong Kong Coliseum",
 "venueHint": "",
 "hall": "",
 "access": "公眾",
 "organiser": "",
 "kinds": [
 "entertainment",
-"music performances",
-"family friendly"
+"concerts",
+"hong kong coliseum"
 ],
-"url": "https://www.apo.hk/en/web/apo/oi_garden_of_possibilities.html",
-"srcUrl": "https://www.apo.hk/en/web/apo/oi_garden_of_possibilities.html",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/925/92502/image-23-1-1127181848.jpg"
-},
-{
-"src": "dhk",
-"srcId": "91963",
-"name": "小心意．大眾樂2026",
-"nameEn": "Simple Gifts of Joy 2026 ",
-"start": "2026-12-01",
-"end": "2027-01-03",
-"venueText": "香港島中環荷李活道10號大館",
-"venueTextEn": "Tai Kwun, 10 Hollywood Road, Central, Hong Kong Island",
-"venueHint": "",
-"hall": "",
-"access": "公眾",
-"organiser": "",
-"kinds": [
-"museums / galleries / public spaces",
-"festivals",
-"stage productions",
-"christmas",
-"christmas in central"
-],
-"url": "www.taikwun.hk/zh/whats-on/detail/hkjc-x-tai-kwun-simple-gifts-of-joy-2026/1853",
-"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id91963.simple-gifts-of-joy-2026-.html",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/919/91963/sgoj-hktb_1024x768_com-1117163455.jpg"
-},
-{
-"src": "dhk",
-"srcId": "92362",
-"name": "物色對話",
-"nameEn": "Conversing Colours",
-"start": "2026-12-01",
-"end": "2027-04-05",
-"venueText": "九龍尖沙咀梳士巴利道10號香港藝術館",
-"venueTextEn": "Hong Kong Museum of Art, 10 Salisbury Road, Tsim Sha Tsui, Kowloon\r\n",
-"venueHint": "",
-"hall": "",
-"access": "公眾",
-"organiser": "",
-"kinds": [
-"museums / galleries / public spaces",
-"arts"
-],
-"url": "hk.art.museum/en/web/ma/exhibitions-and-events/conversing_colours.html",
-"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id92362.conversing-colours.html",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/923/92362/hkmoa_1024x768-for-event-template-1125142431.jpg"
+"url": "www.urbtix.hk/event-detail/16015",
+"srcUrl": "https://www.urbtix.hk/event-detail/16015",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/916/91662/dhk-concerts-p5_1024x768-1110152121.jpg"
 },
 {
 "src": "dhk",
@@ -1068,6 +1108,30 @@
 "url": "www.asiaworld-expo.com/en-us/whats-on/upcoming-events/events/katseye-concert-tour-in-hong-kong-2027/?event_type=Concert&ebmsid=27800",
 "srcUrl": "https://www.asiaworld-expo.com/en-us/whats-on/upcoming-events/events/katseye-concert-tour-in-hong-kong-2027/?event_type=Concert&ebmsid=27800",
 "image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/914/91462/dhk-concerts-p6_1024x768-1109143549.jpg"
+},
+{
+"src": "dhk",
+"srcId": "92162",
+"name": "第55屆香港藝術節",
+"nameEn": "The 55th Hong Kong Arts Festival",
+"start": "2027-02-01",
+"end": "2027-03-31",
+"venueText": "不同地點<br>\r\n詳情請瀏覽盛事網站\r\n",
+"venueTextEn": "Various Venue<br>\r\nPlease refer to event website for details",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"festivals",
+"stage productions",
+"dance",
+"music performances",
+"arts"
+],
+"url": "www.hk.artsfestival.org/en",
+"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id92162.the-55th-hong-kong-arts-festival.html",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/921/92162/hkaf55-kv-1024x768-100-1210165023.jpg"
 },
 {
 "src": "dhk",
@@ -1202,6 +1266,26 @@
 },
 {
 "src": "dhk",
+"srcId": "92822",
+"name": "香港100越野賽暨亞太越野跑博覽會",
+"nameEn": "Hong Kong 100 Ultra Marathon and Asia Pacific Trail Running Expo",
+"start": "2027-01-21",
+"end": "2027-01-24",
+"venueText": "每場賽事的起點均為香港西貢北潭涌。",
+"venueTextEn": "Each race starts at Pak Tam Chung, Sai Kung, Hong Kong.",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"sports"
+],
+"url": "https://hk100ultra.com",
+"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id92822.hong-kong-100-ultra-marathon-and-asia-pacific-trail-running-expo.html",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/928/92822/hk100-for-hktb-selection-1-1211122939.jpg"
+},
+{
+"src": "dhk",
 "srcId": "91142",
 "name": "湯令山 - Coliseum演唱會2027",
 "nameEn": "Gareth.T - Coliseum Live 2027",
@@ -1306,6 +1390,27 @@
 "url": "shows.cityline.com/en/2027/bndgos27.html",
 "srcUrl": "https://shows.cityline.com/en/2027/bndgos27.html",
 "image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/911/91122/dhk-concerts-p2_1024x768-1028104502.jpg"
+},
+{
+"src": "dhk",
+"srcId": "92863",
+"name": "《後阿Q正傳》",
+"nameEn": "An Unofficial True Story of Ah Q",
+"start": "2027-01-10",
+"end": "2027-01-17",
+"venueText": "九龍牛頭角道60號東九文化中心劇院",
+"venueTextEn": "The Hall, East Kowloon Cultural Centre, 60 Ngau Tau Kok Road, Kowloon",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"stage productions",
+"arts"
+],
+"url": "www.hkrep.com/en/Season-Programme/Main-Stage-Productions/An-Unofficial-Story-Of-Ah-Q.html",
+"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id92863.an-unofficial-true-story-of-ah-q.html",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/928/92863/1024w-x-768_h_an-unofficial-true-story-of-ah-q-1210174556.jpg"
 },
 {
 "src": "dhk",
@@ -1414,50 +1519,6 @@
 },
 {
 "src": "dhk",
-"srcId": "86643",
-"name": "香港跨年倒數",
-"nameEn": "Hong Kong New Year Countdown ",
-"start": "2026-12-31",
-"end": "2027-01-01",
-"venueText": "",
-"venueTextEn": "",
-"venueHint": "",
-"hall": "",
-"access": "公眾",
-"organiser": "",
-"kinds": [
-"other",
-"festivals",
-"entertainment"
-],
-"url": "https://www.discoverhongkong.com/eng/events/new-year-countdown.html",
-"srcUrl": "https://www.discoverhongkong.com/eng/events/new-year-countdown.html",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/866/86643/new-year-countdown_bos_1024x768-0515163128.png"
-},
-{
-"src": "dhk",
-"srcId": "90382",
-"name": "郭富城 – ICONIC MOMENT啟德跨年演唱會26/27",
-"nameEn": "Aaron Kwok – ICONIC MOMENT Live in Kai Tak 26/27",
-"start": "2026-12-31",
-"end": "2027-01-01",
-"venueText": "啟德主場館",
-"venueTextEn": "Kai Tak Stadium\r\n",
-"venueHint": "",
-"hall": "",
-"access": "公眾",
-"organiser": "",
-"kinds": [
-"entertainment",
-"concerts",
-"kai tak sports park"
-],
-"url": "www.kaitaksportspark.com.hk/events-tickets/fwd-insurance-presents-aaron-kwok-iconic-moment-live-in-kai-tak-26-27",
-"srcUrl": "https://www.kaitaksportspark.com.hk/events-tickets/fwd-insurance-presents-aaron-kwok-iconic-moment-live-in-kai-tak-26-27",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/903/90382/dhk-concerts-p1_1024x768-1005163833.jpg"
-},
-{
-"src": "dhk",
 "srcId": "91422",
 "name": "馬哥孛羅香港酒店 - 倒數慶典",
 "nameEn": "Marco Polo Hongkong Hotel - Countdown Celebration",
@@ -1499,7 +1560,74 @@
 ],
 "url": "https://www.hongkongdisneyland.com/entertainment/new-year-eve-countdown/",
 "srcUrl": "https://www.hongkongdisneyland.com/entertainment/new-year-eve-countdown/",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/924/92462/new-year-s-eve-countdown_500kb-1126160058.png"
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/924/92462/new-year-s-eve-countdown_500kb-1207160924.png"
+},
+{
+"src": "dhk",
+"srcId": "90382",
+"name": "郭富城 – ICONIC MOMENT啟德跨年演唱會26/27",
+"nameEn": "Aaron Kwok – ICONIC MOMENT Live in Kai Tak 26/27",
+"start": "2026-12-31",
+"end": "2027-01-01",
+"venueText": "啟德主場館",
+"venueTextEn": "Kai Tak Stadium\r\n",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"entertainment",
+"concerts",
+"kai tak sports park",
+"new year countdown"
+],
+"url": "www.kaitaksportspark.com.hk/events-tickets/fwd-insurance-presents-aaron-kwok-iconic-moment-live-in-kai-tak-26-27",
+"srcUrl": "https://www.kaitaksportspark.com.hk/events-tickets/fwd-insurance-presents-aaron-kwok-iconic-moment-live-in-kai-tak-26-27",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/903/90382/rgb-aaronkt-1024-1208104115.jpg"
+},
+{
+"src": "dhk",
+"srcId": "86643",
+"name": "香港跨年倒數",
+"nameEn": "Hong Kong New Year Countdown ",
+"start": "2026-12-31",
+"end": "2027-01-01",
+"venueText": "",
+"venueTextEn": "",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"other",
+"festivals",
+"entertainment"
+],
+"url": "https://www.discoverhongkong.com/eng/events/new-year-countdown.html",
+"srcUrl": "https://www.discoverhongkong.com/eng/events/new-year-countdown.html",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/866/86643/1024x768-1210144918.jpg"
+},
+{
+"src": "dhk",
+"srcId": "92923",
+"name": "馬思唯 - 樂透人生 The Lottery TOUR 巡迴演唱會香港站2027",
+"nameEn": "MaSiWei - The Lottery TOUR in Hong Kong 2027",
+"start": "2026-12-26",
+"end": "2026-12-26",
+"venueText": "西九文化區竹翠公園",
+"venueTextEn": "WONDERLAND, West Kowloon Cultural District",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"entertainment",
+"concerts",
+"west kowloon cultural district"
+],
+"url": "www.ticketflap.com/thelotterytour",
+"srcUrl": "https://www.ticketflap.com/thelotterytour",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/929/92923/dhk-concerts-p2_1024x768-1214160530.jpg"
 },
 {
 "src": "dhk",
@@ -1521,6 +1649,29 @@
 "url": "https://marrstar.box.com/s/gsykwywxat07ikvwjyg5cd8fmhfe80bc",
 "srcUrl": "https://marrstar.box.com/s/gsykwywxat07ikvwjyg5cd8fmhfe80bc",
 "image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/916/91602/she_hkgsi_exterior_night_festive-offer_event-photo-1024-x-768-1110122910.jpg"
+},
+{
+"src": "dhk",
+"srcId": "92782",
+"name": "PAWS AT THE PIER",
+"nameEn": "PAWS AT THE PIER",
+"start": "2026-12-24",
+"end": "2026-12-27",
+"venueText": "九龍啟德承豐道33號啟德郵輪碼頭地下行李大堂及碼頭前沿區",
+"venueTextEn": "Baggage Hall A and Apron, G/F, Kai Tak Cruise Terminal, 33 Shing Fung Road, Kai Tak, Kowloon",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"entertainment",
+"food & drink events",
+"family friendly",
+"christmas"
+],
+"url": "https://pawsatthepier.com/",
+"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id92782.paws-at-the-pier.html",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/927/92782/paws-kv-w1024px-x-h768px.jpg-1208110248.jpeg"
 },
 {
 "src": "dhk",
@@ -1629,35 +1780,33 @@
 },
 {
 "src": "dhk",
-"srcId": "91083",
-"name": "張杰 - 1982開往「未．LIVE」巡迴演唱會—中國香港站",
-"nameEn": "Jason Zhang - FUTURE．LIVE: Since 1982 Concert Tour in Hong Kong",
-"start": "2026-12-20",
+"srcId": "91842",
+"name": "與聖誕老人歡聚留影",
+"nameEn": "Santa Meet & Snap",
+"start": "2026-12-05",
 "end": "2026-12-20",
-"venueText": "啟德主場館",
-"venueTextEn": "Kai Tak Stadium",
+"venueText": "香港港麗酒店",
+"venueTextEn": "Conrad Hong Kong",
 "venueHint": "",
 "hall": "",
 "access": "公眾",
 "organiser": "",
 "kinds": [
-"entertainment",
-"concerts",
-"kai tak sports park"
+"christmas"
 ],
-"url": "www.kaitaksportspark.com.hk/events-tickets/jason-zhang-futurelive-since-1982-concert-tour-hong-kong",
-"srcUrl": "https://www.kaitaksportspark.com.hk/events-tickets/jason-zhang-futurelive-since-1982-concert-tour-hong-kong",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/910/91083/dhk-concerts-p5_1024x768-1028152505.jpg"
+"url": "https://eshop.conraddining.com/product/santa-meet-and-snap/",
+"srcUrl": "https://eshop.conraddining.com/product/santa-meet-and-snap/",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/918/91842/conrad-hong-kong_santa-meet-snap-resized-1116110611.jpg"
 },
 {
 "src": "dhk",
-"srcId": "91743",
-"name": "大堂聖誕合唱團表演",
-"nameEn": "Christmas Choir Performances at The Lobby",
-"start": "2026-12-19",
-"end": "2026-12-26",
-"venueText": "香港半島酒店",
-"venueTextEn": "The Peninsula Hong Kong",
+"srcId": "91482",
+"name": "香港麗晶酒店節日燈飾 - 十二月，La Mer 從維港取來靈感，為酒店亮起第一盞節慶",
+"nameEn": "Regent Hong Hong Festive Lights - This December, La Mer lights the hotel entrance with a harbour glow",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"venueText": "香港麗晶酒店",
+"venueTextEn": "Regent Hong Kong",
 "venueHint": "",
 "hall": "",
 "access": "公眾",
@@ -1666,19 +1815,65 @@
 "christmas in tsim sha tsui",
 "christmas"
 ],
-"url": "https://www.peninsula.com/en/hong-kong/special-offers/festive/festive-afternoon-tea",
-"srcUrl": "https://www.peninsula.com/en/hong-kong/special-offers/festive/festive-afternoon-tea",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/917/91743/christmas-choir-performances-at-the-lobby-for-hktb-winterfest-2026-resized-1112122245.jpg"
+"url": "https://hongkong.regenthotels.com/dining-destination/festive-celebration/",
+"srcUrl": "https://hongkong.regenthotels.com/dining-destination/festive-celebration/",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/914/91482/hktb_christmas25_scene5_418-2-1-1109144450.jpg"
 },
 {
 "src": "dhk",
-"srcId": "92563",
-"name": "普世平安星光夜音樂會",
-"nameEn": "Starry Night Before Christmas",
-"start": "2026-12-19",
-"end": "2026-12-20",
-"venueText": "九龍博物館道18號西九文化區竹翠公園",
-"venueTextEn": "WONDERLAND, West Kowloon Cultural District, 18 Museum Drive, Kowloon\r\n",
+"srcId": "92482",
+"name": "西九聖誕 2026",
+"nameEn": "WestK Christmas 2026",
+"start": "2026-12-04",
+"end": "2027-01-03",
+"venueText": "西九文化區藝術公園海濱東草坪及海濱西草坪 ",
+"venueTextEn": "Harbourside East Lawn and Harbourside West Lawn, Art Park, West Kowloon Cultural District ",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"museums / galleries / public spaces",
+"festivals",
+"music performances",
+"food & drink events",
+"west kowloon cultural district",
+"christmas"
+],
+"url": "www.westk.hk/en/event/westk-christmas-2026?utm_source=google&utm_medium=cpc&utm_campaign=hkics-speakers&gad_source=1&gad_campaignid=24593487590&gbraid=0AAAAACtz08ArT0iWUQzjdjJ2SPNsySRmJ&gclid=",
+"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id92482.westk-christmas-2026.html",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/924/92482/westk-xmas-kv-ol_1024-1127154640.jpg"
+},
+{
+"src": "dhk",
+"srcId": "92424",
+"name": "聖誕狂歡彈跳嘉年華",
+"nameEn": "Bounce into Christmas Joy",
+"start": "2026-12-02",
+"end": "2027-01-07",
+"venueText": "合和商場",
+"venueTextEn": "Hopewell Mall",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"mall activities",
+"christmas"
+],
+"url": "https://www.hopewellhill.com.hk/news-and-promotions/hopewell-mall-bounce-into-christmas-joy",
+"srcUrl": "https://www.hopewellhill.com.hk/news-and-promotions/hopewell-mall-bounce-into-christmas-joy",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/924/92424/hopewell-hotel-mall_1024x768-1125153742.jpg"
+},
+{
+"src": "dhk",
+"srcId": "92502",
+"name": "園來無限",
+"nameEn": "Garden of Possibilities",
+"start": "2026-12-02",
+"end": "2026-12-27",
+"venueText": "香港島北角油街12號油街實現",
+"venueTextEn": "Oi!, 12 Oil Street, North Point, Hong Kong Island",
 "venueHint": "",
 "hall": "",
 "access": "公眾",
@@ -1686,46 +1881,66 @@
 "kinds": [
 "entertainment",
 "music performances",
-"west kowloon cultural district",
-"christmas"
+"family friendly"
 ],
-"url": "https://hk.trip.com/travel-guide/trip-events/156661637?locale=en_hk&curr=HKD",
-"srcUrl": "https://hk.trip.com/travel-guide/trip-events/156661637?locale=en_hk&curr=HKD",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/925/92563/1024-768-1-1201104258.jpg"
+"url": "https://www.apo.hk/en/web/apo/oi_garden_of_possibilities.html",
+"srcUrl": "https://www.apo.hk/en/web/apo/oi_garden_of_possibilities.html",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/925/92502/image-23-1-1127181848.jpg"
 },
 {
 "src": "dhk",
-"srcId": "92682",
-"name": "職趣童萌派對",
-"nameEn": "Little Icons Christmas Quest",
-"start": "2026-12-19",
+"srcId": "92922",
+"name": "周大福人壽呈獻《星願「啟」航聖誕》",
+"nameEn": "CTF Life Presents \"Starry Christmas Voyage\"",
+"start": "2026-12-02",
 "end": "2027-01-03",
-"venueText": "香港馬灣公園挪亞方舟",
-"venueTextEn": "Hong Kong Ma Wan Park Noah’s Ark",
+"venueText": "",
+"venueTextEn": "",
 "venueHint": "",
 "hall": "",
 "access": "公眾",
 "organiser": "",
 "kinds": [
-"entertainment",
-"food & drink events",
-"family friendly",
-"edutainment",
+"mall activities",
 "christmas"
 ],
-"url": "www.noahsark.com.hk/eng/2026christmasevent.jsp ",
-"srcUrl": "https://www.noahsark.com.hk/eng/2026christmasevent.jsp ",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/926/92682/noah-s-ark-hong-kong_2026-christmas-event_little-santa-trainee-v2-1203142925.jpg"
+"url": "https://www.kaitaksportspark.com.hk/events-tickets/ctf-life-presents-starry-christmas-voyage",
+"srcUrl": "https://www.kaitaksportspark.com.hk/events-tickets/ctf-life-presents-starry-christmas-voyage",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/929/92922/kai-tak-sports-park_1024x768-1214152050.jpg"
 },
 {
 "src": "dhk",
-"srcId": "92702",
-"name": "馭．鑒——中法馬主題文化展",
-"nameEn": "Riding into Reflection: A Sino-French Exhibition on Equine Culture",
-"start": "2026-12-19",
-"end": "2027-01-28",
-"venueText": "香港島中環荷李活道10號大館複式展室",
-"venueTextEn": "Duplex Studio, Tai Kwun, 10 Hollywood Road, Central, Hong Kong Island",
+"srcId": "91963",
+"name": "小心意．大眾樂2026",
+"nameEn": "Simple Gifts of Joy 2026 ",
+"start": "2026-12-01",
+"end": "2027-01-03",
+"venueText": "香港島中環荷李活道10號大館",
+"venueTextEn": "Tai Kwun, 10 Hollywood Road, Central, Hong Kong Island",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"museums / galleries / public spaces",
+"festivals",
+"stage productions",
+"christmas",
+"christmas in central"
+],
+"url": "www.taikwun.hk/zh/whats-on/detail/hkjc-x-tai-kwun-simple-gifts-of-joy-2026/1853",
+"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id91963.simple-gifts-of-joy-2026-.html",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/919/91963/sgoj-hktb_1024x768_com-1117163455.jpg"
+},
+{
+"src": "dhk",
+"srcId": "92362",
+"name": "物色對話",
+"nameEn": "Conversing Colours",
+"start": "2026-12-01",
+"end": "2027-04-05",
+"venueText": "九龍尖沙咀梳士巴利道10號香港藝術館",
+"venueTextEn": "Hong Kong Museum of Art, 10 Salisbury Road, Tsim Sha Tsui, Kowloon\r\n",
 "venueHint": "",
 "hall": "",
 "access": "公眾",
@@ -1734,63 +1949,43 @@
 "museums / galleries / public spaces",
 "arts"
 ],
-"url": "www.taikwun.hk/en/whats-on/detail/riding-into-reflection-a-sino-french-exhibition-on-equine-culture/1907",
-"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id92702.riding-into-reflection-a-sino-french-exhibition-on-equine-culture.html",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/927/92702/1024-1203174800.jpg"
+"url": "hk.art.museum/en/web/ma/exhibitions-and-events/conversing_colours.html",
+"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id92362.conversing-colours.html",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/923/92362/hkmoa_1024x768-for-event-template-1125142431.jpg"
 },
 {
 "src": "dhk",
-"srcId": "90223",
-"name": "劉德華 - About Life巡迴演唱會－香港站",
-"nameEn": "Andy Lau - About Life The Tour in Hong Kong",
-"start": "2026-12-18",
-"end": "2027-01-10",
-"venueText": "香港體育館 (紅館)",
-"venueTextEn": "Hong Kong Coliseum",
-"venueHint": "",
-"hall": "",
-"access": "公眾",
-"organiser": "",
-"kinds": [
-"entertainment",
-"concerts"
-],
-"url": "www.urbtix.hk/event-detail/15666",
-"srcUrl": "https://www.urbtix.hk/event-detail/15666",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/902/90223/dhk-concerts-p6_1024x768-1005111044.jpg"
-},
-{
-"src": "dhk",
-"srcId": "91522",
-"name": "「香港地」巨型充氣嘉年華",
-"nameEn": "Hong Kong Bounce Fest",
-"start": "2026-12-18",
-"end": "2027-01-03",
-"venueText": "九龍博物館道18號西九文化區藝術公園大草坪",
-"venueTextEn": "Great Lawn, Art Park, 18 Museum Drive, West Kowloon Cultural District, Kowloon",
-"venueHint": "",
-"hall": "",
-"access": "公眾",
-"organiser": "",
-"kinds": [
-"entertainment",
-"family friendly",
-"west kowloon cultural district",
-"christmas"
-],
-"url": "www.facebook.com/hongkongbouncefest",
-"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id91522.hong-kong-bounce-fest.html",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/915/91522/hong-kong-bounce-fest_1024x768_1-1109171252.jpg"
-},
-{
-"src": "dhk",
-"srcId": "91562",
-"name": "Merry Balloon Hong Kong 2026",
-"nameEn": "Merry Balloon Hong Kong 2026",
-"start": "2026-12-18",
+"srcId": "92884",
+"name": "奇夢香港WAKUKU號–點亮聖誕奇遇記",
+"nameEn": "HERE Hong Kong WAKUKU Cruise – Light Up A Christmas Adventure",
+"start": "2026-12-01",
 "end": "2026-12-27",
-"venueText": "Merry Balloon Park 大型IP氣球市集：<br>\r\n九龍啟德承啟道38號啟德體育園東營<br><br>\r\nMerry Balloon Parade 大型IP氣球巡遊：<br>\r\n九龍啟德承啟道38號啟德體育園美食海灣\r\n",
-"venueTextEn": "Merry Balloon Park:<br>\r\nEast Village, Kai Tak Sports Park, 38 Shing Kai Road, Kai Tak, Kowloon\r\n<br><br>\r\nMerry Balloon Parade: <br>\r\nDining Cove, Kai Tak Sports Park, 38 Shing Kai Road, Kai Tak, Kowloon\r\n",
+"venueText": "",
+"venueTextEn": "",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"entertainment",
+"food & drink events",
+"family friendly",
+"christmas",
+"christmas in central"
+],
+"url": "https://ticketing.harbourcruise.com.hk/",
+"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id92884.here-hong-kong-wakuku-cruise-light-up-a-christmas-adventure.html",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/928/92884/wakuku-main-pic_-1210183038.jpg"
+},
+{
+"src": "dhk",
+"srcId": "92883",
+"name": "【觀光城巴】聖誕燈飾之旅H0 -聖誕開篷巴士團",
+"nameEn": "HK City Sightseeing – ChristmasIllumination Route H0 - Christmas Open-Top Bus Tour 2026",
+"start": "2026-12-01",
+"end": "2027-01-03",
+"venueText": "",
+"venueTextEn": "",
 "venueHint": "",
 "hall": "",
 "access": "公眾",
@@ -1798,35 +1993,13 @@
 "kinds": [
 "entertainment",
 "family friendly",
-"kai tak sports park",
-"christmas"
+"christmas in tsim sha tsui",
+"christmas",
+"christmas in central"
 ],
-"url": "https://www.merryballoonhk.com/ ",
-"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id91562.merry-balloon-hong-kong-2026.html",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/915/91562/1024w-x-768px_-1-1113171927.jpg"
-},
-{
-"src": "dhk",
-"srcId": "90302",
-"name": "Happy Wednesday「冬日仙境」",
-"nameEn": "Happy Wednesday – Winter Wonderland",
-"start": "2026-12-16",
-"end": "2027-01-13",
-"venueText": "香港島跑馬地黃泥涌道跑馬地馬場",
-"venueTextEn": "Happy Valley Racecourse, Wong Nai Chung Road, Happy Valley, Hong Kong Island",
-"venueHint": "",
-"hall": "",
-"access": "公眾",
-"organiser": "",
-"kinds": [
-"sports",
-"food & drink events",
-"horse racing",
-"christmas"
-],
-"url": "https://www.discoverhongkong.com/eng/events/event.id90302.happy-wednesday-winter-wonderland.html",
-"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id90302.happy-wednesday-winter-wonderland.html",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/903/90302/jc2627_winter-15_hktb_v1_1024x768.jpg-1125093553.jpeg"
+"url": "https://eticket.citybus.com.hk/goods/1087-HK-City-Sightseeing-Christmas-Illumination-Route-H0----Christmas-Open-Top-Bus-Tour-2026",
+"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id92883.hk-city-sightseeing-christmasillumination-route-h0-christmas-open-top-bus-tour-2026.html",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/928/92883/h0_2-1210182247.jpg"
 },
 {
 "src": "dhk",
@@ -1848,6 +2021,28 @@
 "url": "https://www.d2place.com/zh-HK/special-picks/SNOW-MUCH-FUN",
 "srcUrl": "https://www.d2place.com/zh-HK/special-picks/SNOW-MUCH-FUN",
 "image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/924/92423/1024x768px-1130143338.jpg"
+},
+{
+"src": "dhk",
+"srcId": "92802",
+"name": "Santa's Wonder Headquarters 聖誕奇妙總部",
+"nameEn": "Santa's Wonder Headquarters",
+"start": "2026-11-30",
+"end": "2027-01-03",
+"venueText": "",
+"venueTextEn": "",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"mall activities",
+"christmas",
+"christmas in causeway bay"
+],
+"url": "https://timessquare.com.hk/happenings/activities/santas-wonder-headquarters/",
+"srcUrl": "https://timessquare.com.hk/happenings/activities/santas-wonder-headquarters/",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/928/92802/hong-kong-times-square_1024x768-1208161041.jpg"
 },
 {
 "src": "dhk",
@@ -1913,6 +2108,48 @@
 },
 {
 "src": "dhk",
+"srcId": "92762",
+"name": "Langham Place 🩷 Hello Kitty Bowtiful Christmas",
+"nameEn": "Langham Place 🩷 Hello Kitty Bowtiful Christmas",
+"start": "2026-11-28",
+"end": "2027-01-10",
+"venueText": "",
+"venueTextEn": "",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"mall activities",
+"christmas"
+],
+"url": "https://www.langhamplace.com.hk/happenings/1027?ypos=0",
+"srcUrl": "https://www.langhamplace.com.hk/happenings/1027?ypos=0",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/927/92762/langham-place_1024x768-1207153124.jpg"
+},
+{
+"src": "dhk",
+"srcId": "92803",
+"name": "HAPPY GO RIDE 冬日歷險村",
+"nameEn": "HAPPY GO RIDE ~ Let's Start The Winter Fun ~",
+"start": "2026-11-28",
+"end": "2027-01-03",
+"venueText": "",
+"venueTextEn": "",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"mall activities",
+"christmas"
+],
+"url": "https://www.goparksaisha.hk/en/happening-event/go-park-%e3%80%90happy-go-ride%e3%80%91-lets-start-the-winter-fun/",
+"srcUrl": "https://www.goparksaisha.hk/en/happening-event/go-park-%e3%80%90happy-go-ride%e3%80%91-lets-start-the-winter-fun/",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/928/92803/go-park-sai-sha_1024x768-1208161942.jpg"
+},
+{
+"src": "dhk",
 "srcId": "91424",
 "name": "記憶工坊",
 "nameEn": "The Memory Atelier",
@@ -1973,6 +2210,27 @@
 "url": "https://www.newtownplaza.com.hk/happenings/%e3%80%90new-town-crystal-palace%e3%80%91-makes-a-dazzling-debut/",
 "srcUrl": "https://www.newtownplaza.com.hk/happenings/%e3%80%90new-town-crystal-palace%e3%80%91-makes-a-dazzling-debut/",
 "image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/925/92582/new-town-plaza_new_1024x768-1202142435.jpg"
+},
+{
+"src": "dhk",
+"srcId": "92804",
+"name": "Princesses' Christmas Club @apm：Angry Molly 迪士尼公主系列主題展",
+"nameEn": "Princesses' Christmas Club @apm",
+"start": "2026-11-25",
+"end": "2027-01-03",
+"venueText": "apm",
+"venueTextEn": "apm",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"mall activities",
+"christmas"
+],
+"url": "https://www.hkapm.com.hk/whatshot/detail/?u=SM1a3Lk9_Vc",
+"srcUrl": "https://www.hkapm.com.hk/whatshot/detail/?u=SM1a3Lk9_Vc",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/928/92804/apm_1024x768-1-1208163354.jpg"
 },
 {
 "src": "dhk",
@@ -2060,27 +2318,6 @@
 },
 {
 "src": "dhk",
-"srcId": "92302",
-"name": "The Coolest Xmas 零度冰雪樂園",
-"nameEn": "The Coolest Xmas: Subzero Snow & Ice Wonderland",
-"start": "2026-11-21",
-"end": "2027-01-03",
-"venueText": "荃灣廣場",
-"venueTextEn": "Tsuen Wan Plaza",
-"venueHint": "",
-"hall": "",
-"access": "公眾",
-"organiser": "",
-"kinds": [
-"mall activities",
-"christmas"
-],
-"url": "https://www.tsuenwanplaza.com.hk/happening/%f0%9f%a7%8a-tsuen-wan-plaza-a-christmas-presentation-the-coolest-xmas-zero-degree-ice-snow-park/",
-"srcUrl": "https://www.tsuenwanplaza.com.hk/happening/%f0%9f%a7%8a-tsuen-wan-plaza-a-christmas-presentation-the-coolest-xmas-zero-degree-ice-snow-park/",
-"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/923/92302/tsuenwan_1024x768-1120175415.jpg"
-},
-{
-"src": "dhk",
 "srcId": "92382",
 "name": "聖誕小鎮「壹」號車站",
 "nameEn": "Christmas Town Express: Station One",
@@ -2162,6 +2399,47 @@
 "url": "https://www.moko.com.hk/en/promotions/moko-mint-chocolate-celebration/",
 "srcUrl": "https://www.moko.com.hk/en/promotions/moko-mint-chocolate-celebration/",
 "image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/927/92742/moko_1024x768-1204151404.jpg"
+},
+{
+"src": "dhk",
+"srcId": "92302",
+"name": "The Coolest Xmas 零度冰雪樂園",
+"nameEn": "The Coolest Xmas: Subzero Snow & Ice Wonderland",
+"start": "2026-11-21",
+"end": "2027-01-03",
+"venueText": "荃灣廣場",
+"venueTextEn": "Tsuen Wan Plaza",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"mall activities",
+"christmas"
+],
+"url": "https://www.tsuenwanplaza.com.hk/happening/%f0%9f%a7%8a-tsuen-wan-plaza-a-christmas-presentation-the-coolest-xmas-zero-degree-ice-snow-park/",
+"srcUrl": "https://www.tsuenwanplaza.com.hk/happening/%f0%9f%a7%8a-tsuen-wan-plaza-a-christmas-presentation-the-coolest-xmas-zero-degree-ice-snow-park/",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/923/92302/tsuenwanplaza_1024x768-1208092303.jpg"
+},
+{
+"src": "dhk",
+"srcId": "92823",
+"name": "聖誕美食轉轉樂",
+"nameEn": "Christmas Spin & Win",
+"start": "2026-11-21",
+"end": "2027-01-03",
+"venueText": "",
+"venueTextEn": "",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"christmas"
+],
+"url": "https://www.facebook.com/share/p/1D3Nn5SiYY/",
+"srcUrl": "https://www.facebook.com/share/p/1D3Nn5SiYY/",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/928/92823/tsuen-kam-centre_1024x768-1208174654.jpg"
 },
 {
 "src": "dhk",
@@ -2444,6 +2722,29 @@
 },
 {
 "src": "dhk",
+"srcId": "92882",
+"name": "九龍夜游",
+"nameEn": "Kowloon Night Tour",
+"start": "2026-11-18",
+"end": "2027-01-02",
+"venueText": "",
+"venueTextEn": "",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"entertainment",
+"family friendly",
+"christmas in tsim sha tsui",
+"christmas"
+],
+"url": "https://www.bigbustours.com/en/hong-kong/hong-kong-night-tour-ticket",
+"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id92882.kowloon-night-tour.html",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/928/92882/29_-1210181324.jpg"
+},
+{
+"src": "dhk",
 "srcId": "92022",
 "name": "閃爍尖東耀香江2026 ",
 "nameEn": "Tsim Sha Tsui East Festive Illuminations 2026",
@@ -2640,6 +2941,26 @@
 "url": "https://www.plazahollywood.com.hk/whats-on/%e8%8d%b7%e9%87%8c%e6%b4%bb%e5%bb%a3%e5%a0%b4-x-%e9%ba%b5%e5%8c%85%e8%b6%85%e4%ba%ba%e3%80%8c%e5%86%ac%e6%97%a5%e6%98%9f%e9%9a%9b%e4%b9%8b%e6%97%85%e3%80%8d-",
 "srcUrl": "https://www.plazahollywood.com.hk/whats-on/%e8%8d%b7%e9%87%8c%e6%b4%bb%e5%bb%a3%e5%a0%b4-x-%e9%ba%b5%e5%8c%85%e8%b6%85%e4%ba%ba%e3%80%8c%e5%86%ac%e6%97%a5%e6%98%9f%e9%9a%9b%e4%b9%8b%e6%97%85%e3%80%8d-",
 "image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/924/92425/plazahollywood_1024x768-1125160104.jpg"
+},
+{
+"src": "dhk",
+"srcId": "91062",
+"name": "「日新萬象——孫中山形象的塑造與呈現」專題展覽",
+"nameEn": "‘Timeless Impressions – The Shaping and Representation of Dr Sun Yat-sen’s Images’ Special Exhibition",
+"start": "2026-11-13",
+"end": "2027-06-30",
+"venueText": "香港島中環半山衞城道7號",
+"venueTextEn": "7 Castle Road, Mid-Levels, Central, Hong Kong Island",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "",
+"kinds": [
+"museums / galleries / public spaces"
+],
+"url": "hk.drsunyatsen.museum/en/web/sysm/exhibitions.html",
+"srcUrl": "https://www.discoverhongkong.com/eng/events/event.id91062.-timeless-impressions-the-shaping-and-representation-of-dr-sun-yat-sen-s-images-special-exhibition.html",
+"image": "https://www.discoverhongkong.com/content/dam/dhk/events/images/en/910/91062/sysm-s160_ebanner_round_c_1024x768px-1208101958.jpg"
 },
 {
 "src": "dhk",
@@ -3323,8 +3644,8 @@
 "lcsd": {
 "status": {
 "ok": true,
-"count": 51,
-"fetched": "2026-12-07"
+"count": 48,
+"fetched": "2026-12-14"
 },
 "events": [
 {
@@ -3333,14 +3654,16 @@
 "name": "《漢字的奧秘》巡迴展覽",
 "nameEn": "'Mystery of Chinese Writing' Roving Exhibition",
 "start": "2027-01-27",
-"end": "2027-02-01",
+"end": "2027-02-03",
 "dates": [
 "2027-01-27",
 "2027-01-28",
 "2027-01-29",
 "2027-01-30",
 "2027-01-31",
-"2027-02-01"
+"2027-02-01",
+"2027-02-02",
+"2027-02-03"
 ],
 "venueText": "荃灣大會堂 (展覽館)",
 "venueTextEn": "Tsuen Wan Town Hall (Exhibition Gallery)",
@@ -3391,7 +3714,7 @@
 "name": "《千年秦漢．文明基石》巡迴展覽",
 "nameEn": "‘The Ancient Qin and Han Dynasties: The Cornerstone of Civilisation’ Roving Exhibition (Exhibition Panels in Chinese only)",
 "start": "2027-01-22",
-"end": "2027-02-01",
+"end": "2027-02-04",
 "dates": [
 "2027-01-22",
 "2027-01-23",
@@ -3403,7 +3726,10 @@
 "2027-01-29",
 "2027-01-30",
 "2027-01-31",
-"2027-02-01"
+"2027-02-01",
+"2027-02-02",
+"2027-02-03",
+"2027-02-04"
 ],
 "venueText": "屯門大會堂 (展覽廳)",
 "venueTextEn": "Tuen Mun Town Hall (Exhibition Gallery)",
@@ -3589,12 +3915,9 @@
 "srcId": "189563",
 "name": "翰苑傾情書畫會主辦羅啓軒師生畫展",
 "nameEn": "(Chinese Painting and Calligraphy Exhibition)",
-"start": "2026-12-11",
+"start": "2026-12-14",
 "end": "2026-12-14",
 "dates": [
-"2026-12-11",
-"2026-12-12",
-"2026-12-13",
 "2026-12-14"
 ],
 "venueText": "香港大會堂 (展覽館)",
@@ -3717,42 +4040,12 @@
 },
 {
 "src": "lcsd",
-"srcId": "190599",
-"name": "《慶祝中華人民共和國成立77周年》《紀念長征勝利90周年》文藝滙演嘉年華",
-"nameEn": "(Variety Show)",
-"start": "2026-12-09",
-"end": "2026-12-09",
-"dates": [
-"2026-12-09"
-],
-"venueText": "東九文化中心 (形館)",
-"venueTextEn": "East Kowloon Cultural Centre (The Turns)",
-"venueHint": "",
-"hall": "",
-"access": "公眾",
-"organiser": "翠屏曲藝舞蹈社主辦",
-"kinds": [
-"lcsd"
-],
-"url": "",
-"srcUrl": "https://data.gov.hk/tc-data/dataset/hk-lcsd-event-event-cultural",
-"fee": "免費節目"
-},
-{
-"src": "lcsd",
 "srcId": "189409",
 "name": "2026-27年度「十八有藝──中西區社區演藝計劃」《維多利亞3.0》音樂劇培訓計劃──《穿越中西》長衫親子創作工作坊",
 "nameEn": "2026-27 \"18dART — Community Arts Scheme in Central and Western District\" — \"Victoria 3.0\" Musical Theatre Project — Cheongsam Workshop",
-"start": "2026-12-07",
+"start": "2026-12-14",
 "end": "2027-01-23",
 "dates": [
-"2026-12-07",
-"2026-12-08",
-"2026-12-09",
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13",
 "2026-12-14",
 "2026-12-15",
 "2026-12-16",
@@ -3837,10 +4130,9 @@
 "srcId": "190330",
 "name": "2026-27年度「十八有藝──西貢社區演藝計劃」《琴聲貢聚》口琴計劃──口琴進階班(下期)：親子幼兒班",
 "nameEn": "2026-27 \"18dART — Community Arts Scheme in Sai Kung\" —  \"Harmonious Music Project in Sai Kung\" Harmonica Project — Advanced Harmonica Class (Phase II) for Young Children and Parents",
-"start": "2026-12-13",
+"start": "2027-01-03",
 "end": "2027-01-17",
 "dates": [
-"2026-12-13",
 "2027-01-03",
 "2027-01-10",
 "2027-01-17"
@@ -3855,35 +4147,6 @@
 "lcsd"
 ],
 "url": "https://www.hkharmonica.org/18dart-saikung/",
-"srcUrl": "https://data.gov.hk/tc-data/dataset/hk-lcsd-event-event-cultural",
-"fee": "免費節目"
-},
-{
-"src": "lcsd",
-"srcId": "190470",
-"name": "2026-27年度「十八有藝──沙田社區演藝計劃」《身體年輪》長者舞蹈計劃──社區展覽",
-"nameEn": "2026-27 \"18dART — Community Arts Scheme in Sha Tin\" — \"Body in Time\" Elderly Dance Project — Exhibition",
-"start": "2026-12-07",
-"end": "2026-12-13",
-"dates": [
-"2026-12-07",
-"2026-12-08",
-"2026-12-09",
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"venueText": "沙田區內場地",
-"venueTextEn": "Venues in Sha Tin district",
-"venueHint": "",
-"hall": "",
-"access": "公眾",
-"organiser": "不加鎖舞踊館主辦",
-"kinds": [
-"lcsd"
-],
-"url": "https://www.unlock.com.hk",
 "srcUrl": "https://data.gov.hk/tc-data/dataset/hk-lcsd-event-event-cultural",
 "fee": "免費節目"
 },
@@ -3944,16 +4207,9 @@
 "srcId": "184450",
 "name": "第七十八屆香港學校朗誦節(2026)",
 "nameEn": "78th Hong Kong Schools Speech Festival (2026)",
-"start": "2026-12-07",
+"start": "2026-12-14",
 "end": "2026-12-14",
 "dates": [
-"2026-12-07",
-"2026-12-08",
-"2026-12-09",
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13",
 "2026-12-14"
 ],
 "venueText": "屯門大會堂 (演講室(1))",
@@ -3974,16 +4230,9 @@
 "srcId": "184452",
 "name": "第七十八屆香港學校朗誦節(2026)",
 "nameEn": "78th Hong Kong Schools Speech Festival (2026)",
-"start": "2026-12-07",
+"start": "2026-12-14",
 "end": "2026-12-14",
 "dates": [
-"2026-12-07",
-"2026-12-08",
-"2026-12-09",
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13",
 "2026-12-14"
 ],
 "venueText": "屯門大會堂 (演講室(2))",
@@ -4023,29 +4272,6 @@
 "url": "",
 "srcUrl": "https://data.gov.hk/tc-data/dataset/hk-lcsd-event-event-cultural",
 "fee": "免費節目"
-},
-{
-"src": "lcsd",
-"srcId": "190343",
-"name": "第十屆香港青少年書法大獎賽頒獎典禮暨作品展覽",
-"nameEn": "Award Presentation Ceremony cum Exhibition for the 10th Hong Kong Youth Chinese Penmanship Contest",
-"start": "2026-12-07",
-"end": "2026-12-07",
-"dates": [
-"2026-12-07"
-],
-"venueText": "香港中央圖書館 (地下展覽館)",
-"venueTextEn": "Hong Kong Central Library (G/F Exhibition Gallery)",
-"venueHint": "",
-"hall": "",
-"access": "公眾",
-"organiser": "香港大公文匯傳媒集團、中國書法家協會與中國文學藝術界聯合會香港會員總會主辦；中國文學藝術界聯合會指導",
-"kinds": [
-"lcsd"
-],
-"url": "",
-"srcUrl": "https://data.gov.hk/tc-data/dataset/hk-lcsd-event-event-cultural",
-"fee": "免費入場 (先到先得)"
 },
 {
 "src": "lcsd",
@@ -4102,29 +4328,6 @@
 },
 {
 "src": "lcsd",
-"srcId": "189301",
-"name": "2026社區文化大使: 香港非洲藝術文化協會「節拍部落」互動鼓舞巡演",
-"nameEn": "Community Cultural Ambassador 2026: Sankofa Hong Kong African Arts and Culture Association 'The Rhythm Tribe' Interactive Drumming and Dance Performance",
-"start": "2026-12-13",
-"end": "2026-12-13",
-"dates": [
-"2026-12-13"
-],
-"venueText": "屯門區內場地",
-"venueTextEn": "Venues in Tuen Mun district",
-"venueHint": "",
-"hall": "",
-"access": "公眾",
-"organiser": "香港非洲藝術文化協會主辦",
-"kinds": [
-"lcsd"
-],
-"url": "https://www.instagram.com/sankofa.hk",
-"srcUrl": "https://data.gov.hk/tc-data/dataset/hk-lcsd-event-event-cultural",
-"fee": "免費節目"
-},
-{
-"src": "lcsd",
 "srcId": "189302",
 "name": "2026社區文化大使: 香港非洲藝術文化協會「節拍部落」互動鼓舞巡演",
 "nameEn": "Community Cultural Ambassador 2026: Sankofa Hong Kong African Arts and Culture Association 'The Rhythm Tribe' Interactive Drumming and Dance Performance",
@@ -4166,29 +4369,6 @@
 "lcsd"
 ],
 "url": "https://www.instagram.com/sankofa.hk",
-"srcUrl": "https://data.gov.hk/tc-data/dataset/hk-lcsd-event-event-cultural",
-"fee": "免費節目"
-},
-{
-"src": "lcsd",
-"srcId": "190416",
-"name": "18區日夜都繽紛 · 沙田節 · 「流光幻彩」節日燈飾亮燈典禮",
-"nameEn": "Day x Night Vibes @ 18 Districts·Sha Tin Festival·Radiant Light & Shadow Switch-on Ceremony",
-"start": "2026-12-12",
-"end": "2026-12-12",
-"dates": [
-"2026-12-12"
-],
-"venueText": "沙田大會堂 (廣場)",
-"venueTextEn": "Sha Tin Town Hall (Plaza)",
-"venueHint": "",
-"hall": "",
-"access": "公眾",
-"organiser": "民政事務總署-沙田民政事務處主辦",
-"kinds": [
-"lcsd"
-],
-"url": "https://www.facebook.com/ShaTinFestiveLighting/",
 "srcUrl": "https://data.gov.hk/tc-data/dataset/hk-lcsd-event-event-cultural",
 "fee": "免費節目"
 },
@@ -4367,6 +4547,79 @@
 },
 {
 "src": "lcsd",
+"srcId": "191479",
+"name": "香港校際合唱節2027 — 社區音樂盛會",
+"nameEn": "Hong Kong Inter-School Choral Festival 2027 - Community Gala Concert",
+"start": "2027-01-23",
+"end": "2027-01-23",
+"dates": [
+"2027-01-23"
+],
+"venueText": "荃灣大會堂 (演奏廳)",
+"venueTextEn": "Tsuen Wan Town Hall (Auditorium)",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "香港合唱新力量主辦",
+"kinds": [
+"lcsd"
+],
+"url": "https://hkicf.com/zh/",
+"srcUrl": "https://data.gov.hk/tc-data/dataset/hk-lcsd-event-event-cultural",
+"fee": "$220, $120"
+},
+{
+"src": "lcsd",
+"srcId": "191478",
+"name": "香港校際合唱節2027 — 比賽暨大師班",
+"nameEn": "Hong Kong Inter-School Choral Festival 2027 - Competition cum Masterclass",
+"start": "2027-01-18",
+"end": "2027-01-22",
+"dates": [
+"2027-01-18",
+"2027-01-19",
+"2027-01-20",
+"2027-01-21",
+"2027-01-22"
+],
+"venueText": "荃灣大會堂 (演奏廳)",
+"venueTextEn": "Tsuen Wan Town Hall (Auditorium)",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "香港合唱新力量主辦",
+"kinds": [
+"lcsd"
+],
+"url": "https://hkicf.com/zh/",
+"srcUrl": "https://data.gov.hk/tc-data/dataset/hk-lcsd-event-event-cultural",
+"fee": "$90"
+},
+{
+"src": "lcsd",
+"srcId": "191477",
+"name": "香港校際合唱節2027 — 開幕禮暨大匯演音樂會",
+"nameEn": "Hong Kong Inter-School Choral Festival 2027 - Opening Showcase Concert",
+"start": "2027-01-17",
+"end": "2027-01-17",
+"dates": [
+"2027-01-17"
+],
+"venueText": "荃灣大會堂 (演奏廳)",
+"venueTextEn": "Tsuen Wan Town Hall (Auditorium)",
+"venueHint": "",
+"hall": "",
+"access": "公眾",
+"organiser": "香港合唱新力量主辦",
+"kinds": [
+"lcsd"
+],
+"url": "https://hkicf.com/zh/",
+"srcUrl": "https://data.gov.hk/tc-data/dataset/hk-lcsd-event-event-cultural",
+"fee": "$220, $120"
+},
+{
+"src": "lcsd",
 "srcId": "190602",
 "name": "香港音樂劇節2027 -《紅蓮》音樂劇：故事音樂會",
 "nameEn": "Hong Kong MusicalCon 2027 - \"Hongryeon the musical, a story concert\"",
@@ -4394,16 +4647,9 @@
 "srcId": "181038",
 "name": "香港流行文化節2026：幸會25歲──香港電影資料館珍藏展 （香港電影資料館二十五周年誌慶節目）",
 "nameEn": "Hong Kong Pop Culture Festival 2026: Hong Kong Film Archive Stories: Treasure Hunting for 25 Years (Celebrating the 25th Anniversary of the Hong Kong Film Archive)",
-"start": "2026-12-07",
-"end": "2027-02-01",
+"start": "2026-12-14",
+"end": "2027-02-08",
 "dates": [
-"2026-12-07",
-"2026-12-08",
-"2026-12-09",
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13",
 "2026-12-14",
 "2026-12-15",
 "2026-12-16",
@@ -4453,7 +4699,14 @@
 "2027-01-29",
 "2027-01-30",
 "2027-01-31",
-"2027-02-01"
+"2027-02-01",
+"2027-02-02",
+"2027-02-03",
+"2027-02-04",
+"2027-02-05",
+"2027-02-06",
+"2027-02-07",
+"2027-02-08"
 ],
 "venueText": "香港文化博物館 (專題展覽館一及二)",
 "venueTextEn": "Hong Kong Heritage Museum (Thematic Galleries 1 & 2)",
@@ -4499,16 +4752,9 @@
 "srcId": "189593",
 "name": "漢字的奧秘巡迴展覽",
 "nameEn": "Mystery of Chinese Writing Roving Exhibition",
-"start": "2026-12-07",
+"start": "2026-12-14",
 "end": "2026-12-20",
 "dates": [
-"2026-12-07",
-"2026-12-08",
-"2026-12-09",
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13",
 "2026-12-14",
 "2026-12-15",
 "2026-12-16",
@@ -4691,7 +4937,6 @@
 "2026-12-20",
 "2026-12-23",
 "2026-12-24",
-"2026-12-26",
 "2026-12-27"
 ],
 "venueText": "上環文娛中心 (演講廳)",
@@ -4709,42 +4954,12 @@
 },
 {
 "src": "lcsd",
-"srcId": "189579",
-"name": "沙田節 · 超新聲歌唱大賽2026",
-"nameEn": "Supernova Singers Singing Contest 2026",
-"start": "2026-12-13",
-"end": "2026-12-13",
-"dates": [
-"2026-12-13"
-],
-"venueText": "沙田大會堂 (演奏廳)",
-"venueTextEn": "Sha Tin Town Hall (Auditorium)",
-"venueHint": "",
-"hall": "",
-"access": "公眾",
-"organiser": "沙田文藝協會主辦",
-"kinds": [
-"lcsd"
-],
-"url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=189579",
-"srcUrl": "https://data.gov.hk/tc-data/dataset/hk-lcsd-event-event-cultural",
-"fee": "$100"
-},
-{
-"src": "lcsd",
 "srcId": "185897",
 "name": "香港電影資料館‧25搜影禮（香港電影資料館二十五周年誌慶節目）",
 "nameEn": "Treasure-Hunt Stories: A 25-Year Cinematic Journey (Celebrating the 25th Anniversary of the Hong Kong Film Archive)",
-"start": "2026-12-07",
-"end": "2027-02-01",
+"start": "2026-12-14",
+"end": "2027-02-08",
 "dates": [
-"2026-12-07",
-"2026-12-08",
-"2026-12-09",
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13",
 "2026-12-14",
 "2026-12-15",
 "2026-12-16",
@@ -4794,7 +5009,14 @@
 "2027-01-29",
 "2027-01-30",
 "2027-01-31",
-"2027-02-01"
+"2027-02-01",
+"2027-02-02",
+"2027-02-03",
+"2027-02-04",
+"2027-02-05",
+"2027-02-06",
+"2027-02-07",
+"2027-02-08"
 ],
 "venueText": "香港電影資料館 (展覽廳)",
 "venueTextEn": "Hong Kong Film Archive (Exhibition Hall)",
