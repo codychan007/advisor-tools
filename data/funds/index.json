@@ -2,7 +2,7 @@
  "plan": "「卓達智悅 2」",
  "planCode": "TMP2",
  "source": "AIA 香港官網（投資選擇價格、派息紀錄）",
- "built": "2026-12-16 14:26",
+ "built": "2026-12-17 05:37",
  "problems": [],
  "funds": [
   {
@@ -21,9 +21,9 @@
    "launch": "2018-02-14",
    "price": 7.5872,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 3.08,
+    "YTD": 0.44,
     "2021": 5.9,
     "2022": -17.59,
     "2023": 5.3,
@@ -120,9 +120,9 @@
    "launch": "2026-01-22",
    "price": 7.77,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -1.15,
+    "YTD": -0.81,
     "2021": 1.67,
     "2022": -10.74,
     "2023": 7.71,
@@ -131,12 +131,6 @@
    },
    "msRating": null,
    "checks": [
-    {
-     "year": "YTD",
-     "ours": -1.19,
-     "aia": -1.15,
-     "ok": true
-    },
     {
      "year": "2021",
      "ours": 1.62,
@@ -238,9 +232,9 @@
    "launch": "2026-01-22",
    "price": 9.3219,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 0.27,
+    "YTD": -0.39,
     "2021": null,
     "2022": null,
     "2023": null,
@@ -250,14 +244,13 @@
    "msRating": null,
    "checks": [
     {
-     "year": "YTD",
-     "ours": 0.3,
-     "aia": 0.27,
+     "year": "派息率核對",
+     "rows": 14,
      "ok": true
     }
    ],
    "checkOk": true,
-   "checkLevel": "aia",
+   "checkLevel": "yield",
    "divFrom": "2025-09-30",
    "divCount": 14,
    "latestDividend": [
@@ -342,16 +335,16 @@
    "launch": "2026-01-22",
    "price": 60.45,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -1.37,
+    "YTD": -1.01,
     "2021": -3.73,
     "2022": -9.69,
     "2023": 4.37,
     "2024": 1.56,
     "2025": 6.38
    },
-   "msRating": 4,
+   "msRating": 3,
    "checks": [
     {
      "year": "2025",
@@ -470,9 +463,9 @@
    "launch": "2018-02-14",
    "price": 112.1,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 5.07,
+    "YTD": 3.54,
     "2021": 4.28,
     "2022": -12.49,
     "2023": 6.38,
@@ -481,12 +474,6 @@
    },
    "msRating": 4,
    "checks": [
-    {
-     "year": "YTD",
-     "ours": 5.03,
-     "aia": 5.07,
-     "ok": true
-    },
     {
      "year": "2021",
      "ours": 4.21,
@@ -581,9 +568,9 @@
    "launch": "2025-10-23",
    "price": 48.4,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 2.89,
+    "YTD": 3.15,
     "2021": null,
     "2022": null,
     "2023": null,
@@ -593,14 +580,13 @@
    "msRating": 4,
    "checks": [
     {
-     "year": "YTD",
-     "ours": 2.8,
-     "aia": 2.89,
+     "year": "派息率核對",
+     "rows": 13,
      "ok": true
     }
    ],
    "checkOk": true,
-   "checkLevel": "aia",
+   "checkLevel": "yield",
    "divFrom": "2025-10-31",
    "divCount": 13,
    "latestDividend": [
@@ -695,28 +681,27 @@
    "currency": "USD",
    "isin": "LU2585852911",
    "launch": "2026-07-23",
-   "price": 52.89,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 52.5,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 6.65,
+    "YTD": 4.86,
     "2021": null,
     "2022": null,
     "2023": null,
     "2024": 4.31,
     "2025": 21.58
    },
-   "msRating": null,
+   "msRating": 4,
    "checks": [
     {
-     "year": "YTD",
-     "ours": 6.67,
-     "aia": 6.65,
+     "year": "派息率核對",
+     "rows": 12,
      "ok": true
     }
    ],
    "checkOk": true,
-   "checkLevel": "aia",
+   "checkLevel": "yield",
    "divFrom": "2025-11-28",
    "divCount": 12,
    "latestDividend": [
@@ -729,21 +714,21 @@
    "step": 30,
    "dataFrom": "2018-05-31",
    "yieldNow": 7.99,
-   "r1y": 1.96,
-   "r2y": 21.45,
-   "r3y": 29.28,
-   "r5y": 38.47,
-   "a3y": 8.94,
-   "a5y": 6.73,
-   "c1y": 2.15,
-   "c2y": 21.64,
-   "c3y": 29.49,
-   "c5y": 38.69,
-   "ca3y": 9.0,
-   "ca5y": 6.76,
-   "pr1y": -5.1,
+   "r1y": 0.99,
+   "r2y": 20.55,
+   "r3y": 28.33,
+   "r5y": 36.04,
+   "a3y": 8.67,
+   "a5y": 6.35,
+   "c1y": 1.23,
+   "c2y": 20.82,
+   "c3y": 28.61,
+   "c5y": 36.34,
+   "ca3y": 8.75,
+   "ca5y": 6.4,
+   "pr1y": -6.0,
    "vol": 7.05,
-   "mdd": -7.77,
+   "mdd": -8.16,
    "statsYears": 3.0,
    "remarks": [],
    "aiaFrom": "2026-07-23",
@@ -789,7 +774,7 @@
     "source": null
    },
    "rank1y": [
-    1,
+    2,
     7
    ],
    "rank3y": [
@@ -813,9 +798,9 @@
    "launch": "2023-04-27",
    "price": 9.16,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 14.24,
+    "YTD": 10.4,
     "2021": 17.01,
     "2022": -14.85,
     "2023": 15.7,
@@ -824,12 +809,6 @@
    },
    "msRating": 3,
    "checks": [
-    {
-     "year": "YTD",
-     "ours": 14.24,
-     "aia": 14.24,
-     "ok": true
-    },
     {
      "year": "2021",
      "ours": 17.0,
@@ -931,9 +910,9 @@
    "launch": "2025-04-24",
    "price": 10.373,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -1.08,
+    "YTD": -0.77,
     "2021": null,
     "2022": null,
     "2023": null,
@@ -944,8 +923,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -1.09,
-     "aia": -1.08,
+     "ours": -0.78,
+     "aia": -0.77,
      "ok": true
     },
     {
@@ -1047,9 +1026,9 @@
    "launch": "2018-02-14",
    "price": 7.29,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 0.22,
+    "YTD": -0.66,
     "2021": -4.04,
     "2022": -19.53,
     "2023": 13.08,
@@ -1146,9 +1125,9 @@
    "launch": "2026-01-22",
    "price": 10.5,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 2.85,
+    "YTD": 0.44,
     "2021": null,
     "2022": null,
     "2023": null,
@@ -1175,24 +1154,24 @@
    ],
    "capitalPct12m": 22.4,
    "step": 30,
-   "dataFrom": "2020-10-21",
+   "dataFrom": "2026-01-22",
    "yieldNow": 7.07,
-   "r1y": -4.36,
-   "r2y": 5.51,
-   "r3y": 23.66,
-   "r5y": 16.12,
-   "a3y": 7.34,
-   "a5y": 3.03,
-   "c1y": -4.07,
-   "c2y": 5.83,
-   "c3y": 24.03,
-   "c5y": 16.46,
-   "ca3y": 7.44,
-   "ca5y": 3.09,
+   "r1y": null,
+   "r2y": null,
+   "r3y": null,
+   "r5y": null,
+   "a3y": null,
+   "a5y": null,
+   "c1y": null,
+   "c2y": null,
+   "c3y": null,
+   "c5y": null,
+   "ca3y": null,
+   "ca5y": null,
    "pr1y": null,
-   "vol": 9.58,
-   "mdd": -11.99,
-   "statsYears": 3.0,
+   "vol": null,
+   "mdd": null,
+   "statsYears": null,
    "remarks": [],
    "aiaFrom": "2026-01-22",
    "backfill": null,
@@ -1201,42 +1180,6 @@
    "backfillRejected": true,
    "siblings": [
     "R03"
-   ],
-   "proxy": {
-    "code": "R03",
-    "name": "駿利亨德森資產管理基金 - 駿利亨德森平衡基金-A2美元類 ~",
-    "nameEn": "Janus Henderson Capital Funds plc - Janus Henderson Balanced Fund - Class A2 USD ~",
-    "from": "2020-10-21",
-    "to": "2026-01-22",
-    "checks": [
-     {
-      "year": "YTD",
-      "ours": 2.23,
-      "aia": 2.85,
-      "ok": true
-     },
-     {
-      "year": "2024",
-      "ours": 13.66,
-      "aia": 13.61,
-      "ok": true
-     },
-     {
-      "year": "2025",
-      "ours": 13.41,
-      "aia": 13.45,
-      "ok": true
-     }
-    ],
-    "source": null
-   },
-   "rank1y": [
-    6,
-    6
-   ],
-   "rank3y": [
-    2,
-    6
    ]
   },
   {
@@ -1255,9 +1198,9 @@
    "launch": "2024-10-17",
    "price": 10.2748,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 6.53,
+    "YTD": 2.4,
     "2021": null,
     "2022": null,
     "2023": null,
@@ -1267,14 +1210,13 @@
    "msRating": null,
    "checks": [
     {
-     "year": "YTD",
-     "ours": 6.5,
-     "aia": 6.53,
+     "year": "派息率核對",
+     "rows": 14,
      "ok": true
     }
    ],
    "checkOk": true,
-   "checkLevel": "aia",
+   "checkLevel": "yield",
    "divFrom": "2025-09-15",
    "divCount": 14,
    "latestDividend": [
@@ -1361,9 +1303,9 @@
    "launch": "2025-01-23",
    "price": 96.2147,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 3.36,
+    "YTD": 1.72,
     "2021": null,
     "2022": null,
     "2023": null,
@@ -1460,9 +1402,9 @@
    "launch": "2025-07-17",
    "price": 9.396,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -2.22,
+    "YTD": -2.4,
     "2021": null,
     "2022": null,
     "2023": null,
@@ -1473,39 +1415,39 @@
    "checks": [
     {
      "year": "派息率核對",
-     "rows": 12,
+     "rows": 14,
      "ok": true
     }
    ],
    "checkOk": true,
    "checkLevel": "yield",
    "divFrom": "2025-09-15",
-   "divCount": 12,
+   "divCount": 14,
    "latestDividend": [
-    "2026-09-15",
+    "2026-10-15",
     0.058,
-    7.3838,
-    40.0
+    7.5822,
+    61.0
    ],
-   "capitalPct12m": 34.2,
-   "step": 32,
-   "dataFrom": "2025-08-17",
-   "yieldNow": 7.15,
-   "r1y": -3.29,
+   "capitalPct12m": 38.2,
+   "step": 30,
+   "dataFrom": "2025-08-19",
+   "yieldNow": 7.31,
+   "r1y": -2.13,
    "r2y": null,
    "r3y": null,
    "r5y": null,
    "a3y": null,
    "a5y": null,
-   "c1y": -3.11,
+   "c1y": -1.97,
    "c2y": null,
    "c3y": null,
    "c5y": null,
    "ca3y": null,
    "ca5y": null,
    "pr1y": -7.67,
-   "vol": 3.58,
-   "mdd": -4.65,
+   "vol": 3.87,
+   "mdd": -4.07,
    "statsYears": 1.3,
    "remarks": [],
    "aiaFrom": "2025-07-17",
@@ -1543,23 +1485,17 @@
    "launch": "2018-02-14",
    "price": 7.7175,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 3.42,
+    "YTD": 0.52,
     "2021": 11.66,
     "2022": -19.7,
     "2023": 17.32,
     "2024": 9.94,
     "2025": 10.53
    },
-   "msRating": 4,
+   "msRating": 3,
    "checks": [
-    {
-     "year": "YTD",
-     "ours": 3.42,
-     "aia": 3.42,
-     "ok": true
-    },
     {
      "year": "2021",
      "ours": 11.65,
@@ -1638,11 +1574,11 @@
    ],
    "rank1y": [
     4,
-    6
+    5
    ],
    "rank3y": [
-    6,
-    6
+    5,
+    5
    ]
   },
   {
@@ -1661,23 +1597,17 @@
    "launch": "2018-02-14",
    "price": 4.022,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 1.79,
+    "YTD": 1.25,
     "2021": -19.5,
     "2022": -24.07,
     "2023": 0.01,
     "2024": 13.07,
     "2025": 9.84
    },
-   "msRating": 3,
+   "msRating": 2,
    "checks": [
-    {
-     "year": "YTD",
-     "ours": 1.79,
-     "aia": 1.79,
-     "ok": true
-    },
     {
      "year": "2021",
      "ours": -19.52,
@@ -1779,9 +1709,9 @@
    "launch": "2023-08-18",
    "price": 9.38,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 7.0,
+    "YTD": 5.98,
     "2021": 13.88,
     "2022": -7.33,
     "2023": 7.01,
@@ -1868,11 +1798,11 @@
    ],
    "rank1y": [
     2,
-    6
+    5
    ],
    "rank3y": [
-    5,
-    6
+    4,
+    5
    ]
   },
   {
@@ -1891,9 +1821,9 @@
    "launch": "2018-11-07",
    "price": 7.387,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 0.57,
+    "YTD": 0.49,
     "2021": 5.76,
     "2022": -9.66,
     "2023": 10.37,
@@ -1994,11 +1924,11 @@
    "currency": "USD",
    "isin": "HK0000288743",
    "launch": "2018-02-14",
-   "price": 11.19,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 11.05,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 4.21,
+    "YTD": 2.24,
     "2021": 3.53,
     "2022": -18.88,
     "2023": 4.16,
@@ -2046,19 +1976,19 @@
    "step": 30,
    "dataFrom": "2021-11-03",
    "yieldNow": 4.65,
-   "r1y": -0.1,
-   "r2y": 27.67,
-   "r3y": 47.99,
-   "r5y": 23.02,
-   "a3y": 13.96,
-   "a5y": 4.23,
-   "c1y": 0.29,
-   "c2y": 27.19,
-   "c3y": 45.31,
-   "c5y": 17.16,
-   "ca3y": 13.27,
-   "ca5y": 3.22,
-   "pr1y": -3.87,
+   "r1y": -1.01,
+   "r2y": 26.07,
+   "r3y": 46.14,
+   "r5y": 20.97,
+   "a3y": 13.48,
+   "a5y": 3.88,
+   "c1y": -0.58,
+   "c2y": 25.73,
+   "c3y": 43.71,
+   "c5y": 15.49,
+   "ca3y": 12.85,
+   "ca5y": 2.92,
+   "pr1y": -4.74,
    "vol": 15.01,
    "mdd": -18.27,
    "statsYears": 3.0,
@@ -2077,12 +2007,12 @@
     "V02"
    ],
    "rank1y": [
-    16,
-    22
+    15,
+    21
    ],
    "rank3y": [
-    6,
-    22
+    8,
+    21
    ]
   },
   {
@@ -2099,11 +2029,11 @@
    "currency": "USD",
    "isin": "HK0000302353",
    "launch": "2018-02-14",
-   "price": 8.11,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 8.07,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -11.23,
+    "YTD": -12.28,
     "2021": -1.6,
     "2022": -16.23,
     "2023": -5.82,
@@ -2157,19 +2087,19 @@
    "step": 31,
    "dataFrom": "2018-02-14",
    "yieldNow": 8.73,
-   "r1y": -16.04,
-   "r2y": 1.3,
-   "r3y": 15.35,
-   "r5y": -9.95,
-   "a3y": 4.88,
-   "a5y": -2.07,
-   "c1y": -15.16,
-   "c2y": 2.62,
-   "c3y": 16.48,
-   "c5y": -9.45,
-   "ca3y": 5.22,
-   "ca5y": -1.97,
-   "pr1y": -22.09,
+   "r1y": -15.57,
+   "r2y": 0.8,
+   "r3y": 14.78,
+   "r5y": -10.7,
+   "a3y": 4.7,
+   "a5y": -2.24,
+   "c1y": -14.64,
+   "c2y": 2.17,
+   "c3y": 15.99,
+   "c5y": -10.11,
+   "ca3y": 5.07,
+   "ca5y": -2.11,
+   "pr1y": -21.65,
    "vol": 14.37,
    "mdd": -21.19,
    "statsYears": 3.0,
@@ -2206,9 +2136,9 @@
    "launch": "2018-11-07",
    "price": 7.38,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 0.57,
+    "YTD": 0.67,
     "2021": 2.17,
     "2022": -8.27,
     "2023": 4.98,
@@ -2311,9 +2241,9 @@
    "launch": "2019-06-20",
    "price": 15.0,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 6.48,
+    "YTD": 6.03,
     "2021": 2.52,
     "2022": -13.92,
     "2023": -7.21,
@@ -2414,11 +2344,11 @@
    "currency": "USD",
    "isin": "HK0000349578",
    "launch": "2023-02-09",
-   "price": 4.347,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 4.357,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -1.02,
+    "YTD": -1.46,
     "2021": -14.0,
     "2022": -22.98,
     "2023": -2.52,
@@ -2466,19 +2396,19 @@
    "step": 31,
    "dataFrom": "2021-06-02",
    "yieldNow": 7.71,
-   "r1y": -3.6,
-   "r2y": 0.92,
-   "r3y": 11.11,
-   "r5y": -17.42,
-   "a3y": 3.57,
-   "a5y": -3.76,
-   "c1y": -3.36,
-   "c2y": 1.17,
-   "c3y": 10.87,
-   "c5y": -18.37,
-   "ca3y": 3.5,
-   "ca5y": -3.98,
-   "pr1y": -8.79,
+   "r1y": -3.42,
+   "r2y": 1.16,
+   "r3y": 11.37,
+   "r5y": -17.27,
+   "a3y": 3.65,
+   "a5y": -3.72,
+   "c1y": -3.19,
+   "c2y": 1.37,
+   "c3y": 11.07,
+   "c5y": -18.29,
+   "ca3y": 3.56,
+   "ca5y": -3.96,
+   "pr1y": -8.62,
    "vol": 5.21,
    "mdd": -6.44,
    "statsYears": 3.0,
@@ -2522,9 +2452,9 @@
    "launch": "2026-04-23",
    "price": 81.18,
    "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -0.15,
+    "YTD": 0.75,
     "2021": 3.63,
     "2022": -7.61,
     "2023": 14.9,
@@ -2534,14 +2464,13 @@
    "msRating": null,
    "checks": [
     {
-     "year": "YTD",
-     "ours": -0.15,
-     "aia": -0.15,
+     "year": "派息率核對",
+     "rows": 12,
      "ok": true
     }
    ],
    "checkOk": true,
-   "checkLevel": "aia",
+   "checkLevel": "yield",
    "divFrom": "2025-11-14",
    "divCount": 12,
    "latestDividend": [
@@ -2656,26 +2585,25 @@
    "launch": "2024-04-03",
    "price": 68.99,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 0.68,
+    "YTD": 0.62,
     "2021": 6.32,
     "2022": -11.7,
     "2023": 12.89,
     "2024": 8.84,
     "2025": 7.83
    },
-   "msRating": 4,
+   "msRating": 3,
    "checks": [
     {
-     "year": "YTD",
-     "ours": 0.72,
-     "aia": 0.68,
+     "year": "派息率核對",
+     "rows": 13,
      "ok": true
     }
    ],
    "checkOk": true,
-   "checkLevel": "aia",
+   "checkLevel": "yield",
    "divFrom": "2025-09-01",
    "divCount": 15,
    "latestDividend": [
@@ -2790,9 +2718,9 @@
    "launch": "2026-01-22",
    "price": 7.74,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 6.82,
+    "YTD": 8.28,
     "2021": null,
     "2022": -23.14,
     "2023": 7.73,
@@ -2855,8 +2783,8 @@
     "checks": [
      {
       "year": "YTD",
-      "ours": 6.35,
-      "aia": 6.82,
+      "ours": 7.31,
+      "aia": 8.28,
       "ok": true
      },
      {
@@ -2911,9 +2839,9 @@
    "launch": "2025-10-23",
    "price": 47.9,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 5.71,
+    "YTD": 5.78,
     "2021": null,
     "2022": null,
     "2023": null,
@@ -2923,14 +2851,13 @@
    "msRating": null,
    "checks": [
     {
-     "year": "YTD",
-     "ours": 5.95,
-     "aia": 5.71,
+     "year": "派息率核對",
+     "rows": 13,
      "ok": true
     }
    ],
    "checkOk": true,
-   "checkLevel": "aia",
+   "checkLevel": "yield",
    "divFrom": "2025-10-31",
    "divCount": 13,
    "latestDividend": [
@@ -2993,9 +2920,9 @@
    "launch": "2025-04-24",
    "price": 66.8961,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 1.62,
+    "YTD": 1.72,
     "2021": null,
     "2022": null,
     "2023": null,
@@ -3006,8 +2933,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 1.93,
-     "aia": 1.62,
+     "ours": 2.03,
+     "aia": 1.72,
      "ok": true
     },
     {
@@ -3079,11 +3006,11 @@
    "currency": "RMB",
    "isin": "LU1010890298",
    "launch": "2023-08-18",
-   "price": 9.71,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 9.62,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 7.82,
+    "YTD": 6.0,
     "2021": 9.27,
     "2022": -19.35,
     "2023": 0.26,
@@ -3092,12 +3019,6 @@
    },
    "msRating": null,
    "checks": [
-    {
-     "year": "YTD",
-     "ours": 8.04,
-     "aia": 7.82,
-     "ok": true
-    },
     {
      "year": "2021",
      "ours": 10.08,
@@ -3143,21 +3064,21 @@
    "step": 30,
    "dataFrom": "2016-05-12",
    "yieldNow": 1.51,
-   "r1y": -0.4,
-   "r2y": 13.47,
-   "r3y": 21.16,
-   "r5y": 9.71,
-   "a3y": 6.61,
-   "a5y": 1.87,
-   "c1y": -0.31,
-   "c2y": 13.39,
-   "c3y": 20.83,
-   "c5y": 8.23,
-   "ca3y": 6.51,
-   "ca5y": 1.59,
-   "pr1y": -1.82,
+   "r1y": -0.92,
+   "r2y": 12.41,
+   "r3y": 20.04,
+   "r5y": 8.15,
+   "a3y": 6.28,
+   "a5y": 1.58,
+   "c1y": -0.82,
+   "c2y": 12.38,
+   "c3y": 19.76,
+   "c5y": 6.79,
+   "ca3y": 6.19,
+   "ca5y": 1.32,
+   "pr1y": -2.34,
    "vol": 8.34,
-   "mdd": -10.18,
+   "mdd": -10.21,
    "statsYears": 3.0,
    "remarks": [],
    "aiaFrom": "2023-08-18",
@@ -3197,9 +3118,9 @@
    "launch": "2025-01-23",
    "price": 88.9815,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 6.09,
+    "YTD": 4.18,
     "2021": null,
     "2022": null,
     "2023": null,
@@ -3209,14 +3130,13 @@
    "msRating": null,
    "checks": [
     {
-     "year": "YTD",
-     "ours": 6.42,
-     "aia": 6.09,
+     "year": "派息率核對",
+     "rows": 13,
      "ok": true
     }
    ],
    "checkOk": true,
-   "checkLevel": "aia",
+   "checkLevel": "yield",
    "divFrom": "2025-10-29",
    "divCount": 13,
    "latestDividend": [
@@ -3279,9 +3199,9 @@
    "launch": "2023-08-18",
    "price": 91.12,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 17.25,
+    "YTD": 13.03,
     "2021": 22.29,
     "2022": -21.97,
     "2023": 9.18,
@@ -3290,12 +3210,6 @@
    },
    "msRating": null,
    "checks": [
-    {
-     "year": "YTD",
-     "ours": 17.61,
-     "aia": 17.25,
-     "ok": true
-    },
     {
      "year": "2021",
      "ours": 23.18,
@@ -3395,9 +3309,9 @@
    "launch": "2023-08-18",
    "price": 6.423,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 6.25,
+    "YTD": 3.05,
     "2021": 16.71,
     "2022": -26.25,
     "2023": 10.58,
@@ -3406,12 +3320,6 @@
    },
    "msRating": null,
    "checks": [
-    {
-     "year": "YTD",
-     "ours": 6.58,
-     "aia": 6.25,
-     "ok": true
-    },
     {
      "year": "2021",
      "ours": 17.56,
@@ -3511,9 +3419,9 @@
    "launch": "2023-08-18",
    "price": 7.29,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 9.81,
+    "YTD": 8.69,
     "2021": null,
     "2022": -15.13,
     "2023": 1.2,
@@ -3613,11 +3521,11 @@
    "currency": "RMB",
    "isin": "HK0000288800",
    "launch": "2023-08-18",
-   "price": 9.29,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 9.17,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 7.18,
+    "YTD": 5.04,
     "2021": 7.69,
     "2022": -25.6,
     "2023": -1.96,
@@ -3665,19 +3573,19 @@
    "step": 30,
    "dataFrom": "2021-11-03",
    "yieldNow": 2.7,
-   "r1y": -2.54,
-   "r2y": 22.21,
-   "r3y": 37.71,
-   "r5y": 11.06,
-   "a3y": 11.26,
-   "a5y": 2.12,
-   "c1y": -2.28,
-   "c2y": 22.06,
-   "c3y": 36.45,
-   "c5y": 7.63,
-   "ca3y": 10.92,
-   "ca5y": 1.48,
-   "pr1y": -4.72,
+   "r1y": -3.6,
+   "r2y": 20.64,
+   "r3y": 35.93,
+   "r5y": 9.1,
+   "a3y": 10.77,
+   "a5y": 1.76,
+   "c1y": -3.32,
+   "c2y": 20.57,
+   "c3y": 34.84,
+   "c5y": 5.95,
+   "ca3y": 10.48,
+   "ca5y": 1.16,
+   "pr1y": -5.76,
    "vol": 15.12,
    "mdd": -19.55,
    "statsYears": 3.0,
@@ -3717,11 +3625,11 @@
    "currency": "RMB",
    "isin": "HK0000302346",
    "launch": "2023-08-18",
-   "price": 7.46,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 7.42,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -8.88,
+    "YTD": -10.07,
     "2021": 3.45,
     "2022": -23.1,
     "2023": -10.25,
@@ -3775,19 +3683,19 @@
    "step": 31,
    "dataFrom": "2018-09-03",
    "yieldNow": 5.9,
-   "r1y": -17.75,
-   "r2y": -3.26,
-   "r3y": 7.17,
-   "r5y": -18.44,
-   "a3y": 2.34,
-   "a5y": -3.99,
-   "c1y": -17.06,
-   "c2y": -2.32,
-   "c3y": 8.16,
-   "c5y": -17.2,
-   "ca3y": 2.65,
-   "ca5y": -3.7,
-   "pr1y": -22.05,
+   "r1y": -17.33,
+   "r2y": -3.78,
+   "r3y": 6.59,
+   "r5y": -19.18,
+   "a3y": 2.15,
+   "a5y": -4.17,
+   "c1y": -16.61,
+   "c2y": -2.81,
+   "c3y": 7.63,
+   "c5y": -17.88,
+   "ca3y": 2.48,
+   "ca5y": -3.86,
+   "pr1y": -21.65,
    "vol": 14.36,
    "mdd": -22.59,
    "statsYears": 3.0,
@@ -3828,10 +3736,10 @@
    "isin": "LU2090071189",
    "launch": "2023-08-18",
    "price": 8.14,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 3.33,
+    "YTD": 3.23,
     "2021": 7.12,
     "2022": -15.33,
     "2023": -0.77,
@@ -3937,11 +3845,11 @@
    "currency": "RMB",
    "isin": "HK0000349875",
    "launch": "2023-08-18",
-   "price": 4.228,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 4.237,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 1.65,
+    "YTD": 1.0,
     "2021": -10.05,
     "2022": -28.98,
     "2023": -7.75,
@@ -3989,19 +3897,19 @@
    "step": 31,
    "dataFrom": "2021-06-02",
    "yieldNow": 5.07,
-   "r1y": -5.44,
-   "r2y": -3.54,
-   "r3y": 3.13,
-   "r5y": -24.95,
-   "a3y": 1.03,
-   "a5y": -5.58,
-   "c1y": -5.24,
-   "c2y": -3.17,
-   "c3y": 3.55,
-   "c5y": -23.83,
-   "ca3y": 1.17,
-   "ca5y": -5.3,
-   "pr1y": -8.92,
+   "r1y": -5.32,
+   "r2y": -3.34,
+   "r3y": 3.35,
+   "r5y": -24.8,
+   "a3y": 1.1,
+   "a5y": -5.54,
+   "c1y": -5.13,
+   "c2y": -2.98,
+   "c3y": 3.74,
+   "c5y": -23.73,
+   "ca3y": 1.23,
+   "ca5y": -5.27,
+   "pr1y": -8.8,
    "vol": 5.17,
    "mdd": -7.47,
    "statsYears": 3.0,
@@ -4043,9 +3951,9 @@
    "launch": "2024-04-03",
    "price": 75.68,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 3.42,
+    "YTD": 3.14,
     "2021": null,
     "2022": -18.84,
     "2023": 6.53,
@@ -4055,14 +3963,13 @@
    "msRating": null,
    "checks": [
     {
-     "year": "YTD",
-     "ours": 3.62,
-     "aia": 3.42,
+     "year": "派息率核對",
+     "rows": 13,
      "ok": true
     }
    ],
    "checkOk": true,
-   "checkLevel": "aia",
+   "checkLevel": "yield",
    "divFrom": "2025-09-01",
    "divCount": 15,
    "latestDividend": [
@@ -4125,9 +4032,9 @@
    "launch": "2002-07-09",
    "price": 20.28,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 1.0,
+    "YTD": 1.25,
     "2021": -0.81,
     "2022": -3.6,
     "2023": 4.64,
@@ -4138,8 +4045,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 1.0,
-     "aia": 1.0,
+     "ours": 1.25,
+     "aia": 1.25,
      "ok": true
     },
     {
@@ -4231,9 +4138,9 @@
    "launch": "2004-11-05",
    "price": 70.82,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 3.35,
+    "YTD": 1.19,
     "2021": 3.37,
     "2022": -12.95,
     "2023": 11.97,
@@ -4244,8 +4151,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 3.35,
-     "aia": 3.35,
+     "ours": 1.19,
+     "aia": 1.19,
      "ok": true
     },
     {
@@ -4335,9 +4242,9 @@
    "launch": "2018-11-07",
    "price": 42.24,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -2.14,
+    "YTD": -2.67,
     "2021": -5.48,
     "2022": -17.05,
     "2023": 5.46,
@@ -4348,8 +4255,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -2.14,
-     "aia": -2.14,
+     "ours": -2.67,
+     "aia": -2.67,
      "ok": true
     },
     {
@@ -4435,13 +4342,13 @@
    "region": "環球",
    "risk": "低",
    "currency": "USD",
-   "isin": "IE00BYXW3230",
+   "isin": "IE00ByXW3230",
    "launch": "2015-11-06",
    "price": 16.2327,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 3.12,
+    "YTD": 0.48,
     "2021": 5.93,
     "2022": -17.55,
     "2023": 5.36,
@@ -4452,8 +4359,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 3.12,
-     "aia": 3.12,
+     "ours": 0.48,
+     "aia": 0.48,
      "ok": true
     },
     {
@@ -4545,9 +4452,9 @@
    "launch": "2026-01-22",
    "price": 19.39,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -0.82,
+    "YTD": -0.46,
     "2021": 1.94,
     "2022": -10.51,
     "2023": 8.06,
@@ -4558,8 +4465,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -0.82,
-     "aia": -0.82,
+     "ours": -0.46,
+     "aia": -0.46,
      "ok": true
     },
     {
@@ -4658,9 +4565,9 @@
    "launch": "2013-08-06",
    "price": 17.2759,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 0.26,
+    "YTD": -0.39,
     "2021": -1.51,
     "2022": -13.52,
     "2023": 7.85,
@@ -4671,8 +4578,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 0.26,
-     "aia": 0.26,
+     "ours": -0.39,
+     "aia": -0.39,
      "ok": true
     },
     {
@@ -4764,21 +4671,21 @@
    "launch": "2012-05-30",
    "price": 166.27,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -1.36,
+    "YTD": -1.0,
     "2021": -3.72,
     "2022": -9.7,
     "2023": 4.37,
     "2024": 1.56,
     "2025": 6.38
    },
-   "msRating": 4,
+   "msRating": 3,
    "checks": [
     {
      "year": "YTD",
-     "ours": -1.36,
-     "aia": -1.36,
+     "ours": -1.0,
+     "aia": -1.0,
      "ok": true
     },
     {
@@ -4870,9 +4777,9 @@
    "launch": "2020-10-21",
    "price": 13.44,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -2.03,
+    "YTD": -2.83,
     "2021": -4.71,
     "2022": -17.51,
     "2023": 4.89,
@@ -4883,8 +4790,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -2.03,
-     "aia": -2.03,
+     "ours": -2.83,
+     "aia": -2.83,
      "ok": true
     },
     {
@@ -4974,9 +4881,9 @@
    "launch": "2023-04-27",
    "price": 13.6959,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 3.01,
+    "YTD": 3.35,
     "2021": -0.23,
     "2022": 1.44,
     "2023": 5.04,
@@ -4987,8 +4894,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 3.01,
-     "aia": 3.01,
+     "ours": 3.35,
+     "aia": 3.35,
      "ok": true
     },
     {
@@ -5085,9 +4992,9 @@
    "launch": "2015-10-12",
    "price": 31.17,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 5.1,
+    "YTD": 3.54,
     "2021": 4.29,
     "2022": -12.49,
     "2023": 6.37,
@@ -5098,8 +5005,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 5.03,
-     "aia": 5.1,
+     "ours": 3.47,
+     "aia": 3.54,
      "ok": true
     },
     {
@@ -5191,9 +5098,9 @@
    "launch": "2002-11-13",
    "price": 28.2424,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 0.73,
+    "YTD": -0.87,
     "2021": -8.31,
     "2022": -10.24,
     "2023": 10.85,
@@ -5204,8 +5111,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 0.73,
-     "aia": 0.73,
+     "ours": -0.87,
+     "aia": -0.87,
      "ok": true
     },
     {
@@ -5295,9 +5202,9 @@
    "launch": "2015-10-12",
    "price": 132.5,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 2.9,
+    "YTD": 3.23,
     "2021": 0.07,
     "2022": 1.55,
     "2023": 5.32,
@@ -5308,8 +5215,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 2.9,
-     "aia": 2.9,
+     "ours": 3.23,
+     "aia": 3.23,
      "ok": true
     },
     {
@@ -5399,9 +5306,9 @@
    "launch": "2025-10-23",
    "price": 8.5,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 2.79,
+    "YTD": 3.16,
     "2021": 0.29,
     "2022": 0.29,
     "2023": 6.61,
@@ -5412,8 +5319,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 2.79,
-     "aia": 2.79,
+     "ours": 3.16,
+     "aia": 3.16,
      "ok": true
     },
     {
@@ -5512,21 +5419,21 @@
    "launch": "2026-07-23",
    "price": 79.42,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 6.64,
+    "YTD": 4.86,
     "2021": 9.47,
     "2022": -1.3,
     "2023": 8.17,
     "2024": 4.29,
     "2025": 21.62
    },
-   "msRating": 4,
+   "msRating": 5,
    "checks": [
     {
      "year": "YTD",
-     "ours": 6.64,
-     "aia": 6.64,
+     "ours": 4.86,
+     "aia": 4.86,
      "ok": true
     },
     {
@@ -5601,7 +5508,7 @@
     "Z77"
    ],
    "rank1y": [
-    2,
+    1,
     7
    ],
    "rank3y": [
@@ -5625,9 +5532,9 @@
    "launch": "2023-04-27",
    "price": 26.16,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 14.31,
+    "YTD": 10.45,
     "2021": 16.92,
     "2022": -14.84,
     "2023": 15.76,
@@ -5638,8 +5545,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 14.31,
-     "aia": 14.31,
+     "ours": 10.45,
+     "aia": 10.45,
      "ok": true
     },
     {
@@ -5738,7 +5645,7 @@
    "launch": "2013-08-06",
    "price": 44.5,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
     "YTD": -0.6,
     "2021": -7.41,
@@ -5842,9 +5749,9 @@
    "launch": "2025-04-24",
    "price": 12.2642,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -1.05,
+    "YTD": -0.74,
     "2021": -2.01,
     "2022": -14.78,
     "2023": 8.29,
@@ -5855,8 +5762,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -1.05,
-     "aia": -1.05,
+     "ours": -0.74,
+     "aia": -0.74,
      "ok": true
     },
     {
@@ -5955,9 +5862,9 @@
    "launch": "2016-05-19",
    "price": 16.26,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 0.24,
+    "YTD": -0.67,
     "2021": -4.05,
     "2022": -19.51,
     "2023": 13.06,
@@ -5968,8 +5875,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 0.24,
-     "aia": 0.24,
+     "ours": -0.67,
+     "aia": -0.67,
      "ok": true
     },
     {
@@ -6061,21 +5968,21 @@
    "launch": "2020-10-21",
    "price": 49.67,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 2.82,
+    "YTD": 0.47,
     "2021": 15.45,
     "2022": -17.57,
     "2023": 13.61,
     "2024": 13.66,
     "2025": 13.41
    },
-   "msRating": 5,
+   "msRating": 4,
    "checks": [
     {
      "year": "YTD",
-     "ours": 2.82,
-     "aia": 2.82,
+     "ours": 0.47,
+     "aia": 0.47,
      "ok": true
     },
     {
@@ -6146,11 +6053,11 @@
    ],
    "rank1y": [
     5,
-    6
+    5
    ],
    "rank3y": [
     1,
-    6
+    5
    ]
   },
   {
@@ -6169,9 +6076,9 @@
    "launch": "2005-04-19",
    "price": 68.2299,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 12.76,
+    "YTD": 12.85,
     "2021": 0.96,
     "2022": -15.87,
     "2023": -3.57,
@@ -6182,8 +6089,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 10.63,
-     "aia": 12.76,
+     "ours": 10.71,
+     "aia": 12.85,
      "ok": false,
      "adjusted": true
     },
@@ -6232,20 +6139,20 @@
    "step": null,
    "dataFrom": "2005-04-19",
    "yieldNow": null,
-   "r1y": 7.82,
-   "r2y": 23.35,
-   "r3y": 40.53,
-   "r5y": 12.62,
+   "r1y": 7.83,
+   "r2y": 23.36,
+   "r3y": 40.54,
+   "r5y": 12.63,
    "a3y": 12.01,
    "a5y": 2.41,
-   "c1y": 7.82,
-   "c2y": 23.35,
-   "c3y": 40.53,
-   "c5y": 12.62,
+   "c1y": 7.83,
+   "c2y": 23.36,
+   "c3y": 40.54,
+   "c5y": 12.63,
    "ca3y": 12.01,
    "ca5y": 2.41,
    "pr1y": 5.58,
-   "vol": 16.34,
+   "vol": 16.35,
    "mdd": -16.22,
    "statsYears": 3.0,
    "remarks": [],
@@ -6255,12 +6162,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    6,
-    22
+    5,
+    21
    ],
    "rank3y": [
-    16,
-    22
+    14,
+    21
    ]
   },
   {
@@ -6279,21 +6186,21 @@
    "launch": "2005-04-19",
    "price": 5.5875,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -1.02,
+    "YTD": -1.57,
     "2021": -10.49,
     "2022": -9.79,
     "2023": -8.0,
     "2024": 5.45,
     "2025": 5.2
    },
-   "msRating": 2,
+   "msRating": 1,
    "checks": [
     {
      "year": "YTD",
-     "ours": -7.68,
-     "aia": -1.02,
+     "ours": -8.19,
+     "aia": -1.57,
      "ok": false,
      "adjusted": true
     },
@@ -6343,19 +6250,19 @@
    "dataFrom": "2005-04-19",
    "yieldNow": null,
    "r1y": -1.02,
-   "r2y": 3.48,
+   "r2y": 3.47,
    "r3y": 10.95,
    "r5y": -9.54,
    "a3y": 3.52,
    "a5y": -1.99,
    "c1y": -1.02,
-   "c2y": 3.48,
+   "c2y": 3.47,
    "c3y": 10.95,
    "c5y": -9.54,
    "ca3y": 3.52,
    "ca5y": -1.99,
    "pr1y": -8.04,
-   "vol": 6.5,
+   "vol": 6.47,
    "mdd": -6.35,
    "statsYears": 3.0,
    "remarks": [],
@@ -6389,9 +6296,9 @@
    "launch": "2002-02-20",
    "price": 449.1874,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 1.49,
+    "YTD": -1.08,
     "2021": 25.13,
     "2022": -17.47,
     "2023": 27.11,
@@ -6402,8 +6309,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 1.49,
-     "aia": 1.49,
+     "ours": -1.08,
+     "aia": -1.08,
      "ok": true
     },
     {
@@ -6493,9 +6400,9 @@
    "launch": "2006-04-04",
    "price": 72.6138,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 9.32,
+    "YTD": 5.73,
     "2021": 27.58,
     "2022": -18.14,
     "2023": 23.07,
@@ -6506,8 +6413,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 9.32,
-     "aia": 9.32,
+     "ours": 5.73,
+     "aia": 5.73,
      "ok": true
     },
     {
@@ -6582,110 +6489,6 @@
    ]
   },
   {
-   "code": "A26",
-   "dist": false,
-   "name": "大都會環球基金 - 大都會亞洲（日本除外）小型公司股票基金\"A\" *",
-   "nameEn": "Metropolitan Global Funds - Metropolitan Asia ex Japan Small Cap Equity Fund \"A\" *",
-   "underlying": "Metropolitan Global Funds - Metropolitan Asia ex Japan Small Cap Equity Fund",
-   "house": "MetLife Investment Management Ireland Limited",
-   "type": "股票 - 亞太區",
-   "asset": "股票",
-   "region": "亞太區",
-   "risk": "中",
-   "currency": "USD",
-   "isin": "IE00B12V2V27",
-   "launch": "2006-04-19",
-   "price": 44.928,
-   "priceDate": "2026-12-10",
-   "perfAsOf": "2026-10-31",
-   "aiaReturns": {
-    "YTD": 8.26,
-    "2021": 6.94,
-    "2022": -23.93,
-    "2023": 11.6,
-    "2024": 0.4,
-    "2025": 18.35
-   },
-   "msRating": 3,
-   "checks": [
-    {
-     "year": "YTD",
-     "ours": 8.26,
-     "aia": 8.26,
-     "ok": true
-    },
-    {
-     "year": "2021",
-     "ours": 6.94,
-     "aia": 6.94,
-     "ok": true
-    },
-    {
-     "year": "2022",
-     "ours": -23.93,
-     "aia": -23.93,
-     "ok": true
-    },
-    {
-     "year": "2023",
-     "ours": 11.6,
-     "aia": 11.6,
-     "ok": true
-    },
-    {
-     "year": "2024",
-     "ours": 0.4,
-     "aia": 0.4,
-     "ok": true
-    },
-    {
-     "year": "2025",
-     "ours": 18.35,
-     "aia": 18.35,
-     "ok": true
-    }
-   ],
-   "checkOk": true,
-   "checkLevel": "aia",
-   "divFrom": null,
-   "divCount": 0,
-   "latestDividend": null,
-   "capitalPct12m": null,
-   "step": null,
-   "dataFrom": "2006-04-19",
-   "yieldNow": null,
-   "r1y": 6.95,
-   "r2y": 22.15,
-   "r3y": 32.33,
-   "r5y": 5.74,
-   "a3y": 9.79,
-   "a5y": 1.12,
-   "c1y": 6.95,
-   "c2y": 22.15,
-   "c3y": 32.33,
-   "c5y": 5.74,
-   "ca3y": 9.79,
-   "ca5y": 1.12,
-   "pr1y": 6.95,
-   "vol": 20.49,
-   "mdd": -24.82,
-   "statsYears": 3.0,
-   "remarks": [],
-   "aiaFrom": "2006-04-19",
-   "backfill": null,
-   "detailUrl": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/investment-information/investment-options-prices/details.html?id=A26&cat=TMP2&lang=zh",
-   "pdfUrl": null,
-   "siblings": [],
-   "rank1y": [
-    8,
-    22
-   ],
-   "rank3y": [
-    18,
-    22
-   ]
-  },
-  {
    "code": "A29",
    "dist": false,
    "name": "大都會環球基金 - 大都會印度股票基金\"A\"",
@@ -6697,13 +6500,13 @@
    "region": "亞太區",
    "risk": "中",
    "currency": "USD",
-   "isin": "IE00B0JY6M65",
+   "isin": "IE00B0Jy6M65",
    "launch": "2007-01-04",
    "price": 87.9623,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -12.77,
+    "YTD": -4.23,
     "2021": 19.14,
     "2022": -14.9,
     "2023": 23.08,
@@ -6714,8 +6517,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -12.77,
-     "aia": -12.77,
+     "ours": -4.23,
+     "aia": -4.23,
      "ok": true
     },
     {
@@ -6781,12 +6584,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    17,
-    22
+    16,
+    21
    ],
    "rank3y": [
-    21,
-    22
+    20,
+    21
    ]
   },
   {
@@ -6805,9 +6608,9 @@
    "launch": "2007-01-05",
    "price": 29.302,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 9.05,
+    "YTD": 6.33,
     "2021": -0.66,
     "2022": -16.98,
     "2023": 16.88,
@@ -6818,8 +6621,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 9.05,
-     "aia": 9.05,
+     "ours": 6.33,
+     "aia": 6.33,
      "ok": true
     },
     {
@@ -6885,12 +6688,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    12,
-    22
+    11,
+    21
    ],
    "rank3y": [
-    8,
-    22
+    6,
+    21
    ]
   },
   {
@@ -6909,9 +6712,9 @@
    "launch": "2024-10-17",
    "price": 12.3685,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 6.52,
+    "YTD": 2.35,
     "2021": null,
     "2022": null,
     "2023": null,
@@ -6922,8 +6725,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 6.52,
-     "aia": 6.52,
+     "ours": 2.35,
+     "aia": 2.35,
      "ok": true
     },
     {
@@ -6994,9 +6797,9 @@
    "launch": "2003-10-21",
    "price": 51.6392,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -0.01,
+    "YTD": -0.98,
     "2021": -5.36,
     "2022": -17.95,
     "2023": 13.98,
@@ -7007,8 +6810,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -0.01,
-     "aia": -0.01,
+     "ours": -0.98,
+     "aia": -0.98,
      "ok": true
     },
     {
@@ -7098,9 +6901,9 @@
    "launch": "2010-02-05",
    "price": 6.7372,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 16.6,
+    "YTD": 14.69,
     "2021": -1.2,
     "2022": -5.85,
     "2023": 3.61,
@@ -7111,8 +6914,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 16.6,
-     "aia": 16.6,
+     "ours": 14.69,
+     "aia": 14.69,
      "ok": true,
      "adjusted": false
     },
@@ -7208,9 +7011,9 @@
    "launch": "2003-12-30",
    "price": 17.76,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 4.41,
+    "YTD": 3.91,
     "2021": 24.22,
     "2022": -5.5,
     "2023": 11.5,
@@ -7221,8 +7024,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 4.41,
-     "aia": 4.41,
+     "ours": 3.91,
+     "aia": 3.91,
      "ok": true
     },
     {
@@ -7310,11 +7113,11 @@
    "currency": "USD",
    "isin": "HK0000055647",
    "launch": "2002-07-09",
-   "price": 404.34,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 396.94,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 11.17,
+    "YTD": 8.69,
     "2021": 24.15,
     "2022": -28.91,
     "2023": 8.02,
@@ -7325,8 +7128,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 11.17,
-     "aia": 11.17,
+     "ours": 8.69,
+     "aia": 8.69,
      "ok": true
     },
     {
@@ -7369,19 +7172,19 @@
    "step": null,
    "dataFrom": "2002-07-09",
    "yieldNow": null,
-   "r1y": 7.34,
-   "r2y": 25.54,
-   "r3y": 41.17,
-   "r5y": 8.39,
-   "a3y": 12.18,
-   "a5y": 1.62,
-   "c1y": 7.34,
-   "c2y": 25.54,
-   "c3y": 41.17,
-   "c5y": 8.39,
-   "ca3y": 12.18,
-   "ca5y": 1.62,
-   "pr1y": 7.34,
+   "r1y": 6.11,
+   "r2y": 23.24,
+   "r3y": 38.58,
+   "r5y": 4.73,
+   "a3y": 11.49,
+   "a5y": 0.93,
+   "c1y": 6.11,
+   "c2y": 23.24,
+   "c3y": 38.58,
+   "c5y": 4.73,
+   "ca3y": 11.49,
+   "ca5y": 0.93,
+   "pr1y": 6.11,
    "vol": 17.6,
    "mdd": -20.45,
    "statsYears": 3.0,
@@ -7392,12 +7195,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    7,
-    22
+    8,
+    21
    ],
    "rank3y": [
-    15,
-    22
+    17,
+    21
    ]
   },
   {
@@ -7414,11 +7217,11 @@
    "currency": "USD",
    "isin": "HK0000055746",
    "launch": "2002-07-09",
-   "price": 614.71,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 606.08,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 8.59,
+    "YTD": 5.98,
     "2021": -0.74,
     "2022": -24.07,
     "2023": 2.38,
@@ -7429,8 +7232,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 8.59,
-     "aia": 8.59,
+     "ours": 5.98,
+     "aia": 5.98,
      "ok": true
     },
     {
@@ -7473,19 +7276,19 @@
    "step": null,
    "dataFrom": "2002-07-09",
    "yieldNow": null,
-   "r1y": 1.81,
-   "r2y": 25.48,
-   "r3y": 41.18,
-   "r5y": 7.65,
-   "a3y": 12.18,
-   "a5y": 1.49,
-   "c1y": 1.81,
-   "c2y": 25.48,
-   "c3y": 41.18,
-   "c5y": 7.65,
-   "ca3y": 12.18,
-   "ca5y": 1.49,
-   "pr1y": 1.81,
+   "r1y": 1.1,
+   "r2y": 23.72,
+   "r3y": 39.2,
+   "r5y": 5.43,
+   "a3y": 11.66,
+   "a5y": 1.06,
+   "c1y": 1.1,
+   "c2y": 23.72,
+   "c3y": 39.2,
+   "c5y": 5.43,
+   "ca3y": 11.66,
+   "ca5y": 1.06,
+   "pr1y": 1.1,
    "vol": 18.15,
    "mdd": -22.34,
    "statsYears": 3.0,
@@ -7496,12 +7299,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    13,
-    22
+    12,
+    21
    ],
    "rank3y": [
-    14,
-    22
+    16,
+    21
    ]
   },
   {
@@ -7518,23 +7321,23 @@
    "currency": "USD",
    "isin": "HK0000055555",
    "launch": "2007-07-10",
-   "price": 163.85,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 162.76,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -1.14,
+    "YTD": -5.53,
     "2021": 5.16,
     "2022": -5.33,
     "2023": -1.08,
     "2024": 12.38,
     "2025": 12.63
    },
-   "msRating": 3,
+   "msRating": 4,
    "checks": [
     {
      "year": "YTD",
-     "ours": -1.14,
-     "aia": -1.14,
+     "ours": -5.53,
+     "aia": -5.53,
      "ok": true
     },
     {
@@ -7577,21 +7380,21 @@
    "step": null,
    "dataFrom": "2007-07-10",
    "yieldNow": null,
-   "r1y": -7.23,
-   "r2y": 0.56,
-   "r3y": 20.22,
-   "r5y": 10.11,
-   "a3y": 6.33,
-   "a5y": 1.94,
-   "c1y": -7.23,
-   "c2y": 0.56,
-   "c3y": 20.22,
-   "c5y": 10.11,
-   "ca3y": 6.33,
-   "ca5y": 1.94,
-   "pr1y": -7.23,
+   "r1y": -8.25,
+   "r2y": -0.11,
+   "r3y": 19.42,
+   "r5y": 8.92,
+   "a3y": 6.09,
+   "a5y": 1.72,
+   "c1y": -8.25,
+   "c2y": -0.11,
+   "c3y": 19.42,
+   "c5y": 8.92,
+   "ca3y": 6.09,
+   "ca5y": 1.72,
+   "pr1y": -8.25,
    "vol": 13.58,
-   "mdd": -18.75,
+   "mdd": -18.79,
    "statsYears": 3.0,
    "remarks": [],
    "aiaFrom": "2007-07-10",
@@ -7601,11 +7404,11 @@
    "siblings": [],
    "rank1y": [
     21,
-    22
+    21
    ],
    "rank3y": [
-    19,
-    22
+    18,
+    21
    ]
   },
   {
@@ -7622,11 +7425,11 @@
    "currency": "USD",
    "isin": "MU0129U00005",
    "launch": "2007-07-10",
-   "price": 344.64,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 343.11,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -14.63,
+    "YTD": -2.57,
     "2021": 20.39,
     "2022": -10.66,
     "2023": 15.12,
@@ -7637,8 +7440,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -14.63,
-     "aia": -14.63,
+     "ours": -2.57,
+     "aia": -2.57,
      "ok": true
     },
     {
@@ -7681,19 +7484,19 @@
    "step": null,
    "dataFrom": "2007-07-10",
    "yieldNow": null,
-   "r1y": -2.78,
-   "r2y": -10.45,
-   "r3y": 0.73,
-   "r5y": 5.83,
-   "a3y": 0.24,
-   "a5y": 1.14,
-   "c1y": -2.78,
-   "c2y": -10.45,
-   "c3y": 0.73,
-   "c5y": 5.83,
-   "ca3y": 0.24,
-   "ca5y": 1.14,
-   "pr1y": -2.78,
+   "r1y": -2.74,
+   "r2y": -10.85,
+   "r3y": 0.28,
+   "r5y": 5.22,
+   "a3y": 0.09,
+   "a5y": 1.02,
+   "c1y": -2.74,
+   "c2y": -10.85,
+   "c3y": 0.28,
+   "c5y": 5.22,
+   "ca3y": 0.09,
+   "ca5y": 1.02,
+   "pr1y": -2.74,
    "vol": 15.12,
    "mdd": -30.57,
    "statsYears": 3.0,
@@ -7704,12 +7507,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    18,
-    22
+    17,
+    21
    ],
    "rank3y": [
-    22,
-    22
+    21,
+    21
    ]
   },
   {
@@ -7728,9 +7531,9 @@
    "launch": "2014-12-05",
    "price": 409.33,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 9.0,
+    "YTD": 9.32,
     "2021": 23.96,
     "2022": -7.69,
     "2023": 14.72,
@@ -7741,8 +7544,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 9.02,
-     "aia": 9.0,
+     "ours": 9.34,
+     "aia": 9.32,
      "ok": true,
      "adjusted": false
     },
@@ -7838,9 +7641,9 @@
    "launch": "2013-08-06",
    "price": 311.4407,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 16.56,
+    "YTD": 16.62,
     "2021": 17.93,
     "2022": -7.63,
     "2023": 14.8,
@@ -7851,8 +7654,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 16.56,
-     "aia": 16.56,
+     "ours": 16.62,
+     "aia": 16.62,
      "ok": true
     },
     {
@@ -7942,9 +7745,9 @@
    "launch": "2025-01-23",
    "price": 121.0642,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 3.38,
+    "YTD": 1.74,
     "2021": null,
     "2022": null,
     "2023": null,
@@ -7955,8 +7758,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 3.38,
-     "aia": 3.38,
+     "ours": 1.74,
+     "aia": 1.74,
      "ok": true
     },
     {
@@ -8027,9 +7830,9 @@
    "launch": "2009-10-05",
    "price": 170.24,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 15.67,
+    "YTD": 15.11,
     "2021": 19.7,
     "2022": -5.62,
     "2023": 11.13,
@@ -8040,8 +7843,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 15.67,
-     "aia": 15.67,
+     "ours": 15.11,
+     "aia": 15.11,
      "ok": true
     },
     {
@@ -8131,9 +7934,9 @@
    "launch": "2017-02-23",
    "price": 81.27,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 13.65,
+    "YTD": 11.76,
     "2021": 14.19,
     "2022": -5.21,
     "2023": 2.18,
@@ -8144,8 +7947,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 13.65,
-     "aia": 13.65,
+     "ours": 11.76,
+     "aia": 11.76,
      "ok": true
     },
     {
@@ -8235,9 +8038,9 @@
    "launch": "2017-03-23",
    "price": 28.3212,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 2.66,
+    "YTD": 1.13,
     "2021": 16.6,
     "2022": -26.66,
     "2023": 23.24,
@@ -8248,8 +8051,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 2.66,
-     "aia": 2.66,
+     "ours": 1.13,
+     "aia": 1.13,
      "ok": true
     },
     {
@@ -8339,21 +8142,21 @@
    "launch": "2008-07-04",
    "price": 30.79,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 25.14,
+    "YTD": 14.96,
     "2021": 16.88,
     "2022": 9.61,
     "2023": 2.92,
     "2024": -5.72,
     "2025": 31.38
    },
-   "msRating": 3,
+   "msRating": 4,
    "checks": [
     {
      "year": "YTD",
-     "ours": 24.44,
-     "aia": 25.14,
+     "ours": 14.32,
+     "aia": 14.96,
      "ok": false,
      "adjusted": true
     },
@@ -8447,11 +8250,11 @@
    "currency": "USD",
    "isin": "LU0823414478",
    "launch": "2018-03-07",
-   "price": 67.61,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 67.11,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -22.14,
+    "YTD": -25.73,
     "2021": -16.85,
     "2022": -39.57,
     "2023": -23.17,
@@ -8462,8 +8265,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -22.14,
-     "aia": -22.14,
+     "ours": -25.73,
+     "aia": -25.73,
      "ok": true
     },
     {
@@ -8506,19 +8309,19 @@
    "step": null,
    "dataFrom": "2018-03-07",
    "yieldNow": null,
-   "r1y": -25.87,
-   "r2y": 11.62,
-   "r3y": -6.03,
-   "r5y": -58.42,
-   "a3y": -2.05,
-   "a5y": -16.1,
-   "c1y": -25.87,
-   "c2y": 11.62,
-   "c3y": -6.03,
-   "c5y": -58.42,
-   "ca3y": -2.05,
-   "ca5y": -16.1,
-   "pr1y": -25.87,
+   "r1y": -25.52,
+   "r2y": 10.8,
+   "r3y": -6.73,
+   "r5y": -57.74,
+   "a3y": -2.3,
+   "a5y": -15.82,
+   "c1y": -25.52,
+   "c2y": 10.8,
+   "c3y": -6.73,
+   "c5y": -57.74,
+   "ca3y": -2.3,
+   "ca5y": -15.82,
+   "pr1y": -25.52,
    "vol": 33.51,
    "mdd": -52.19,
    "statsYears": 3.0,
@@ -8553,9 +8356,9 @@
    "launch": "2007-07-10",
    "price": 174.5243,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -9.48,
+    "YTD": -8.26,
     "2021": -6.0,
     "2022": -19.74,
     "2023": -17.94,
@@ -8566,8 +8369,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -9.48,
-     "aia": -9.48,
+     "ours": -8.26,
+     "aia": -8.26,
      "ok": true
     },
     {
@@ -8657,9 +8460,9 @@
    "launch": "2002-07-09",
    "price": 93.235,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -16.15,
+    "YTD": -17.36,
     "2021": -20.77,
     "2022": -24.36,
     "2023": -13.64,
@@ -8670,8 +8473,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -16.15,
-     "aia": -16.15,
+     "ours": -17.36,
+     "aia": -17.36,
      "ok": true,
      "adjusted": false
     },
@@ -8767,9 +8570,9 @@
    "launch": "2008-07-04",
    "price": 16.576,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -14.28,
+    "YTD": -10.61,
     "2021": -6.29,
     "2022": -28.76,
     "2023": 5.53,
@@ -8780,8 +8583,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -14.28,
-     "aia": -14.28,
+     "ours": -10.61,
+     "aia": -10.61,
      "ok": true
     },
     {
@@ -8871,9 +8674,9 @@
    "launch": "2010-02-05",
    "price": 12.057,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -3.69,
+    "YTD": 1.19,
     "2021": -28.7,
     "2022": 5.46,
     "2023": 26.16,
@@ -8884,8 +8687,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -5.84,
-     "aia": -3.69,
+     "ours": -1.07,
+     "aia": 1.19,
      "ok": false,
      "adjusted": true
     },
@@ -8935,20 +8738,20 @@
    "dataFrom": "2010-02-05",
    "yieldNow": null,
    "r1y": -12.59,
-   "r2y": 24.8,
-   "r3y": -4.19,
-   "r5y": 18.88,
+   "r2y": 24.79,
+   "r3y": -4.2,
+   "r5y": 18.87,
    "a3y": -1.42,
    "a5y": 3.52,
    "c1y": -12.59,
-   "c2y": 24.8,
-   "c3y": -4.19,
-   "c5y": 18.88,
+   "c2y": 24.79,
+   "c3y": -4.2,
+   "c5y": 18.87,
    "ca3y": -1.42,
    "ca5y": 3.52,
    "pr1y": -14.76,
-   "vol": 30.15,
-   "mdd": -33.68,
+   "vol": 30.13,
+   "mdd": -33.7,
    "statsYears": 3.0,
    "remarks": [],
    "aiaFrom": "2010-02-05",
@@ -8981,9 +8784,9 @@
    "launch": "2011-02-15",
    "price": 168.31,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -5.25,
+    "YTD": -1.64,
     "2021": -3.9,
     "2022": -54.99,
     "2023": 44.56,
@@ -8994,8 +8797,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -5.25,
-     "aia": -5.25,
+     "ours": -1.64,
+     "aia": -1.64,
      "ok": true
     },
     {
@@ -9085,9 +8888,9 @@
    "launch": "2017-10-25",
    "price": 154.08,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -2.34,
+    "YTD": -4.69,
     "2021": -0.06,
     "2022": -42.46,
     "2023": 50.26,
@@ -9098,8 +8901,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -2.34,
-     "aia": -2.34,
+     "ours": -4.69,
+     "aia": -4.69,
      "ok": true
     },
     {
@@ -9189,9 +8992,9 @@
    "launch": "2003-12-30",
    "price": 53.4541,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 5.77,
+    "YTD": 0.56,
     "2021": -5.65,
     "2022": -16.06,
     "2023": -2.81,
@@ -9202,8 +9005,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 5.77,
-     "aia": 5.77,
+     "ours": 0.56,
+     "aia": 0.56,
      "ok": true
     },
     {
@@ -9269,12 +9072,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    22,
-    22
+    20,
+    21
    ],
    "rank3y": [
-    7,
-    22
+    5,
+    21
    ]
   },
   {
@@ -9293,9 +9096,9 @@
    "launch": "1997-06-26",
    "price": 730.9836,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 21.52,
+    "YTD": 16.52,
     "2021": -10.89,
     "2022": -28.32,
     "2023": 0.71,
@@ -9306,8 +9109,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 21.52,
-     "aia": 21.52,
+     "ours": 16.52,
+     "aia": 16.52,
      "ok": true
     },
     {
@@ -9374,11 +9177,11 @@
    "siblings": [],
    "rank1y": [
     4,
-    22
+    21
    ],
    "rank3y": [
     13,
-    22
+    21
    ]
   },
   {
@@ -9397,21 +9200,21 @@
    "launch": "2006-04-04",
    "price": 665.963,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -1.04,
+    "YTD": 0.17,
     "2021": -14.34,
     "2022": 10.35,
     "2023": 29.27,
     "2024": -29.57,
     "2025": 50.86
    },
-   "msRating": 5,
+   "msRating": 3,
    "checks": [
     {
      "year": "YTD",
-     "ours": -1.04,
-     "aia": -1.04,
+     "ours": 0.17,
+     "aia": 0.17,
      "ok": true
     },
     {
@@ -9501,9 +9304,9 @@
    "launch": "2012-05-30",
    "price": 385.85,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 1.11,
+    "YTD": 2.84,
     "2021": 33.29,
     "2022": -16.24,
     "2023": 14.7,
@@ -9514,8 +9317,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 1.11,
-     "aia": 1.11,
+     "ours": 2.84,
+     "aia": 2.84,
      "ok": true
     },
     {
@@ -9603,11 +9406,11 @@
    "currency": "USD",
    "isin": "KYG9317Q1120",
    "launch": "2004-02-27",
-   "price": 50.3,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 49.96,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -26.66,
+    "YTD": -27.55,
     "2021": -13.23,
     "2022": -31.51,
     "2023": -12.52,
@@ -9618,8 +9421,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -26.66,
-     "aia": -26.66,
+     "ours": -27.55,
+     "aia": -27.55,
      "ok": true
     },
     {
@@ -9662,19 +9465,19 @@
    "step": null,
    "dataFrom": "2004-02-27",
    "yieldNow": null,
-   "r1y": -31.55,
-   "r2y": -9.86,
-   "r3y": -5.73,
-   "r5y": -43.16,
-   "a3y": -1.95,
-   "a5y": -10.68,
-   "c1y": -31.55,
-   "c2y": -9.86,
-   "c3y": -5.73,
-   "c5y": -43.16,
-   "ca3y": -1.95,
-   "ca5y": -10.68,
-   "pr1y": -31.55,
+   "r1y": -30.91,
+   "r2y": -10.47,
+   "r3y": -6.37,
+   "r5y": -44.07,
+   "a3y": -2.17,
+   "a5y": -10.97,
+   "c1y": -30.91,
+   "c2y": -10.47,
+   "c3y": -6.37,
+   "c5y": -44.07,
+   "ca3y": -2.17,
+   "ca5y": -10.97,
+   "pr1y": -30.91,
    "vol": 24.19,
    "mdd": -41.14,
    "statsYears": 3.0,
@@ -9709,9 +9512,9 @@
    "launch": "2025-07-17",
    "price": 10.4822,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -1.03,
+    "YTD": -1.21,
     "2021": null,
     "2022": null,
     "2023": null,
@@ -9722,8 +9525,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -1.03,
-     "aia": -1.03,
+     "ours": -1.21,
+     "aia": -1.21,
      "ok": true
     }
    ],
@@ -9788,7 +9591,7 @@
    "launch": "2026-11-05",
    "price": 8.7505,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
     "YTD": null,
     "2021": null,
@@ -9848,21 +9651,21 @@
    "launch": "2006-03-21",
    "price": 23.3606,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -17.46,
+    "YTD": -15.42,
     "2021": -15.19,
     "2022": -25.98,
     "2023": -22.61,
     "2024": 7.89,
     "2025": 28.62
    },
-   "msRating": 2,
+   "msRating": 3,
    "checks": [
     {
      "year": "YTD",
-     "ours": -17.46,
-     "aia": -17.46,
+     "ours": -15.42,
+     "aia": -15.42,
      "ok": true
     },
     {
@@ -9952,9 +9755,9 @@
    "launch": "2005-12-13",
    "price": 296.43,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 15.88,
+    "YTD": 3.64,
     "2021": 9.2,
     "2022": -22.49,
     "2023": 12.95,
@@ -9965,8 +9768,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 15.88,
-     "aia": 15.88,
+     "ours": 3.64,
+     "aia": 3.64,
      "ok": true
     },
     {
@@ -10056,21 +9859,21 @@
    "launch": "2005-10-28",
    "price": 52.5673,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 14.27,
+    "YTD": 7.23,
     "2021": -10.72,
     "2022": -22.83,
     "2023": 2.46,
     "2024": 2.9,
     "2025": 31.14
    },
-   "msRating": 3,
+   "msRating": 2,
    "checks": [
     {
      "year": "YTD",
-     "ours": 14.27,
-     "aia": 14.27,
+     "ours": 7.23,
+     "aia": 7.23,
      "ok": true
     },
     {
@@ -10136,12 +9939,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    11,
-    22
+    10,
+    21
    ],
    "rank3y": [
-    17,
-    22
+    15,
+    21
    ]
   },
   {
@@ -10160,21 +9963,21 @@
    "launch": "2017-10-25",
    "price": 28.6881,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 3.42,
+    "YTD": 0.51,
     "2021": 11.64,
     "2022": -19.68,
     "2023": 17.29,
     "2024": 9.94,
     "2025": 10.53
    },
-   "msRating": 4,
+   "msRating": 3,
    "checks": [
     {
      "year": "YTD",
-     "ours": 3.42,
-     "aia": 3.42,
+     "ours": 0.51,
+     "aia": 0.51,
      "ok": true
     },
     {
@@ -10243,11 +10046,11 @@
    ],
    "rank1y": [
     3,
-    6
+    5
    ],
    "rank3y": [
-    4,
-    6
+    3,
+    5
    ]
   },
   {
@@ -10266,9 +10069,9 @@
    "launch": "2017-10-25",
    "price": 8.126,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 1.79,
+    "YTD": 1.25,
     "2021": -19.49,
     "2022": -24.09,
     "2023": -0.07,
@@ -10279,8 +10082,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 1.79,
-     "aia": 1.79,
+     "ours": 1.25,
+     "aia": 1.25,
      "ok": true
     },
     {
@@ -10372,9 +10175,9 @@
    "launch": "2019-11-20",
    "price": 13.5478,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -5.19,
+    "YTD": -2.2,
     "2021": -0.73,
     "2022": -35.75,
     "2023": -23.47,
@@ -10385,8 +10188,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -5.19,
-     "aia": -5.19,
+     "ours": -2.2,
+     "aia": -2.2,
      "ok": true
     },
     {
@@ -10476,9 +10279,9 @@
    "launch": "2002-07-09",
    "price": 68.55,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 10.17,
+    "YTD": 17.92,
     "2021": -17.37,
     "2022": -12.51,
     "2023": 17.3,
@@ -10489,8 +10292,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 10.17,
-     "aia": 10.17,
+     "ours": 17.92,
+     "aia": 17.92,
      "ok": true
     },
     {
@@ -10556,7 +10359,7 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    2,
+    3,
     15
    ],
    "rank3y": [
@@ -10580,9 +10383,9 @@
    "launch": "2011-02-15",
    "price": 16.19,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -11.64,
+    "YTD": -14.03,
     "2021": -5.09,
     "2022": -22.7,
     "2023": 1.25,
@@ -10593,8 +10396,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -11.64,
-     "aia": -11.64,
+     "ours": -14.03,
+     "aia": -14.03,
      "ok": true
     },
     {
@@ -10684,9 +10487,9 @@
    "launch": "2023-08-18",
    "price": 16.3,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 6.94,
+    "YTD": 5.98,
     "2021": 13.96,
     "2022": -7.35,
     "2023": 7.05,
@@ -10697,8 +10500,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 6.94,
-     "aia": 6.94,
+     "ours": 5.98,
+     "aia": 5.98,
      "ok": true
     },
     {
@@ -10774,11 +10577,11 @@
    ],
    "rank1y": [
     1,
-    6
+    5
    ],
    "rank3y": [
-    3,
-    6
+    2,
+    5
    ]
   },
   {
@@ -10797,9 +10600,9 @@
    "launch": "2002-02-20",
    "price": 45.87,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -7.09,
+    "YTD": -8.73,
     "2021": 3.3,
     "2022": -18.06,
     "2023": 18.16,
@@ -10810,8 +10613,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -7.09,
-     "aia": -7.09,
+     "ours": -8.73,
+     "aia": -8.73,
      "ok": true
     },
     {
@@ -10901,9 +10704,9 @@
    "launch": "2012-05-30",
    "price": 393.79,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 18.12,
+    "YTD": 14.07,
     "2021": 28.54,
     "2022": -17.74,
     "2023": 18.23,
@@ -10914,8 +10717,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 18.12,
-     "aia": 18.12,
+     "ours": 14.07,
+     "aia": 14.07,
      "ok": true
     },
     {
@@ -11005,9 +10808,9 @@
    "launch": "2011-02-15",
    "price": 41.43,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 22.31,
+    "YTD": 19.36,
     "2021": -6.06,
     "2022": -22.66,
     "2023": 1.53,
@@ -11018,8 +10821,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 22.31,
-     "aia": 22.31,
+     "ours": 19.36,
+     "aia": 19.36,
      "ok": true
     },
     {
@@ -11086,11 +10889,11 @@
    "siblings": [],
    "rank1y": [
     3,
-    22
+    21
    ],
    "rank3y": [
     3,
-    22
+    21
    ]
   },
   {
@@ -11109,7 +10912,7 @@
    "launch": "2012-05-30",
    "price": 12.91,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
     "YTD": -20.87,
     "2021": -25.01,
@@ -11213,9 +11016,9 @@
    "launch": "2018-11-07",
    "price": 19.67,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 0.56,
+    "YTD": 0.46,
     "2021": 5.77,
     "2022": -9.69,
     "2023": 10.4,
@@ -11226,8 +11029,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 0.56,
-     "aia": 0.56,
+     "ours": 0.46,
+     "aia": 0.46,
      "ok": true
     },
     {
@@ -11319,9 +11122,9 @@
    "launch": "2024-04-03",
    "price": 37.66,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 11.55,
+    "YTD": 10.96,
     "2021": -3.59,
     "2022": -17.62,
     "2023": -2.21,
@@ -11332,8 +11135,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 11.55,
-     "aia": 11.55,
+     "ours": 10.96,
+     "aia": 10.96,
      "ok": true
     },
     {
@@ -11406,12 +11209,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    5,
-    22
+    6,
+    21
    ],
    "rank3y": [
-    11,
-    22
+    9,
+    21
    ]
   },
   {
@@ -11428,11 +11231,11 @@
    "currency": "USD",
    "isin": "HK0000288735",
    "launch": "2003-03-31",
-   "price": 135.32,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 133.51,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 4.08,
+    "YTD": 2.1,
     "2021": 3.51,
     "2022": -18.89,
     "2023": 4.08,
@@ -11443,8 +11246,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 4.08,
-     "aia": 4.08,
+     "ours": 2.1,
+     "aia": 2.1,
      "ok": true
     },
     {
@@ -11487,19 +11290,19 @@
    "step": null,
    "dataFrom": "2003-03-31",
    "yieldNow": null,
-   "r1y": 0.51,
-   "r2y": 28.02,
-   "r3y": 48.43,
-   "r5y": 23.51,
-   "a3y": 14.07,
-   "a5y": 4.31,
-   "c1y": 0.51,
-   "c2y": 28.02,
-   "c3y": 48.43,
-   "c5y": 23.51,
-   "ca3y": 14.07,
-   "ca5y": 4.31,
-   "pr1y": 0.51,
+   "r1y": -0.55,
+   "r2y": 26.31,
+   "r3y": 46.44,
+   "r5y": 21.3,
+   "a3y": 13.56,
+   "a5y": 3.94,
+   "c1y": -0.55,
+   "c2y": 26.31,
+   "c3y": 46.44,
+   "c5y": 21.3,
+   "ca3y": 13.56,
+   "ca5y": 3.94,
+   "pr1y": -0.55,
    "vol": 14.98,
    "mdd": -18.19,
    "statsYears": 3.0,
@@ -11512,12 +11315,12 @@
     "Z01"
    ],
    "rank1y": [
-    15,
-    22
+    14,
+    21
    ],
    "rank3y": [
-    5,
-    22
+    7,
+    21
    ]
   },
   {
@@ -11534,11 +11337,11 @@
    "currency": "USD",
    "isin": "HK0000264884",
    "launch": "2011-07-06",
-   "price": 25.67,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 25.32,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 4.53,
+    "YTD": -0.33,
     "2021": -7.2,
     "2022": -28.4,
     "2023": -5.47,
@@ -11549,8 +11352,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 4.53,
-     "aia": 4.53,
+     "ours": -0.33,
+     "aia": -0.33,
      "ok": true
     },
     {
@@ -11593,19 +11396,19 @@
    "step": null,
    "dataFrom": "2011-07-06",
    "yieldNow": null,
-   "r1y": -6.72,
-   "r2y": 28.16,
-   "r3y": 43.89,
-   "r5y": -3.86,
-   "a3y": 12.9,
-   "a5y": -0.78,
-   "c1y": -6.72,
-   "c2y": 28.16,
-   "c3y": 43.89,
-   "c5y": -3.86,
-   "ca3y": 12.9,
-   "ca5y": -0.78,
-   "pr1y": -6.72,
+   "r1y": -6.5,
+   "r2y": 26.41,
+   "r3y": 41.93,
+   "r5y": -5.84,
+   "a3y": 12.38,
+   "a5y": -1.2,
+   "c1y": -6.5,
+   "c2y": 26.41,
+   "c3y": 41.93,
+   "c5y": -5.84,
+   "ca3y": 12.38,
+   "ca5y": -1.2,
+   "pr1y": -6.5,
    "vol": 23.29,
    "mdd": -25.84,
    "statsYears": 3.0,
@@ -11616,12 +11419,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    20,
-    22
+    19,
+    21
    ],
    "rank3y": [
-    10,
-    22
+    12,
+    21
    ]
   },
   {
@@ -11638,11 +11441,11 @@
    "currency": "USD",
    "isin": "HK0000269149",
    "launch": "2015-10-12",
-   "price": 9.06,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 9.0,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -14.06,
+    "YTD": -14.52,
     "2021": -14.04,
     "2022": -18.56,
     "2023": -9.67,
@@ -11653,8 +11456,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -14.06,
-     "aia": -14.06,
+     "ours": -14.52,
+     "aia": -14.52,
      "ok": true
     },
     {
@@ -11697,19 +11500,19 @@
    "step": null,
    "dataFrom": "2015-10-12",
    "yieldNow": null,
-   "r1y": -16.27,
-   "r2y": 13.25,
-   "r3y": 21.29,
-   "r5y": -12.21,
-   "a3y": 6.65,
-   "a5y": -2.57,
-   "c1y": -16.27,
-   "c2y": 13.25,
-   "c3y": 21.29,
-   "c5y": -12.21,
-   "ca3y": 6.65,
-   "ca5y": -2.57,
-   "pr1y": -16.27,
+   "r1y": -15.81,
+   "r2y": 12.5,
+   "r3y": 20.48,
+   "r5y": -13.38,
+   "a3y": 6.41,
+   "a5y": -2.83,
+   "c1y": -15.81,
+   "c2y": 12.5,
+   "c3y": 20.48,
+   "c5y": -13.38,
+   "ca3y": 6.41,
+   "ca5y": -2.83,
+   "pr1y": -15.81,
    "vol": 16.91,
    "mdd": -26.16,
    "statsYears": 3.0,
@@ -11742,11 +11545,11 @@
    "currency": "USD",
    "isin": "HK0000055712",
    "launch": "2002-07-09",
-   "price": 140.83,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 135.79,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 40.83,
+    "YTD": 29.33,
     "2021": 6.46,
     "2022": -29.86,
     "2023": 14.82,
@@ -11757,8 +11560,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 40.83,
-     "aia": 40.83,
+     "ours": 29.33,
+     "aia": 29.33,
      "ok": true
     },
     {
@@ -11801,19 +11604,19 @@
    "step": null,
    "dataFrom": "2002-07-09",
    "yieldNow": null,
-   "r1y": 31.9,
-   "r2y": 122.41,
-   "r3y": 98.88,
-   "r5y": 57.04,
-   "a3y": 25.76,
-   "a5y": 9.45,
-   "c1y": 31.9,
-   "c2y": 122.41,
-   "c3y": 98.88,
-   "c5y": 57.04,
-   "ca3y": 25.76,
-   "ca5y": 9.45,
-   "pr1y": 31.9,
+   "r1y": 29.2,
+   "r2y": 114.45,
+   "r3y": 91.77,
+   "r5y": 49.83,
+   "a3y": 24.24,
+   "a5y": 8.42,
+   "c1y": 29.2,
+   "c2y": 114.45,
+   "c3y": 91.77,
+   "c5y": 49.83,
+   "ca3y": 24.24,
+   "ca5y": 8.42,
+   "pr1y": 29.2,
    "vol": 31.37,
    "mdd": -39.24,
    "statsYears": 3.0,
@@ -11825,11 +11628,11 @@
    "siblings": [],
    "rank1y": [
     2,
-    22
+    21
    ],
    "rank3y": [
     2,
-    22
+    21
    ]
   },
   {
@@ -11846,11 +11649,11 @@
    "currency": "USD",
    "isin": "HK0000055761",
    "launch": "2002-07-09",
-   "price": 140.05,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 138.78,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 25.72,
+    "YTD": 20.39,
     "2021": -12.24,
     "2022": -38.92,
     "2023": 14.44,
@@ -11861,8 +11664,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 25.72,
-     "aia": 25.72,
+     "ours": 20.39,
+     "aia": 20.39,
      "ok": true
     },
     {
@@ -11905,19 +11708,19 @@
    "step": null,
    "dataFrom": "2002-07-09",
    "yieldNow": null,
-   "r1y": 15.07,
-   "r2y": 57.61,
-   "r3y": 76.99,
-   "r5y": 22.79,
-   "a3y": 20.96,
-   "a5y": 4.19,
-   "c1y": 15.07,
-   "c2y": 57.61,
-   "c3y": 76.99,
-   "c5y": 22.79,
-   "ca3y": 20.96,
-   "ca5y": 4.19,
-   "pr1y": 15.07,
+   "r1y": 16.2,
+   "r2y": 56.18,
+   "r3y": 75.38,
+   "r5y": 20.41,
+   "a3y": 20.59,
+   "a5y": 3.78,
+   "c1y": 16.2,
+   "c2y": 56.18,
+   "c3y": 75.38,
+   "c5y": 20.41,
+   "ca3y": 20.59,
+   "ca5y": 3.78,
+   "pr1y": 16.2,
    "vol": 26.85,
    "mdd": -38.15,
    "statsYears": 3.0,
@@ -11928,7 +11731,7 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    3,
+    2,
     15
    ],
    "rank3y": [
@@ -11952,9 +11755,9 @@
    "launch": "2002-07-09",
    "price": 31.13,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 10.82,
+    "YTD": 4.96,
     "2021": -3.63,
     "2022": -34.5,
     "2023": 15.02,
@@ -11965,8 +11768,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 10.33,
-     "aia": 10.82,
+     "ours": 4.51,
+     "aia": 4.96,
      "ok": true
     },
     {
@@ -12032,12 +11835,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    19,
-    22
+    18,
+    21
    ],
    "rank3y": [
-    12,
-    22
+    11,
+    21
    ]
   },
   {
@@ -12054,11 +11857,11 @@
    "currency": "USD",
    "isin": "HK0000038148",
    "launch": "2008-07-04",
-   "price": 24.38,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 23.82,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 13.14,
+    "YTD": 8.68,
     "2021": -8.15,
     "2022": -24.53,
     "2023": 0.18,
@@ -12069,8 +11872,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 13.14,
-     "aia": 13.14,
+     "ours": 8.68,
+     "aia": 8.68,
      "ok": true
     },
     {
@@ -12113,19 +11916,19 @@
    "step": null,
    "dataFrom": "2008-07-04",
    "yieldNow": null,
-   "r1y": 4.82,
-   "r2y": 31.15,
-   "r3y": 46.34,
-   "r5y": 9.38,
-   "a3y": 13.53,
-   "a5y": 1.81,
-   "c1y": 4.82,
-   "c2y": 31.15,
-   "c3y": 46.34,
-   "c5y": 9.38,
-   "ca3y": 13.53,
-   "ca5y": 1.81,
-   "pr1y": 4.82,
+   "r1y": 3.7,
+   "r2y": 28.13,
+   "r3y": 42.98,
+   "r5y": 6.53,
+   "a3y": 12.66,
+   "a5y": 1.27,
+   "c1y": 3.7,
+   "c2y": 28.13,
+   "c3y": 42.98,
+   "c5y": 6.53,
+   "ca3y": 12.66,
+   "ca5y": 1.27,
+   "pr1y": 3.7,
    "vol": 19.95,
    "mdd": -26.71,
    "statsYears": 3.0,
@@ -12136,12 +11939,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    10,
-    22
+    9,
+    21
    ],
    "rank3y": [
-    9,
-    22
+    10,
+    21
    ]
   },
   {
@@ -12160,9 +11963,9 @@
    "launch": "2014-12-05",
    "price": 650.5,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 19.61,
+    "YTD": 9.51,
     "2021": 32.76,
     "2022": -25.68,
     "2023": 19.06,
@@ -12173,8 +11976,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 19.5,
-     "aia": 19.61,
+     "ours": 9.41,
+     "aia": 9.51,
      "ok": true
     },
     {
@@ -12264,9 +12067,9 @@
    "launch": "2014-12-05",
    "price": 34.63,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -1.38,
+    "YTD": -1.77,
     "2021": -15.1,
     "2022": 6.4,
     "2023": 32.34,
@@ -12277,8 +12080,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -1.61,
-     "aia": -1.38,
+     "ours": -2.01,
+     "aia": -1.77,
      "ok": true
     },
     {
@@ -12366,11 +12169,11 @@
    "currency": "USD",
    "isin": "HK0000053956",
    "launch": "2017-02-23",
-   "price": 18.33,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 18.24,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -11.32,
+    "YTD": -12.31,
     "2021": -1.61,
     "2022": -16.26,
     "2023": -5.76,
@@ -12381,8 +12184,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -11.32,
-     "aia": -11.32,
+     "ours": -12.31,
+     "aia": -12.31,
      "ok": true
     },
     {
@@ -12425,19 +12228,19 @@
    "step": null,
    "dataFrom": "2017-02-23",
    "yieldNow": null,
-   "r1y": -14.78,
-   "r2y": 2.8,
-   "r3y": 17.05,
-   "r5y": -8.58,
-   "a3y": 5.39,
-   "a5y": -1.78,
-   "c1y": -14.78,
-   "c2y": 2.8,
-   "c3y": 17.05,
-   "c5y": -8.58,
-   "ca3y": 5.39,
-   "ca5y": -1.78,
-   "pr1y": -14.78,
+   "r1y": -14.33,
+   "r2y": 2.3,
+   "r3y": 16.48,
+   "r5y": -9.34,
+   "a3y": 5.22,
+   "a5y": -1.94,
+   "c1y": -14.33,
+   "c2y": 2.3,
+   "c3y": 16.48,
+   "c5y": -9.34,
+   "ca3y": 5.22,
+   "ca5y": -1.94,
+   "pr1y": -14.33,
    "vol": 14.34,
    "mdd": -20.57,
    "statsYears": 3.0,
@@ -12474,9 +12277,9 @@
    "launch": "2018-11-07",
    "price": 146.01,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 0.62,
+    "YTD": 0.7,
     "2021": 2.19,
     "2022": -8.19,
     "2023": 4.95,
@@ -12487,8 +12290,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 0.54,
-     "aia": 0.62,
+     "ours": 0.63,
+     "aia": 0.7,
      "ok": true
     },
     {
@@ -12580,9 +12383,9 @@
    "launch": "2008-01-22",
    "price": 67.7958,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 76.69,
+    "YTD": 56.58,
     "2021": 29.14,
     "2022": -31.48,
     "2023": 25.57,
@@ -12593,8 +12396,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 76.69,
-     "aia": 76.69,
+     "ours": 56.58,
+     "aia": 56.58,
      "ok": true
     },
     {
@@ -12661,11 +12464,11 @@
    "siblings": [],
    "rank1y": [
     1,
-    22
+    21
    ],
    "rank3y": [
     1,
-    22
+    21
    ]
   },
   {
@@ -12684,9 +12487,9 @@
    "launch": "2011-07-06",
    "price": 25.9709,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 12.1,
+    "YTD": 7.87,
     "2021": -5.39,
     "2022": -21.64,
     "2023": 8.66,
@@ -12697,8 +12500,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 12.1,
-     "aia": 12.1,
+     "ours": 7.87,
+     "aia": 7.87,
      "ok": true
     },
     {
@@ -12788,9 +12591,9 @@
    "launch": "2013-08-06",
    "price": 27.6299,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 12.59,
+    "YTD": 10.38,
     "2021": -4.87,
     "2022": -20.26,
     "2023": 0.22,
@@ -12801,8 +12604,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 12.59,
-     "aia": 12.59,
+     "ours": 10.38,
+     "aia": 10.38,
      "ok": true
     },
     {
@@ -12868,12 +12671,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    9,
-    22
+    7,
+    21
    ],
    "rank3y": [
     4,
-    22
+    21
    ]
   },
   {
@@ -12892,9 +12695,9 @@
    "launch": "2019-06-20",
    "price": 23.32,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 6.49,
+    "YTD": 6.04,
     "2021": 2.5,
     "2022": -13.91,
     "2023": -7.2,
@@ -12905,8 +12708,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 6.49,
-     "aia": 6.49,
+     "ours": 6.04,
+     "aia": 6.04,
      "ok": true
     },
     {
@@ -12998,9 +12801,9 @@
    "launch": "2021-09-23",
    "price": 21.34,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 5.06,
+    "YTD": 4.13,
     "2021": null,
     "2022": -23.16,
     "2023": 4.74,
@@ -13011,8 +12814,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 5.06,
-     "aia": 5.06,
+     "ours": 4.13,
+     "aia": 4.13,
      "ok": true
     },
     {
@@ -13094,11 +12897,11 @@
    "currency": "USD",
    "isin": "HK0000349552",
    "launch": "2023-02-09",
-   "price": 12.973,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 13.002,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -1.03,
+    "YTD": -1.46,
     "2021": -14.0,
     "2022": -22.98,
     "2023": -2.57,
@@ -13109,8 +12912,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -1.03,
-     "aia": -1.03,
+     "ours": -1.46,
+     "aia": -1.46,
      "ok": true
     },
     {
@@ -13147,19 +12950,19 @@
    "step": null,
    "dataFrom": "2021-06-01",
    "yieldNow": null,
-   "r1y": -1.7,
-   "r2y": 2.91,
-   "r3y": 13.3,
-   "r5y": -15.83,
-   "a3y": 4.25,
-   "a5y": -3.39,
-   "c1y": -1.7,
-   "c2y": 2.91,
-   "c3y": 13.3,
-   "c5y": -15.83,
-   "ca3y": 4.25,
-   "ca5y": -3.39,
-   "pr1y": -1.7,
+   "r1y": -1.52,
+   "r2y": 3.14,
+   "r3y": 13.55,
+   "r5y": -15.69,
+   "a3y": 4.33,
+   "a5y": -3.36,
+   "c1y": -1.52,
+   "c2y": 3.14,
+   "c3y": 13.55,
+   "c5y": -15.69,
+   "ca3y": 4.33,
+   "ca5y": -3.36,
+   "pr1y": -1.52,
    "vol": 4.72,
    "mdd": -6.44,
    "statsYears": 3.0,
@@ -13203,9 +13006,9 @@
    "launch": "2016-02-11",
    "price": 1049.76,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -21.21,
+    "YTD": -22.92,
     "2021": -25.9,
     "2022": -20.7,
     "2023": -15.14,
@@ -13216,8 +13019,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -21.44,
-     "aia": -21.21,
+     "ours": -23.14,
+     "aia": -22.92,
      "ok": true,
      "adjusted": false
     },
@@ -13313,9 +13116,9 @@
    "launch": "2026-04-23",
    "price": 188.92,
    "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -0.15,
+    "YTD": 0.75,
     "2021": 3.62,
     "2022": -7.61,
     "2023": 14.9,
@@ -13326,8 +13129,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -0.15,
-     "aia": -0.15,
+     "ours": 0.75,
+     "aia": 0.75,
      "ok": true
     },
     {
@@ -13426,21 +13229,21 @@
    "launch": "2002-07-09",
    "price": 89.09,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 3.2,
+    "YTD": -4.15,
     "2021": 16.13,
     "2022": 1.03,
     "2023": -0.41,
     "2024": -10.91,
     "2025": 70.45
    },
-   "msRating": 3,
+   "msRating": 4,
    "checks": [
     {
      "year": "YTD",
-     "ours": 3.2,
-     "aia": 3.2,
+     "ours": -4.15,
+     "aia": -4.15,
      "ok": true
     },
     {
@@ -13530,9 +13333,9 @@
    "launch": "2003-02-12",
    "price": 91.2,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -8.76,
+    "YTD": -7.83,
     "2021": -10.59,
     "2022": -17.0,
     "2023": 6.46,
@@ -13543,8 +13346,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -8.76,
-     "aia": -8.76,
+     "ours": -7.83,
+     "aia": -7.83,
      "ok": true
     },
     {
@@ -13634,9 +13437,9 @@
    "launch": "2004-08-19",
    "price": 34.66,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 52.54,
+    "YTD": 36.98,
     "2021": 41.21,
     "2022": 39.58,
     "2023": 3.68,
@@ -13647,8 +13450,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 52.54,
-     "aia": 52.54,
+     "ours": 36.98,
+     "aia": 36.98,
      "ok": true
     },
     {
@@ -13738,9 +13541,9 @@
    "launch": "2006-04-19",
    "price": 68.4,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -3.35,
+    "YTD": -0.39,
     "2021": -15.55,
     "2022": 7.27,
     "2023": 36.35,
@@ -13751,8 +13554,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -3.35,
-     "aia": -3.35,
+     "ours": -0.39,
+     "aia": -0.39,
      "ok": true
     },
     {
@@ -13842,9 +13645,9 @@
    "launch": "2010-02-05",
    "price": 20.4,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 4.33,
+    "YTD": 1.01,
     "2021": 15.73,
     "2022": -18.32,
     "2023": 12.76,
@@ -13855,8 +13658,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 4.33,
-     "aia": 4.33,
+     "ours": 1.01,
+     "aia": 1.01,
      "ok": true
     },
     {
@@ -13946,9 +13749,9 @@
    "launch": "2013-08-06",
    "price": 33.44,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -0.09,
+    "YTD": -0.27,
     "2021": 2.22,
     "2022": -12.87,
     "2023": 11.89,
@@ -13959,8 +13762,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -0.09,
-     "aia": -0.09,
+     "ours": -0.27,
+     "aia": -0.27,
      "ok": true
     },
     {
@@ -14050,9 +13853,9 @@
    "launch": "2008-07-04",
    "price": 143.47,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 10.76,
+    "YTD": 4.77,
     "2021": 11.16,
     "2022": -8.65,
     "2023": 11.12,
@@ -14063,8 +13866,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 9.56,
-     "aia": 10.76,
+     "ours": 3.64,
+     "aia": 4.77,
      "ok": false,
      "adjusted": true
     },
@@ -14113,20 +13916,20 @@
    "step": null,
    "dataFrom": "2008-07-04",
    "yieldNow": null,
-   "r1y": 1.01,
-   "r2y": 0.55,
-   "r3y": 9.17,
-   "r5y": 7.95,
-   "a3y": 2.97,
+   "r1y": 1.0,
+   "r2y": 0.54,
+   "r3y": 9.16,
+   "r5y": 7.94,
+   "a3y": 2.96,
    "a5y": 1.54,
-   "c1y": 1.01,
-   "c2y": 0.55,
-   "c3y": 9.17,
-   "c5y": 7.95,
-   "ca3y": 2.97,
+   "c1y": 1.0,
+   "c2y": 0.54,
+   "c3y": 9.16,
+   "c5y": 7.94,
+   "ca3y": 2.96,
    "ca5y": 1.54,
    "pr1y": -0.17,
-   "vol": 15.96,
+   "vol": 15.97,
    "mdd": -25.87,
    "statsYears": 3.0,
    "remarks": [],
@@ -14136,12 +13939,12 @@
    "pdfUrl": null,
    "siblings": [],
    "rank1y": [
-    14,
-    22
+    13,
+    21
    ],
    "rank3y": [
-    20,
-    22
+    19,
+    21
    ]
   },
   {
@@ -14160,9 +13963,9 @@
    "launch": "2018-11-07",
    "price": 59.63,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 12.04,
+    "YTD": 10.26,
     "2021": -7.47,
     "2022": -17.66,
     "2023": 6.73,
@@ -14173,8 +13976,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 12.04,
-     "aia": 12.04,
+     "ours": 10.26,
+     "aia": 10.26,
      "ok": true
     },
     {
@@ -14264,21 +14067,21 @@
    "launch": "2024-04-03",
    "price": 138.96,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 0.67,
+    "YTD": 0.62,
     "2021": 6.32,
     "2022": -11.7,
     "2023": 12.9,
     "2024": 8.83,
     "2025": 7.84
    },
-   "msRating": 4,
+   "msRating": 3,
    "checks": [
     {
      "year": "YTD",
-     "ours": 0.67,
-     "aia": 0.67,
+     "ours": 0.62,
+     "aia": 0.62,
      "ok": true
     },
     {
@@ -14377,9 +14180,9 @@
    "launch": "2008-03-17",
    "price": 286.24,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 16.05,
+    "YTD": 7.41,
     "2021": 17.84,
     "2022": -35.24,
     "2023": 50.64,
@@ -14390,8 +14193,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 16.05,
-     "aia": 16.05,
+     "ours": 7.41,
+     "aia": 7.41,
      "ok": true
     },
     {
@@ -14481,9 +14284,9 @@
    "launch": "2005-04-19",
    "price": 27.32,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 6.87,
+    "YTD": 8.24,
     "2021": 20.88,
     "2022": -23.09,
     "2023": 7.7,
@@ -14494,8 +14297,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 6.87,
-     "aia": 6.87,
+     "ours": 8.24,
+     "aia": 8.24,
      "ok": true
     },
     {
@@ -14587,9 +14390,9 @@
    "launch": "2002-07-09",
    "price": 347.422,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -3.62,
+    "YTD": -5.87,
     "2021": -7.6,
     "2022": -7.48,
     "2023": 7.07,
@@ -14600,8 +14403,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -3.59,
-     "aia": -3.62,
+     "ours": -5.78,
+     "aia": -5.87,
      "ok": true
     },
     {
@@ -14690,10 +14493,10 @@
    "isin": "HK0000133063",
    "launch": "2002-07-09",
    "price": 16.11,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 0.46,
+    "YTD": 0.85,
     "2021": -0.61,
     "2022": 0.86,
     "2023": 3.54,
@@ -14704,8 +14507,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 0.53,
-     "aia": 0.46,
+     "ours": 0.82,
+     "aia": 0.85,
      "ok": true
     },
     {
@@ -14795,9 +14598,9 @@
    "launch": "2013-08-06",
    "price": 1136.6668,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 18.74,
+    "YTD": 14.06,
     "2021": -4.94,
     "2022": -27.91,
     "2023": 15.69,
@@ -14808,8 +14611,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 18.86,
-     "aia": 18.74,
+     "ours": 14.1,
+     "aia": 14.06,
      "ok": true
     },
     {
@@ -14899,9 +14702,9 @@
    "launch": "2025-05-16",
    "price": 9885.6,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 9.91,
+    "YTD": 5.07,
     "2021": 8.1,
     "2022": -12.35,
     "2023": 21.11,
@@ -14912,8 +14715,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 10.01,
-     "aia": 9.91,
+     "ours": 5.08,
+     "aia": 5.07,
      "ok": true
     },
     {
@@ -15008,11 +14811,11 @@
    "currency": "HKD",
    "isin": "HK0000073368",
    "launch": "2001-06-08",
-   "price": 39.0,
-   "priceDate": "2026-12-14",
-   "perfAsOf": "2026-10-31",
+   "price": 38.61,
+   "priceDate": "2026-12-15",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -8.4,
+    "YTD": -10.12,
     "2021": -14.48,
     "2022": -10.89,
     "2023": -10.41,
@@ -15023,8 +14826,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -8.4,
-     "aia": -8.4,
+     "ours": -10.17,
+     "aia": -10.12,
      "ok": true
     },
     {
@@ -15067,19 +14870,19 @@
    "step": null,
    "dataFrom": "2001-06-08",
    "yieldNow": null,
-   "r1y": -13.77,
-   "r2y": 15.56,
-   "r3y": 38.15,
-   "r5y": 10.54,
-   "a3y": 11.37,
-   "a5y": 2.02,
-   "c1y": -13.77,
-   "c2y": 15.56,
-   "c3y": 38.15,
-   "c5y": 10.54,
-   "ca3y": 11.37,
-   "ca5y": 2.02,
-   "pr1y": -13.77,
+   "r1y": -13.41,
+   "r2y": 14.4,
+   "r3y": 36.77,
+   "r5y": 8.76,
+   "a3y": 11.0,
+   "a5y": 1.69,
+   "c1y": -13.41,
+   "c2y": 14.4,
+   "c3y": 36.77,
+   "c5y": 8.76,
+   "ca3y": 11.0,
+   "ca5y": 1.69,
+   "pr1y": -13.41,
    "vol": 22.24,
    "mdd": -21.78,
    "statsYears": 3.0,
@@ -15114,9 +14917,9 @@
    "launch": "2022-11-03",
    "price": 8.6814,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -5.33,
+    "YTD": -2.29,
     "2021": -1.25,
     "2022": -35.47,
     "2023": -23.64,
@@ -15127,8 +14930,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -5.04,
-     "aia": -5.33,
+     "ours": -2.0,
+     "aia": -2.29,
      "ok": true,
      "adjusted": false
     },
@@ -15231,9 +15034,9 @@
    "launch": "2002-07-09",
    "price": 38.13,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 4.92,
+    "YTD": 3.12,
     "2021": 0.78,
     "2022": -17.9,
     "2023": 24.02,
@@ -15244,8 +15047,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 4.96,
-     "aia": 4.92,
+     "ours": 3.22,
+     "aia": 3.12,
      "ok": true
     },
     {
@@ -15335,9 +15138,9 @@
    "launch": "2003-10-21",
    "price": 23.39,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 20.02,
+    "YTD": 16.62,
     "2021": 23.24,
     "2022": -70.43,
     "2023": 40.43,
@@ -15348,8 +15151,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 20.07,
-     "aia": 20.02,
+     "ours": 16.74,
+     "aia": 16.62,
      "ok": true
     },
     {
@@ -15439,9 +15242,9 @@
    "launch": "2002-08-09",
    "price": 342.4127,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": -16.07,
+    "YTD": -17.97,
     "2021": -12.0,
     "2022": -12.99,
     "2023": -15.45,
@@ -15452,8 +15255,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": -16.07,
-     "aia": -16.07,
+     "ours": -17.99,
+     "aia": -17.97,
      "ok": true
     },
     {
@@ -15543,9 +15346,9 @@
    "launch": "2018-11-07",
    "price": 89.25,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 2.49,
+    "YTD": -0.67,
     "2021": 11.46,
     "2022": -18.06,
     "2023": 17.33,
@@ -15556,8 +15359,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 2.52,
-     "aia": 2.49,
+     "ours": -0.57,
+     "aia": -0.67,
      "ok": true
     },
     {
@@ -15647,9 +15450,9 @@
    "launch": "2022-06-22",
    "price": 98.07,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 6.54,
+    "YTD": 6.07,
     "2021": null,
     "2022": null,
     "2023": -7.15,
@@ -15660,8 +15463,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 6.87,
-     "aia": 6.54,
+     "ours": 6.4,
+     "aia": 6.07,
      "ok": true
     },
     {
@@ -15746,9 +15549,9 @@
    "launch": "2024-05-13",
    "price": 91.73,
    "priceDate": "2026-12-15",
-   "perfAsOf": "2026-10-31",
+   "perfAsOf": "2026-11-30",
    "aiaReturns": {
-    "YTD": 13.58,
+    "YTD": 7.95,
     "2021": null,
     "2022": null,
     "2023": null,
@@ -15759,8 +15562,8 @@
    "checks": [
     {
      "year": "YTD",
-     "ours": 13.62,
-     "aia": 13.58,
+     "ours": 8.06,
+     "aia": 7.95,
      "ok": true
     },
     {
